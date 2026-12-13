@@ -18,6 +18,12 @@ export const SITE = {
     strava: 'https://www.strava.com/athletes/29679904',
     komoot: 'https://www.komoot.com/user/868315199407',
   },
+  // Optional page visit analytics — fill in whichever free provider you prefer:
+  analytics: {
+    goatcounterCode: '', // e.g. 'rscheng' -> https://rscheng.goatcounter.com/count
+    cloudflareToken: '', // Cloudflare Web Analytics beacon token
+    ga4Id: '', // Google Analytics 4 Measurement ID, e.g. 'G-XXXXXXXXXX'
+  },
   nav: [
     { label: 'Home', href: '/' },
     { label: 'Journal', href: '/journal/' },

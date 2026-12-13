@@ -45,6 +45,49 @@ const fullTitle = title.includes(SITE.title) ? title : `${title} | ${SITE.title}
         document.documentElement.dataset.theme = theme;
       })();
     </script>
+
+    {
+      SITE.analytics.goatcounterCode && (
+        <script
+          is:inline
+          data-goatcounter={`https://${SITE.analytics.goatcounterCode}.goatcounter.com/count`}
+          async
+          src="https://gc.zgo.at/count.js"
+        />
+      )
+    }
+    {
+      SITE.analytics.cloudflareToken && (
+        <script
+          is:inline
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: SITE.analytics.cloudflareToken })}
+        />
+      )
+    }
+    {
+      SITE.analytics.ga4Id && (
+        <>
+          <script
+            is:inline
+            async
+            src={`https://www.googletagmanager.com/gtag/js?id=${SITE.analytics.ga4Id}`}
+          />
+          <script
+            is:inline
+            define:vars={{ gaId: SITE.analytics.ga4Id }}
+          >
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+              dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+            gtag('config', gaId);
+          </script>
+        </>
+      )
+    }
   </head>
   <body>
     <Header />
