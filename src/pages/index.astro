@@ -7,6 +7,7 @@ import { SITE, formatDate, labelToSlug } from '../data/site';
 import youtubeData from '../data/youtube.json';
 import media360Data from '../data/media360.json';
 import photosData from '../data/photos.json';
+import githubData from '../data/github.json';
 
 const allPosts = (await getCollection('posts'))
   .filter((p) => !p.data.unlisted)
@@ -32,6 +33,7 @@ const latestVideos = videos.slice(0, 6);
 const latestFlickr = (photosData.flickr?.latest || []).slice(0, 8);
 const totalPhotos = (photosData.flickr?.latest?.length || 0) + (photosData.blogPhotos?.length || 0);
 const total360 = (media360Data.videos360?.length || 0) + (media360Data.photos360?.length || 0);
+const repoCount = githubData.repos?.length || 0;
 const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
 ---
 
@@ -271,6 +273,22 @@ const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
             <p>Planned cycling routes and GPX tracks across Laguna, Batangas, Quezon &amp; Northern Luzon.</p>
           </div>
         </a>
+
+        <a href="/about/#projects" class="channel-card">
+          <span class="channel-icon gh">&lt;/&gt;</span>
+          <div>
+            <h3>GitHub Open Source (@rscheng0707)</h3>
+            <p>Auto-synced public repositories ({repoCount} active), benchmarking code, and academic/tech projects.</p>
+          </div>
+        </a>
+
+        <a href="/photos/" class="channel-card">
+          <span class="channel-icon amber">📷</span>
+          <div>
+            <h3>Flickr &amp; Road Photography</h3>
+            <p>Auto-synced Flickr uploads plus curated Bike Touring, Landscapes, and Macro albums.</p>
+          </div>
+        </a>
       </div>
     </div>
   </section>
@@ -500,6 +518,13 @@ const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
   .channel-icon.green {
     background: rgba(34, 197, 94, 0.15);
     color: #4ade80;
+  }
+
+  .channel-icon.gh {
+    background: rgba(148, 163, 184, 0.16);
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
   }
 
   .channel-card h3 {

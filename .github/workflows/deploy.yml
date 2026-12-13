@@ -37,8 +37,10 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
-      - name: Sync latest YouTube playlists & Flickr photos
-        run: npm run sync:youtube && npm run sync:photos
+      - name: Sync latest YouTube playlists, Flickr photos & GitHub repos
+        run: npm run sync:youtube && npm run sync:photos && npm run sync:github
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build Astro static site
         run: npm run build

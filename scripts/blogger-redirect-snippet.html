@@ -2,7 +2,7 @@
   Smart Blogger-to-GitHub-Pages Redirect Snippet
   ==============================================
   HOW TO USE:
-  1. Replace `YOUR-USERNAME.github.io` below with your live GitHub Pages URL (or custom domain).
+  1. Your live GitHub Pages URL is pre-filled below (`https://rscheng0707.github.io`).
   2. In Blogger Dashboard -> Theme -> Backup your current theme first!
   3. Click Theme -> Edit HTML, and paste this block right after `<head>`.
   4. Save! Old Blogger post links, labels, and pages will map directly to their new pages.
@@ -10,7 +10,7 @@
 <script>
 //<![CDATA[
 (function () {
-  var NEW_BASE = 'https://YOUR-USERNAME.github.io';
+  var NEW_BASE = 'https://rscheng0707.github.io';
   var path = window.location.pathname || '/';
   var target = NEW_BASE + '/';
 
@@ -50,5 +50,5 @@
 //]]>
 </script>
 <noscript>
-  <meta http-equiv="refresh" content="0; url=https://YOUR-USERNAME.github.io/" />
+  <meta http-equiv="refresh" content="0; url=https://rscheng0707.github.io/" />
 </noscript>

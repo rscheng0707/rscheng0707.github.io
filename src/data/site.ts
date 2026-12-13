@@ -15,6 +15,7 @@ export const SITE = {
     academicsYoutube: 'https://www.youtube.com/@reginaldcheng',
     blogger: 'https://rscheng.blogspot.com/',
     flickr: 'https://www.flickr.com/photos/102577705@N05',
+    github: 'https://github.com/rscheng0707',
     strava: 'https://www.strava.com/athletes/29679904',
     komoot: 'https://www.komoot.com/user/868315199407',
   },
@@ -30,7 +31,7 @@ export const SITE = {
     { label: 'Videos', href: '/videos/' },
     { label: 'Photos', href: '/photos/' },
     { label: '360° & VR', href: '/360/' },
-    { label: 'About & Gear', href: '/about/' },
+    { label: 'About & Code', href: '/about/' },
   ],
 };
 

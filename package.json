@@ -9,8 +9,9 @@
     "preview": "astro preview",
     "sync:youtube": "node scripts/sync-youtube.mjs",
     "sync:photos": "node scripts/sync-photos.mjs",
+    "sync:github": "node scripts/sync-github.mjs",
     "import:blogger": "node scripts/import-blogger.mjs",
-    "sync:all": "npm run import:blogger && npm run sync:youtube && npm run sync:photos"
+    "sync:all": "npm run import:blogger && npm run sync:youtube && npm run sync:photos && npm run sync:github"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.12",

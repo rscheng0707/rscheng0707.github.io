@@ -1,6 +1,23 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE } from '../data/site';
+import { SITE, formatDate } from '../data/site';
+import githubData from '../data/github.json';
+
+const repos = githubData.repos || [];
+
+const langColors: Record<string, string> = {
+  'C++': '#f34b7d',
+  C: '#555555',
+  Python: '#3572a5',
+  JavaScript: '#f1e05a',
+  TypeScript: '#3178c6',
+  Astro: '#ff5a03',
+  HTML: '#e34c26',
+  CSS: '#563d7c',
+  Java: '#b07219',
+  PHP: '#4f5d95',
+  Shell: '#89e051',
+};
 
 const kitItems = [
   {
@@ -31,7 +48,7 @@ const kitItems = [
 ---
 
 <BaseLayout
-  title="About, Gear & Academics"
+  title="About, Gear & Open Source"
   description="About Reginald Cheng — Professor, Open Source Enthusiast, Bike Tourer, and Visual Storyteller."
 >
   <section class="section">
@@ -47,11 +64,14 @@ const kitItems = [
           <p style="margin: 0 0 1rem; color: var(--text-secondary); font-size: 1rem;">
             Gen X dad of two teens, Fire Dragon, coffee &amp; pasta fan, beach seeker, and sometimes geek.
             This site brings together my long-form ride reports, travel photography, 360° VR captures,
-            and YouTube films under one roof.
+            YouTube films, and open-source GitHub repositories under one roof.
           </p>
           <div class="about-links">
             <a href={SITE.links.youtube} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
               YouTube @reginaldcheng &nearr;
+            </a>
+            <a href={SITE.links.github} target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub @rscheng0707 &nearr;
             </a>
             <a href={SITE.links.strava} target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
               Strava &nearr;
@@ -61,6 +81,85 @@ const kitItems = [
             </a>
           </div>
         </div>
+      </div>
+
+      {/* Auto-Synced Open Source & GitHub Repositories */}
+      <div class="about-block" id="projects">
+        <div class="section-header" style="margin-bottom: 1.2rem;">
+          <div>
+            <div class="section-eyebrow">Open Source &middot; Auto-Synced from GitHub</div>
+            <h2 class="section-title">Public Repositories (@{githubData.profile.login})</h2>
+            <p class="section-desc">
+              Automatically pulled from your GitHub profile (last synced {formatDate(githubData.syncedAt)}). New public repositories appear here automatically.
+            </p>
+          </div>
+          <a
+            href={githubData.profile.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="section-link"
+          >
+            View GitHub Profile &nearr;
+          </a>
+        </div>
+
+        {
+          repos.length > 0 ? (
+            <div class="card-grid card-grid-2">
+              {repos.map((repo) => (
+                <a
+                  href={repo.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="repo-card"
+                >
+                  <div class="repo-top">
+                    <div class="repo-name-wrap">
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" style="color: var(--text-muted); flex-shrink: 0;">
+                        <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" />
+                      </svg>
+                      <h3 class="repo-name">{repo.name}</h3>
+                    </div>
+                    {repo.isFork && <span class="pill pill-neutral">Fork</span>}
+                  </div>
+
+                  <p class="repo-desc">
+                    {repo.description || 'Public GitHub repository by Reginald Cheng.'}
+                  </p>
+
+                  {repo.topics.length > 0 && (
+                    <div class="repo-topics">
+                      {repo.topics.slice(0, 4).map((t) => (
+                        <span class="pill pill-teal">{t}</span>
+                      ))}
+                    </div>
+                  )}
+
+                  <div class="repo-meta">
+                    <div class="repo-meta-left">
+                      {repo.language && (
+                        <span class="repo-lang">
+                          <span
+                            class="lang-dot"
+                            style={`background: ${langColors[repo.language] || 'var(--accent)'};`}
+                          />
+                          {repo.language}
+                        </span>
+                      )}
+                      {repo.stars > 0 && <span>&#9733; {repo.stars}</span>}
+                      {repo.forks > 0 && <span>&#9741; {repo.forks}</span>}
+                    </div>
+                    <span>Updated {formatDate(repo.pushedAt)}</span>
+                  </div>
+                </a>
+              ))}
+            </div>
+          ) : (
+            <div class="academics-card">
+              <p>Public GitHub repositories will appear here automatically on sync.</p>
+            </div>
+          )
+        }
       </div>
 
       {/* Bike & Camera Gear Kit */}
@@ -84,33 +183,23 @@ const kitItems = [
         </p>
       </div>
 
-      {/* Academics & Open Source Section (replaces old broken /p/academics.html) */}
+      {/* Academics & Teaching Section */}
       <div class="about-block" id="academics">
         <div class="section-eyebrow">Teaching &amp; Tech</div>
         <h2 class="section-title" style="margin-bottom: 0.8rem;">Academics &amp; Open Source</h2>
         <div class="academics-card">
           <p>
             Beyond the highway and coastal bike tours, I teach as a professor and explore open-source software,
-            self-hosted tools, and creative tech experiments. Previously this lived under a separate
-            <code>Academics</code> tab and YouTube channel — now you can link course resources, lecture
-            playlists, and technical write-ups right here alongside your personal archive.
+            benchmarking, self-hosted tools, and creative tech experiments. Previously this lived under a separate
+            <code>Academics</code> tab — now your course resources, technical write-ups, and GitHub repositories
+            all live together here.
           </p>
           <div style="display: flex; gap: 0.7rem; flex-wrap: wrap; margin-top: 1rem;">
             <a href="/topics/work/" class="btn btn-secondary">Work &amp; Awards Posts &rarr;</a>
             <a href="/topics/technical/" class="btn btn-secondary">Technical Notes &rarr;</a>
-            {
-              SITE.links.academicsYoutube &&
-                SITE.links.academicsYoutube !== SITE.links.youtube && (
-                  <a
-                    href={SITE.links.academicsYoutube}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-secondary"
-                  >
-                    Academics YouTube Channel &nearr;
-                  </a>
-                )
-            }
+            <a href={SITE.links.github} target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Browse GitHub &nearr;
+            </a>
           </div>
         </div>
       </div>
@@ -147,6 +236,99 @@ const kitItems = [
 
   .about-block {
     margin-bottom: 2.8rem;
+  }
+
+  .repo-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.35rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    transition: transform var(--transition), border-color var(--transition), background var(--transition), box-shadow var(--transition);
+  }
+
+  .repo-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--teal);
+    background: var(--bg-card-hover);
+    box-shadow: var(--shadow-md);
+  }
+
+  .repo-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .repo-name-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+
+  .repo-name {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--teal);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .repo-card:hover .repo-name {
+    color: var(--accent);
+  }
+
+  .repo-desc {
+    margin: 0 0 1rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+
+  .repo-topics {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.9rem;
+  }
+
+  .repo-meta {
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .repo-meta-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .repo-lang {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .lang-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
   }
 
   .kit-card {
