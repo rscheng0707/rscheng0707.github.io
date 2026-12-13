@@ -83,6 +83,12 @@ const showToc = tocHeadings.length >= 2;
                 <span>{photoCount} photos</span>
               </>
             )}
+            {SITE.analytics.goatcounterCode && (
+              <>
+                <span>&middot;</span>
+                <span id="gc-post-views" data-gc-code={SITE.analytics.goatcounterCode}>— views</span>
+              </>
+            )}
             {kuulaUrls.length > 0 && (
               <>
                 <span>&middot;</span>
@@ -255,6 +261,27 @@ const showToc = tocHeadings.length >= 2;
       }
     </div>
   </article>
+
+  {
+    SITE.analytics.goatcounterCode && (
+      <script is:inline define:vars={{ gcCode: SITE.analytics.goatcounterCode }}>
+        (function () {
+          const el = document.getElementById('gc-post-views');
+          if (!el) return;
+          const p = window.location.pathname.replace(/\/$/, '') || '/';
+          fetch(`https://${gcCode}.goatcounter.com/counter/${encodeURIComponent(p)}.json`)
+            .then((r) => (r.ok ? r.json() : { count: '0' }))
+            .then((data) => {
+              const count = data?.count ?? '0';
+              el.textContent = `${count} ${count === '1' ? 'view' : 'views'}`;
+            })
+            .catch(() => {
+              el.textContent = '0 views';
+            });
+        })();
+      </script>
+    )
+  }
 </BaseLayout>
 
 <style>

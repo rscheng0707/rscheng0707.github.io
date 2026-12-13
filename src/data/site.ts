@@ -16,6 +16,8 @@ export const SITE = {
     blogger: 'https://rscheng.blogspot.com/',
     flickr: 'https://www.flickr.com/photos/102577705@N05',
     github: 'https://github.com/rscheng0707',
+    x: 'https://x.com/parallaxcore',
+    xHandle: '@parallaxcore',
     strava: 'https://www.strava.com/athletes/29679904',
     komoot: 'https://www.komoot.com/user/868315199407',
   },

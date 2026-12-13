@@ -50,6 +50,11 @@ const year = new Date().getFullYear();
             </a>
           </li>
           <li>
+            <a href={SITE.links.x} target="_blank" rel="noopener noreferrer">
+              X ({SITE.links.xHandle})
+            </a>
+          </li>
+          <li>
             <a href={SITE.links.strava} target="_blank" rel="noopener noreferrer">
               Strava Profile
             </a>
@@ -73,7 +78,44 @@ const year = new Date().getFullYear();
 
     <div class="footer-bottom">
       <span>&copy; {year} {SITE.author}. Open-source static hub built with Astro.</span>
-      <span>Auto-syncs YouTube playlists via RSS &middot; Zero-lag click-to-play embeds</span>
+      <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+        {
+          SITE.analytics.goatcounterCode && (
+            <span
+              id="gc-total-pill"
+              class="pill pill-neutral"
+              title="Live site pageviews powered by GoatCounter"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span id="gc-total-views">—</span> total views
+            </span>
+          )
+        }
+        <span>Auto-syncs YouTube, Flickr &amp; GitHub daily</span>
+      </div>
     </div>
   </div>
 </footer>
+
+{
+  SITE.analytics.goatcounterCode && (
+    <script is:inline define:vars={{ gcCode: SITE.analytics.goatcounterCode }}>
+      (function () {
+        const totalEl = document.getElementById('gc-total-views');
+        if (totalEl) {
+          fetch(`https://${gcCode}.goatcounter.com/counter/TOTAL.json`)
+            .then((r) => (r.ok ? r.json() : null))
+            .then((data) => {
+              if (data && data.count !== undefined) {
+                totalEl.textContent = data.count;
+              }
+            })
+            .catch(() => {});
+        }
+      })();
+    </script>
+  )
+}
