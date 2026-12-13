@@ -1,0 +1,148 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import VideoCard, { type YouTubeVideo } from '../components/VideoCard.astro';
+import youtubeData from '../data/youtube.json';
+import { SITE, formatDate } from '../data/site';
+
+const videos = (youtubeData.videos || []) as YouTubeVideo[];
+const playlists = youtubeData.playlists || [];
+const withBlogCount = videos.filter((v) => Boolean(v.companionPost)).length;
+---
+
+<BaseLayout
+  title="YouTube Video Hub"
+  description="Bike touring documentaries, Relive 3D routes, DJI drone tests, 360° VR captures, and Shorts synced automatically from @reginaldcheng."
+>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">YouTube Sync &middot; {SITE.links.youtube.replace('https://www.', '')}</div>
+          <h1 class="section-title" style="font-size: clamp(1.9rem, 3.8vw, 2.65rem);">
+            Videos, Bike Films &amp; Shorts
+          </h1>
+          <p class="section-desc">
+            Automatically synced from your YouTube channel and playlists via RSS ({videos.length} videos loaded &middot;
+            last synced {formatDate(youtubeData.syncedAt)}). Videos only load when clicked.
+          </p>
+        </div>
+
+        <a
+          href={SITE.links.youtube}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          Subscribe on YouTube &nearr;
+        </a>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" id="video-filters">
+          <button type="button" class="filter-btn active" data-pl="all">
+            All ({videos.length})
+          </button>
+          {
+            withBlogCount > 0 && (
+              <button type="button" class="filter-btn" data-pl="with-post">
+                With Ride Report ({withBlogCount})
+              </button>
+            )
+          }
+          {
+            playlists.map((pl) => (
+              <button type="button" class="filter-btn" data-pl={pl.slug}>
+                {pl.name} ({pl.count})
+              </button>
+            ))
+          }
+        </div>
+
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            id="video-search"
+            type="search"
+            class="search-input"
+            placeholder="Search videos, routes, gear..."
+            aria-label="Search YouTube videos"
+          />
+        </div>
+      </div>
+
+      <div class="card-grid" id="videos-grid">
+        {
+          videos.map((video) => (
+            <div
+              class="video-slot"
+              data-playlists={video.playlists.join(',')}
+              data-has-post={video.companionPost ? '1' : '0'}
+              data-search={`${video.title} ${video.description || ''} ${video.playlists.join(' ')}`.toLowerCase()}
+            >
+              <VideoCard video={video} />
+            </div>
+          ))
+        }
+      </div>
+
+      <div id="videos-empty" class="empty-box" style="display: none;">
+        No videos matched that filter.
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .empty-box {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    background: var(--bg-card);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    const slots = Array.from(document.querySelectorAll('#videos-grid .video-slot'));
+    const btns = Array.from(document.querySelectorAll('#video-filters .filter-btn'));
+    const search = document.getElementById('video-search');
+    const emptyEl = document.getElementById('videos-empty');
+    let active = 'all';
+
+    function filter() {
+      const q = (search?.value || '').trim().toLowerCase();
+      let shown = 0;
+
+      slots.forEach((slot) => {
+        const pls = (slot.dataset.playlists || '').split(',');
+        const hasPost = slot.dataset.hasPost === '1';
+        const hay = slot.dataset.search || '';
+        const okPl =
+          active === 'all' ||
+          (active === 'with-post' ? hasPost : pls.includes(active));
+        const okQ = !q || hay.includes(q);
+        const vis = okPl && okQ;
+        slot.style.display = vis ? '' : 'none';
+        if (vis) shown++;
+      });
+
+      if (emptyEl) emptyEl.style.display = shown === 0 ? 'block' : 'none';
+    }
+
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        active = btn.dataset.pl || 'all';
+        filter();
+      });
+    });
+
+    search?.addEventListener('input', filter);
+  })();
+</script>

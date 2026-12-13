@@ -1,0 +1,343 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import photosData from '../data/photos.json';
+import { formatDate } from '../data/site';
+
+const { flickr, blogPhotos } = photosData;
+const collections = flickr.collections || [];
+const flickrLatest = flickr.latest || [];
+const bikeCount = blogPhotos.filter((p) => p.category === 'biketour').length;
+---
+
+<BaseLayout
+  title="My Photos & Flickr Gallery"
+  description="Bike touring photography, landscapes, macro shots, and travel albums from Reginald Cheng's Flickr and ride reports."
+>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Photography &middot; Auto-Synced with Flickr</div>
+          <h1 class="section-title" style="font-size: clamp(1.9rem, 3.8vw, 2.65rem);">
+            My Photos
+          </h1>
+          <p class="section-desc" style="max-width: 66ch;">
+            “Of course from time to time I do enjoy taking photos of everywhere I go—so whenever I want to go back to the places I've been or reminisce an event, I scroll through.” Click any photo to view fullscreen.
+          </p>
+        </div>
+
+        <a
+          href={flickr.profileUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          Open Flickr Photostream &nearr;
+        </a>
+      </div>
+
+      {/* Curated Flickr Albums (migrated directly from Blogger My Photos) */}
+      <div style="margin-bottom: 3.2rem;">
+        <div class="section-header" style="margin-bottom: 1.1rem;">
+          <div>
+            <div class="section-eyebrow">Curated Sets</div>
+            <h2 class="section-title" style="font-size: 1.4rem;">Featured Flickr Collections</h2>
+          </div>
+        </div>
+
+        <div class="collections-grid">
+          {
+            collections.map((col) => (
+              <a
+                href={col.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="album-card"
+              >
+                <div class="album-cover">
+                  <img src={col.cover} alt={col.title} loading="lazy" />
+                  <span class="media-tag media-tag-accent album-badge">{col.tag}</span>
+                </div>
+                <div class="album-body">
+                  <h3>{col.title}</h3>
+                  <p>{col.subtitle}</p>
+                  <span class="album-link">View album on Flickr &nearr;</span>
+                </div>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+
+      {/* Latest Auto-Synced Flickr Photostream */}
+      {
+        flickrLatest.length > 0 && (
+          <div style="margin-bottom: 3.5rem;">
+            <div class="section-header" style="margin-bottom: 1.1rem;">
+              <div>
+                <div class="section-eyebrow">Live Photostream</div>
+                <h2 class="section-title" style="font-size: 1.4rem;">
+                  Latest Uploads from Flickr ({flickrLatest.length})
+                </h2>
+                <p class="section-desc">
+                  Automatically pulled from your public Flickr feed (last synced {formatDate(photosData.syncedAt)}).
+                </p>
+              </div>
+              <a
+                href={flickr.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="section-link"
+              >
+                See all on Flickr &nearr;
+              </a>
+            </div>
+
+            <div class="photo-grid">
+              {flickrLatest.map((photo) => (
+                <figure class="photo-tile">
+                  <img
+                    src={photo.thumb}
+                    data-full={photo.full}
+                    alt={photo.title}
+                    class="gallery-zoom"
+                    loading="lazy"
+                  />
+                  <figcaption class="photo-caption">
+                    <span>{formatDate(photo.dateTaken || photo.published)}</span>
+                    <a href={photo.url} target="_blank" rel="noopener noreferrer">
+                      Flickr &nearr;
+                    </a>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        )
+      }
+
+      {/* Highlights from Blog Ride Reports & Rescued Google Photos Albums */}
+      <div>
+        <div class="filter-bar">
+          <div>
+            <div class="section-eyebrow">From Ride Reports &amp; Google Photos</div>
+            <h2 class="section-title" style="font-size: 1.4rem;">
+              Story &amp; Ride Gallery ({blogPhotos.length})
+            </h2>
+          </div>
+
+          <div class="filter-pills" id="photo-filters">
+            <button type="button" class="filter-btn active" data-cat="all">
+              All ({blogPhotos.length})
+            </button>
+            <button type="button" class="filter-btn" data-cat="biketour">
+              Bike Touring ({bikeCount})
+            </button>
+            <button type="button" class="filter-btn" data-cat="other">
+              Travel &amp; Life ({blogPhotos.length - bikeCount})
+            </button>
+          </div>
+        </div>
+
+        <div class="photo-grid" id="blog-photo-grid">
+          {
+            blogPhotos.map((p) => (
+              <figure
+                class="photo-tile blog-photo-tile"
+                data-cat={p.category === 'biketour' ? 'biketour' : 'other'}
+              >
+                <img
+                  src={p.src}
+                  data-full={p.src}
+                  alt={p.postTitle}
+                  class="gallery-zoom"
+                  loading="lazy"
+                />
+                <figcaption class="photo-caption">
+                  <a href={`/posts/${p.postSlug}/`} title={p.postTitle} class="photo-story-link">
+                    {p.postTitle}
+                  </a>
+                  <span class="pill" style="padding: 0.14rem 0.48rem; font-size: 0.68rem;">
+                    {p.label}
+                  </span>
+                </figcaption>
+              </figure>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .collections-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+
+  .album-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+  }
+
+  .album-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+  }
+
+  .album-cover {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #0a0d12;
+  }
+
+  .album-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 400ms ease;
+  }
+
+  .album-card:hover .album-cover img {
+    transform: scale(1.05);
+  }
+
+  .album-badge {
+    position: absolute;
+    top: 0.65rem;
+    left: 0.65rem;
+  }
+
+  .album-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1rem 1.05rem 1.1rem;
+  }
+
+  .album-body h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  .album-body p {
+    margin: 0 0 0.85rem;
+    font-size: 0.83rem;
+    color: var(--text-secondary);
+    line-height: 1.48;
+  }
+
+  .album-link {
+    margin-top: auto;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--teal);
+  }
+
+  .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
+
+  .photo-tile {
+    margin: 0;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition), border-color var(--transition);
+  }
+
+  .photo-tile:hover {
+    transform: translateY(-3px);
+    border-color: var(--border-strong);
+  }
+
+  .photo-tile img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    cursor: zoom-in;
+    background: #0a0d12;
+    transition: transform 350ms ease;
+  }
+
+  .photo-tile:hover img {
+    transform: scale(1.03);
+  }
+
+  .photo-caption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.6rem 0.75rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .photo-caption a {
+    color: var(--teal);
+    font-weight: 600;
+  }
+
+  .photo-caption a:hover {
+    color: var(--accent);
+  }
+
+  .photo-story-link {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--text-secondary) !important;
+  }
+
+  .photo-story-link:hover {
+    color: var(--accent) !important;
+  }
+
+  @media (max-width: 1020px) {
+    .collections-grid,
+    .photo-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 600px) {
+    .collections-grid,
+    .photo-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    const btns = Array.from(document.querySelectorAll('#photo-filters .filter-btn'));
+    const tiles = Array.from(document.querySelectorAll('#blog-photo-grid .blog-photo-tile'));
+
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat || 'all';
+        tiles.forEach((tile) => {
+          tile.style.display = cat === 'all' || tile.dataset.cat === cat ? '' : 'none';
+        });
+      });
+    });
+  })();
+</script>

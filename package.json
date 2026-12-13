@@ -1,0 +1,25 @@
+{
+  "name": "reginaldcheng-hub",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Reginald Cheng — Unified Bike Touring, 360°, Drone & YouTube Hub powered by Astro",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "sync:youtube": "node scripts/sync-youtube.mjs",
+    "sync:photos": "node scripts/sync-photos.mjs",
+    "import:blogger": "node scripts/import-blogger.mjs",
+    "new:journal": "node scripts/new-journal.mjs",
+    "sync:all": "npm run import:blogger && npm run sync:youtube && npm run sync:photos"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.12",
+    "@astrojs/sitemap": "^3.4.1",
+    "astro": "^5.7.13"
+  },
+  "devDependencies": {
+    "cheerio": "^1.0.0",
+    "turndown": "^7.2.0"
+  }
+}

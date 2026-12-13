@@ -1,0 +1,586 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import VideoCard, { type YouTubeVideo } from '../components/VideoCard.astro';
+import { SITE, formatDate, labelToSlug } from '../data/site';
+import youtubeData from '../data/youtube.json';
+import media360Data from '../data/media360.json';
+import photosData from '../data/photos.json';
+
+const allPosts = (await getCollection('posts'))
+  .filter((p) => !p.data.unlisted)
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+
+const featuredPost =
+  allPosts.find((p) => p.data.featured) || allPosts[0];
+const feedPosts = allPosts.filter((p) => p.id !== featuredPost?.id);
+
+// Build label counts for filter pills
+const labelCounts = new Map<string, number>();
+for (const post of allPosts) {
+  for (const label of post.data.labels) {
+    labelCounts.set(label, (labelCounts.get(label) || 0) + 1);
+  }
+}
+const topLabels = Array.from(labelCounts.entries())
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 8);
+
+const videos = (youtubeData.videos || []) as YouTubeVideo[];
+const latestVideos = videos.slice(0, 6);
+const latestFlickr = (photosData.flickr?.latest || []).slice(0, 8);
+const totalPhotos = (photosData.flickr?.latest?.length || 0) + (photosData.blogPhotos?.length || 0);
+const total360 = (media360Data.videos360?.length || 0) + (media360Data.photos360?.length || 0);
+const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
+---
+
+<BaseLayout>
+  {/* Editorial Hero featuring latest flagship ride */}
+  {
+    featuredPost && (
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-card">
+            <img src={heroBg} alt={featuredPost.data.title} class="hero-bg" />
+            <div class="hero-scrim" />
+            <div class="hero-content">
+              <div class="hero-badges">
+                <span class="pill" style="background: var(--accent); color: #11151c;">
+                  Featured Ride Report
+                </span>
+                {featuredPost.data.labels.slice(0, 2).map((lbl) => (
+                  <span class="media-tag">{lbl}</span>
+                ))}
+                {featuredPost.data.youtubeId && (
+                  <span class="media-tag">&#9654; Includes Film</span>
+                )}
+                {featuredPost.data.kuulaUrls.length > 0 && (
+                  <span class="media-tag">360° Interactive</span>
+                )}
+              </div>
+
+              <h1 class="hero-title">{featuredPost.data.title}</h1>
+              <p class="hero-excerpt">{featuredPost.data.description}</p>
+
+              <div class="hero-meta">
+                <span>{formatDate(featuredPost.data.pubDate)}</span>
+                <span>&middot;</span>
+                <span>{featuredPost.data.readingTime} min read</span>
+                {featuredPost.data.photoCount > 0 && (
+                  <>
+                    <span>&middot;</span>
+                    <span>{featuredPost.data.photoCount} photos</span>
+                  </>
+                )}
+              </div>
+
+              <div class="hero-actions">
+                <a href={`/posts/${featuredPost.data.slug || featuredPost.id}/`} class="btn btn-primary">
+                  Read Ride Report &rarr;
+                </a>
+                {featuredPost.data.youtubeId && (
+                  <a
+                    href={`https://www.youtube.com/watch?v=${featuredPost.data.youtubeId}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-hero-ghost"
+                  >
+                    &#9654; Watch Film on YouTube
+                  </a>
+                )}
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-strip">
+            <a href="#stories" class="stat-pill">
+              <strong>{allPosts.length}</strong>
+              <span>Blog Stories</span>
+            </a>
+            <a href="/videos/" class="stat-pill">
+              <strong>{videos.length}</strong>
+              <span>Synced YouTube Videos</span>
+            </a>
+            <a href="/photos/" class="stat-pill">
+              <strong>{totalPhotos}+</strong>
+              <span>Flickr &amp; Ride Photos</span>
+            </a>
+            <a href="/360/" class="stat-pill">
+              <strong>{total360}</strong>
+              <span>360° VR &amp; Panoramas</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {/* Live Synced YouTube Rail */}
+  <section class="section" style="padding-top: 2.2rem;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">
+            <span class="dot-yt" /> Auto-Synced from {SITE.links.youtube.replace('https://www.', '')}
+          </div>
+          <h2 class="section-title">Latest Films, Rides &amp; Shorts</h2>
+          <p class="section-desc">
+            Zero-lag click-to-play embeds pulled from your YouTube channel &amp; playlists, cross-linked to companion ride reports.
+          </p>
+        </div>
+        <a href="/videos/" class="section-link">Explore all {videos.length} videos &rarr;</a>
+      </div>
+
+      <div class="card-grid">
+        {latestVideos.map((video) => <VideoCard video={video} />)}
+      </div>
+    </div>
+  </section>
+
+  {/* Filterable Blog Stories Grid */}
+  <section id="stories" class="section" style="padding-top: 1.5rem;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Adventure Journal</div>
+          <h2 class="section-title">Stories, Ride Logs &amp; Field Notes</h2>
+          <p class="section-desc">
+            Filter by topic or search across {allPosts.length} posts spanning bike tours, drone tests, photography, and personal logs.
+          </p>
+        </div>
+        <a href="/topics/biketour/" class="section-link">Browse by topic &rarr;</a>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" id="post-filters">
+          <button type="button" class="filter-btn active" data-filter="all">
+            All ({feedPosts.length})
+          </button>
+          {
+            topLabels.map(([label, count]) => (
+              <button type="button" class="filter-btn" data-filter={label.toLowerCase()}>
+                {label} ({count})
+              </button>
+            ))
+          }
+        </div>
+
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            id="post-search"
+            type="search"
+            class="search-input"
+            placeholder="Search rides, gear, places..."
+            aria-label="Search blog posts"
+          />
+        </div>
+      </div>
+
+      <div class="card-grid" id="posts-grid">
+        {feedPosts.map((post) => <PostCard post={post} />)}
+      </div>
+
+      <div id="posts-empty" class="empty-state" style="display: none;">
+        No posts matched your filter. Try clearing the search or choosing another topic.
+      </div>
+
+      <div style="text-align: center; margin-top: 2rem;" id="load-more-wrap">
+        <button type="button" id="load-more-btn" class="btn btn-secondary">
+          Show all {feedPosts.length} stories
+        </button>
+      </div>
+    </div>
+  </section>
+
+  {/* Latest Photos Strip (Synced from Flickr) */}
+  {
+    latestFlickr.length > 0 && (
+      <section class="section" style="padding-top: 1.2rem;">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="section-eyebrow">Photography &middot; Synced with Flickr</div>
+              <h2 class="section-title">Recent Shots from the Road</h2>
+              <p class="section-desc">
+                Pulled from your Flickr photostream alongside your curated Landscapes, Macros, and Bike Touring albums.
+              </p>
+            </div>
+            <a href="/photos/" class="section-link">Open full photo gallery &rarr;</a>
+          </div>
+
+          <div class="home-photo-strip">
+            {latestFlickr.map((photo) => (
+              <img
+                src={photo.thumb}
+                data-full={photo.full}
+                alt={photo.title}
+                class="home-photo-item gallery-zoom"
+                loading="lazy"
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {/* Unified Channels & Routes Strip (replaces cramped sidebar drawer) */}
+  <section class="section" style="padding-top: 1.5rem;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Connected Ecosystem</div>
+          <h2 class="section-title">Routes, VR Captures &amp; Channels</h2>
+        </div>
+      </div>
+
+      <div class="channels-grid">
+        <a href={SITE.links.youtube} target="_blank" rel="noopener noreferrer" class="channel-card">
+          <span class="channel-icon yt">▶</span>
+          <div>
+            <h3>YouTube @reginaldcheng</h3>
+            <p>Full-length Luzon bike tour documentaries, Relive 3D flyovers, drone tests &amp; Shorts.</p>
+          </div>
+        </a>
+
+        <a href="/360/" class="channel-card">
+          <span class="channel-icon teal">360°</span>
+          <div>
+            <h3>360° VR &amp; Panorama Atlas</h3>
+            <p>Instant click-to-play gallery of {total360} 360° VR clips and interactive Kuula panoramas.</p>
+          </div>
+        </a>
+
+        <a href={SITE.links.strava} target="_blank" rel="noopener noreferrer" class="channel-card">
+          <span class="channel-icon amber">⚡</span>
+          <div>
+            <h3>Strava Activities</h3>
+            <p>Distance logs, climb profiles, and ride stats from weekend loops and multi-day tours.</p>
+          </div>
+        </a>
+
+        <a href={SITE.links.komoot} target="_blank" rel="noopener noreferrer" class="channel-card">
+          <span class="channel-icon green">🧭</span>
+          <div>
+            <h3>Komoot Route Maps</h3>
+            <p>Planned cycling routes and GPX tracks across Laguna, Batangas, Quezon &amp; Northern Luzon.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero-section {
+    padding-top: 1.5rem;
+  }
+
+  .hero-card {
+    position: relative;
+    min-height: 455px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    border: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-lg);
+    background: #0d1117;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+  }
+
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(10, 14, 20, 0.18) 0%,
+      rgba(10, 14, 20, 0.58) 45%,
+      rgba(10, 14, 20, 0.94) 100%
+    );
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    max-width: 780px;
+    color: #f8fafc;
+  }
+
+  .hero-badges {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero-title {
+    margin: 0 0 0.75rem;
+    font-size: clamp(1.8rem, 4vw, 2.95rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+  }
+
+  .hero-excerpt {
+    margin: 0 0 1rem;
+    font-size: clamp(0.95rem, 1.5vw, 1.08rem);
+    color: rgba(241, 245, 249, 0.88);
+    line-height: 1.6;
+  }
+
+  .hero-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    font-size: 0.84rem;
+    color: rgba(226, 232, 240, 0.78);
+    margin-bottom: 1.35rem;
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-hero-ghost {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.25);
+  }
+
+  .btn-hero-ghost:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  .stats-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.15rem;
+  }
+
+  .stat-pill {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55rem;
+    padding: 0.95rem 1.15rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    transition: border-color var(--transition), transform var(--transition);
+  }
+
+  .stat-pill:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+
+  .stat-pill strong {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--accent);
+  }
+
+  .stat-pill span {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .dot-yt {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--yt-red);
+    display: inline-block;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    background: var(--bg-card);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+  }
+
+  .channels-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+
+  .home-photo-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+
+  .home-photo-item {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    cursor: zoom-in;
+    transition: transform var(--transition), border-color var(--transition);
+  }
+
+  .home-photo-item:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+  }
+
+  .channel-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    transition: transform var(--transition), border-color var(--transition), background var(--transition);
+  }
+
+  .channel-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    background: var(--bg-card-hover);
+  }
+
+  .channel-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+  }
+
+  .channel-icon.yt {
+    background: rgba(239, 68, 68, 0.16);
+    color: #f87171;
+  }
+
+  .channel-icon.teal {
+    background: var(--teal-soft);
+    color: var(--teal);
+    font-size: 0.82rem;
+  }
+
+  .channel-icon.amber {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  .channel-icon.green {
+    background: rgba(34, 197, 94, 0.15);
+    color: #4ade80;
+  }
+
+  .channel-card h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.02rem;
+    font-weight: 700;
+  }
+
+  .channel-card p {
+    margin: 0;
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+  }
+
+  @media (max-width: 900px) {
+    .stats-strip,
+    .home-photo-strip {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .channels-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    const cards = Array.from(document.querySelectorAll('#posts-grid .post-card'));
+    const filterBtns = Array.from(document.querySelectorAll('#post-filters .filter-btn'));
+    const searchInput = document.getElementById('post-search');
+    const emptyEl = document.getElementById('posts-empty');
+    const loadMoreWrap = document.getElementById('load-more-wrap');
+    const loadMoreBtn = document.getElementById('load-more-btn');
+
+    let activeFilter = 'all';
+    let showAll = false;
+    const INITIAL_LIMIT = 12;
+
+    function applyFilters() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      let matched = 0;
+
+      cards.forEach((card) => {
+        const labels = (card.dataset.labels || '').split(',');
+        const hay = card.dataset.search || '';
+        const matchesFilter = activeFilter === 'all' || labels.includes(activeFilter);
+        const matchesSearch = !q || hay.includes(q);
+        const visible = matchesFilter && matchesSearch;
+
+        if (visible) {
+          matched++;
+          const shouldHideForPaging =
+            activeFilter === 'all' && !q && !showAll && matched > INITIAL_LIMIT;
+          card.style.display = shouldHideForPaging ? 'none' : '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      if (emptyEl) emptyEl.style.display = matched === 0 ? 'block' : 'none';
+      if (loadMoreWrap) {
+        loadMoreWrap.style.display =
+          activeFilter === 'all' && !q && !showAll && matched > INITIAL_LIMIT ? 'block' : 'none';
+      }
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.dataset.filter || 'all';
+        applyFilters();
+      });
+    });
+
+    searchInput?.addEventListener('input', applyFilters);
+    loadMoreBtn?.addEventListener('click', () => {
+      showAll = true;
+      applyFilters();
+    });
+
+    applyFilters();
+  })();
+</script>

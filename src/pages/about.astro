@@ -1,0 +1,200 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+
+const kitItems = [
+  {
+    category: 'Bike Touring',
+    title: 'Touring Setup & Racks',
+    detail:
+      'Long-distance touring bike equipped with front/rear pannier racks (RackEnRoll upgrade) built for multi-day Luzon loops from Manila to Matnog, Aparri, Pagudpud, and Calatagan.',
+  },
+  {
+    category: 'Aerial Video',
+    title: 'DJI Neo 2',
+    detail:
+      'Ultra-compact drone for sunset coastal sweeps, 4K/60fps low-light tests, and quick road-side aerial perspectives without heavy touring pack weight.',
+  },
+  {
+    category: 'Immersive 360°',
+    title: '360° VR & Action Cams',
+    detail:
+      '360° camera + Insta360 Ace Pro for immersive VR-headset rides, Kuula interactive panoramas, and handlebar POV telemetry overlays.',
+  },
+  {
+    category: 'Stills & Travel',
+    title: 'Canon M50 Mark II + Sigma 16mm f/1.4',
+    detail:
+      'Compact mirrorless kit for travel photography, coffee stops, portraits, and street scenes (from Philippine coastal towns to Osaka and Nara).',
+  },
+];
+---
+
+<BaseLayout
+  title="About, Gear & Academics"
+  description="About Reginald Cheng — Professor, Open Source Enthusiast, Bike Tourer, and Visual Storyteller."
+>
+  <section class="section">
+    <div class="container" style="max-width: 960px;">
+      {/* Profile Hero */}
+      <div class="about-hero">
+        <img src={SITE.avatar} alt={SITE.author} class="about-avatar" width="128" height="128" />
+        <div>
+          <div class="section-eyebrow">About Reginald Cheng</div>
+          <h1 class="section-title" style="font-size: clamp(1.9rem, 3.6vw, 2.55rem); margin-bottom: 0.65rem;">
+            Professor, Open Source Enthusiast &amp; Bike Tourer
+          </h1>
+          <p style="margin: 0 0 1rem; color: var(--text-secondary); font-size: 1rem;">
+            Gen X dad of two teens, Fire Dragon, coffee &amp; pasta fan, beach seeker, and sometimes geek.
+            This site brings together my long-form ride reports, travel photography, 360° VR captures,
+            and YouTube films under one roof.
+          </p>
+          <div class="about-links">
+            <a href={SITE.links.youtube} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              YouTube @reginaldcheng &nearr;
+            </a>
+            <a href={SITE.links.strava} target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Strava &nearr;
+            </a>
+            <a href={SITE.links.komoot} target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Komoot &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Bike & Camera Gear Kit */}
+      <div class="about-block">
+        <div class="section-eyebrow">What's in the Panniers</div>
+        <h2 class="section-title" style="margin-bottom: 1.2rem;">Bike Touring &amp; Media Kit</h2>
+        <div class="card-grid card-grid-2">
+          {
+            kitItems.map((item) => (
+              <div class="kit-card">
+                <span class="pill">{item.category}</span>
+                <h3>{item.title}</h3>
+                <p>{item.detail}</p>
+              </div>
+            ))
+          }
+        </div>
+        <p style="margin-top: 0.9rem; font-size: 0.84rem; color: var(--text-muted);">
+          Tip: You can customize your exact bike specs, gear links, and academic bio anytime by editing
+          <code>src/pages/about.astro</code>.
+        </p>
+      </div>
+
+      {/* Academics & Open Source Section (replaces old broken /p/academics.html) */}
+      <div class="about-block" id="academics">
+        <div class="section-eyebrow">Teaching &amp; Tech</div>
+        <h2 class="section-title" style="margin-bottom: 0.8rem;">Academics &amp; Open Source</h2>
+        <div class="academics-card">
+          <p>
+            Beyond the highway and coastal bike tours, I teach as a professor and explore open-source software,
+            self-hosted tools, and creative tech experiments. Previously this lived under a separate
+            <code>Academics</code> tab and YouTube channel — now you can link course resources, lecture
+            playlists, and technical write-ups right here alongside your personal archive.
+          </p>
+          <div style="display: flex; gap: 0.7rem; flex-wrap: wrap; margin-top: 1rem;">
+            <a href="/topics/work/" class="btn btn-secondary">Work &amp; Awards Posts &rarr;</a>
+            <a href="/topics/technical/" class="btn btn-secondary">Technical Notes &rarr;</a>
+            {
+              SITE.links.academicsYoutube &&
+                SITE.links.academicsYoutube !== SITE.links.youtube && (
+                  <a
+                    href={SITE.links.academicsYoutube}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                  >
+                    Academics YouTube Channel &nearr;
+                  </a>
+                )
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .about-hero {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.8rem;
+    padding: 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-lg);
+    margin-bottom: 2.8rem;
+  }
+
+  .about-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent);
+    flex-shrink: 0;
+  }
+
+  .about-links {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+  }
+
+  .about-block {
+    margin-bottom: 2.8rem;
+  }
+
+  .kit-card {
+    padding: 1.35rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+  }
+
+  .kit-card h3 {
+    margin: 0.7rem 0 0.45rem;
+    font-size: 1.08rem;
+    font-weight: 700;
+  }
+
+  .kit-card p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+  }
+
+  .academics-card {
+    padding: 1.5rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--teal);
+    border-radius: var(--radius-md);
+  }
+
+  .academics-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.96rem;
+  }
+
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.85em;
+    background: var(--surface-subtle);
+    padding: 0.15em 0.4em;
+    border-radius: 5px;
+    color: var(--teal);
+  }
+
+  @media (max-width: 700px) {
+    .about-hero {
+      flex-direction: column;
+      padding: 1.4rem;
+    }
+  }
+</style>

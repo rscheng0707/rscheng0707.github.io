@@ -1,0 +1,103 @@
+---
+import '../styles/global.css';
+import { SITE } from '../data/site';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+}
+
+const {
+  title = `${SITE.title} — Bike Touring, 360° & Video Journal`,
+  description = SITE.description,
+  image = SITE.heroBanner,
+} = Astro.props;
+
+const fullTitle = title.includes(SITE.title) ? title : `${title} | ${SITE.title}`;
+---
+
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={image} />
+    <meta property="og:type" content="website" />
+    <link rel="alternate" type="application/rss+xml" title={SITE.title} href="/rss.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script is:inline>
+      (function () {
+        const stored = localStorage.getItem('rc-theme');
+        const theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <Header />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+
+    <div id="lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Image preview">
+      <img id="lightbox-img" alt="" />
+    </div>
+
+    <script is:inline>
+      // Global click-to-play handler for all Lite YouTube facades (zero iframe bloat until clicked)
+      document.addEventListener('click', (event) => {
+        const yt = event.target.closest('.lite-yt');
+        if (yt && !yt.dataset.loaded) {
+          const id = yt.dataset.ytId;
+          const title = yt.dataset.ytTitle || 'YouTube video player';
+          if (!id) return;
+          yt.dataset.loaded = '1';
+          const iframe = document.createElement('iframe');
+          iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+          iframe.title = title;
+          iframe.allow =
+            'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          iframe.allowFullscreen = true;
+          yt.innerHTML = '';
+          yt.appendChild(iframe);
+          return;
+        }
+
+        // Lightbox for article and gallery photos
+        const img = event.target.closest('.prose img, img.gallery-zoom');
+        const lb = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lightbox-img');
+        if (img && lb && lbImg && !img.closest('.lite-yt')) {
+          lbImg.src = img.dataset.full || img.src;
+          lbImg.alt = img.alt || '';
+          lb.classList.add('open');
+          return;
+        }
+
+        if (lb && lb.classList.contains('open') && event.target.closest('#lightbox')) {
+          lb.classList.remove('open');
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          document.getElementById('lightbox')?.classList.remove('open');
+        }
+      });
+    </script>
+  </body>
+</html>

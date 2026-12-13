@@ -1,0 +1,75 @@
+---
+import { SITE } from '../data/site';
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="/" class="brand" style="margin-bottom: 0.85rem;">
+          <img src={SITE.avatar} alt={SITE.title} class="brand-avatar" width="36" height="36" />
+          <span class="brand-text">
+            <span class="brand-name">{SITE.title}</span>
+            <span class="brand-sub">{SITE.shortRole}</span>
+          </span>
+        </a>
+        <p style="margin: 0.7rem 0 0; color: var(--text-secondary); font-size: 0.9rem; max-width: 38ch;">
+          {SITE.tagline} Built with Astro — unifying written ride reports, photos, 360° VR captures, and YouTube films.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="/">All Stories</a></li>
+          <li><a href="/journal/">Journal &amp; Logbook</a></li>
+          <li><a href="/topics/biketour/">Bike Touring Reports</a></li>
+          <li><a href="/videos/">YouTube Video Hub</a></li>
+          <li><a href="/photos/">My Photos &amp; Flickr</a></li>
+          <li><a href="/360/">360° &amp; VR Gallery</a></li>
+          <li><a href="/about/">About, Gear &amp; Academics</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Channels &amp; Routes</h3>
+        <ul class="footer-links">
+          <li>
+            <a href={SITE.links.youtube} target="_blank" rel="noopener noreferrer">
+              YouTube (@reginaldcheng)
+            </a>
+          </li>
+          <li>
+            <a href={SITE.links.flickr} target="_blank" rel="noopener noreferrer">
+              Flickr Photostream
+            </a>
+          </li>
+          <li>
+            <a href={SITE.links.strava} target="_blank" rel="noopener noreferrer">
+              Strava Profile
+            </a>
+          </li>
+          <li>
+            <a href={SITE.links.komoot} target="_blank" rel="noopener noreferrer">
+              Komoot Routes
+            </a>
+          </li>
+          <li>
+            <a href={SITE.links.blogger} target="_blank" rel="noopener noreferrer">
+              Original Blogger Archive
+            </a>
+          </li>
+          <li>
+            <a href="/rss.xml">RSS Feed</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; {year} {SITE.author}. Open-source static hub built with Astro.</span>
+      <span>Auto-syncs YouTube playlists via RSS &middot; Zero-lag click-to-play embeds</span>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,92 @@
+---
+import LiteYouTube from './LiteYouTube.astro';
+import { formatDate, formatViews } from '../data/site';
+
+export interface YouTubeVideo {
+  id: string;
+  title: string;
+  url: string;
+  published: string;
+  description?: string;
+  views: number;
+  isShort: boolean;
+  is360: boolean;
+  playlists: string[];
+  companionPost?: {
+    slug: string;
+    title: string;
+  } | null;
+}
+
+interface Props {
+  video: YouTubeVideo;
+}
+
+const { video } = Astro.props;
+const badge = video.is360
+  ? '360° VR'
+  : video.isShort
+    ? 'Short'
+    : video.playlists.includes('bike-touring')
+      ? 'Bike Tour'
+      : video.playlists.includes('relive')
+        ? 'Relive 3D'
+        : video.playlists.includes('drone')
+          ? 'Drone'
+          : undefined;
+---
+
+<article
+  class="card video-card"
+  data-playlists={video.playlists.join(',')}
+  data-search={`${video.title} ${video.description || ''} ${video.playlists.join(' ')}`.toLowerCase()}
+>
+  <div style="padding: 0.7rem 0.7rem 0;">
+    <LiteYouTube id={video.id} title={video.title} badge={badge} />
+  </div>
+
+  <div class="card-body" style="padding-top: 0.9rem;">
+    <div class="card-meta">
+      {video.published && <time datetime={video.published}>{formatDate(video.published)}</time>}
+      {video.views > 0 && (
+        <>
+          <span>&middot;</span>
+          <span>{formatViews(video.views)}</span>
+        </>
+      )}
+    </div>
+
+    <h3 class="card-title" style="font-size: 0.98rem;">{video.title}</h3>
+
+    <div class="card-footer" style="padding-top: 0.7rem;">
+      {
+        video.companionPost ? (
+          <a href={`/posts/${video.companionPost.slug}/`} class="pill pill-teal">
+            Read ride report &rarr;
+          </a>
+        ) : (
+          <a
+            href={video.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            style="color: var(--text-secondary);"
+          >
+            Watch on YouTube &nearr;
+          </a>
+        )
+      }
+      {
+        video.companionPost && (
+          <a
+            href={video.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            style="color: var(--text-muted); font-size: 0.76rem;"
+          >
+            YouTube &nearr;
+          </a>
+        )
+      }
+    </div>
+  </div>
+</article>

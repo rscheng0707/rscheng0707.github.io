@@ -1,0 +1,79 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { labelToSlug } from '../../data/site';
+
+export async function getStaticPaths() {
+  const posts = (await getCollection('posts'))
+    .filter((p) => !p.data.unlisted)
+    .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+
+  const labelMap = new Map<string, { name: string; slug: string; count: number }>();
+  for (const post of posts) {
+    for (const lbl of post.data.labels) {
+      const slug = labelToSlug(lbl);
+      const existing = labelMap.get(slug);
+      if (existing) {
+        existing.count++;
+      } else {
+        labelMap.set(slug, { name: lbl, slug, count: 1 });
+      }
+    }
+  }
+
+  const allTopics = Array.from(labelMap.values()).sort((a, b) => b.count - a.count);
+
+  return allTopics.map((topic) => ({
+    params: { topic: topic.slug },
+    props: {
+      topic,
+      allTopics,
+      posts: posts.filter((p) =>
+        p.data.labels.some((lbl) => labelToSlug(lbl) === topic.slug)
+      ),
+    },
+  }));
+}
+
+const { topic, allTopics, posts } = Astro.props;
+---
+
+<BaseLayout
+  title={`${topic.name} Stories`}
+  description={`Browse ${posts.length} stories and adventure logs tagged ${topic.name} by Reginald Cheng.`}
+>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Topic Archive</div>
+          <h1 class="section-title" style="font-size: clamp(1.9rem, 3.8vw, 2.65rem);">
+            {topic.name}
+          </h1>
+          <p class="section-desc">
+            {posts.length} {posts.length === 1 ? 'post' : 'posts'} tagged #{topic.name}.
+          </p>
+        </div>
+        <a href="/" class="section-link">&larr; Back to all stories</a>
+      </div>
+
+      <div class="filter-pills" style="margin-bottom: 2rem;">
+        {
+          allTopics.map((t) => (
+            <a
+              href={`/topics/${t.slug}/`}
+              class:list={['filter-btn', { active: t.slug === topic.slug }]}
+            >
+              {t.name} ({t.count})
+            </a>
+          ))
+        }
+      </div>
+
+      <div class="card-grid">
+        {posts.map((post) => <PostCard post={post} />)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

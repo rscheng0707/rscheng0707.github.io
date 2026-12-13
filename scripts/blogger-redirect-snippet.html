@@ -1,0 +1,54 @@
+<!--
+  Smart Blogger-to-GitHub-Pages Redirect Snippet
+  ==============================================
+  HOW TO USE:
+  1. Replace `YOUR-USERNAME.github.io` below with your live GitHub Pages URL (or custom domain).
+  2. In Blogger Dashboard -> Theme -> Backup your current theme first!
+  3. Click Theme -> Edit HTML, and paste this block right after `<head>`.
+  4. Save! Old Blogger post links, labels, and pages will map directly to their new pages.
+-->
+<script>
+//<![CDATA[
+(function () {
+  var NEW_BASE = 'https://YOUR-USERNAME.github.io';
+  var path = window.location.pathname || '/';
+  var target = NEW_BASE + '/';
+
+  // 1. Individual Blogger posts: /YYYY/MM/post-slug.html -> /posts/post-slug/
+  var postMatch = path.match(/^\/\d{4}\/\d{2}\/([^\/]+)\.html$/i);
+  if (postMatch && postMatch[1]) {
+    target = NEW_BASE + '/posts/' + postMatch[1].toLowerCase() + '/';
+  }
+  // 2. Static Blogger pages
+  else if (path.indexOf('/p/my-photos') === 0) {
+    target = NEW_BASE + '/photos/';
+  } else if (path.indexOf('/p/raw-360-videos') === 0 || path.indexOf('/p/360-photos') === 0) {
+    target = NEW_BASE + '/360/';
+  } else if (path.indexOf('/p/academics') === 0) {
+    target = NEW_BASE + '/about/#academics';
+  }
+  // 3. Label archives: /search/label/BikeTour -> /topics/biketour/
+  else {
+    var labelMatch = path.match(/^\/search\/label\/([^\/]+)/i);
+    if (labelMatch && labelMatch[1]) {
+      var slug = decodeURIComponent(labelMatch[1])
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+      target = NEW_BASE + '/topics/' + slug + '/';
+    }
+  }
+
+  // Canonical link for search engines + immediate redirect
+  var link = document.createElement('link');
+  link.rel = 'canonical';
+  link.href = target;
+  document.head.appendChild(link);
+
+  window.location.replace(target);
+})();
+//]]>
+</script>
+<noscript>
+  <meta http-equiv="refresh" content="0; url=https://YOUR-USERNAME.github.io/" />
+</noscript>

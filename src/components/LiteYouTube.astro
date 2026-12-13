@@ -1,0 +1,28 @@
+---
+interface Props {
+  id: string;
+  title: string;
+  badge?: string;
+}
+
+const { id, title, badge } = Astro.props;
+const thumb = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+---
+
+<div class="lite-yt" data-yt-id={id} data-yt-title={title}>
+  <img src={thumb} alt={title} loading="lazy" />
+  {
+    badge && (
+      <div class="card-media-badges">
+        <span class="media-tag media-tag-accent">{badge}</span>
+      </div>
+    )
+  }
+  <div class="lite-yt-overlay">
+    <button type="button" class="lite-yt-play" aria-label={`Play ${title}`}>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M8 5.14v14l11-7-11-7Z"></path>
+      </svg>
+    </button>
+  </div>
+</div>

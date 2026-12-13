@@ -1,0 +1,2690 @@
+{
+  "syncedAt": "2026-12-13T14:54:31.075Z",
+  "channel": {
+    "id": "UCgVH3VBFj23twy6sBE1tMMw",
+    "handle": "@reginaldcheng",
+    "name": "Reginald Cheng",
+    "url": "https://www.youtube.com/@reginaldcheng"
+  },
+  "playlists": [
+    {
+      "id": "PLCn5sX3pb7U0S9hmcfugyCr94pv20Rj7u",
+      "slug": "bike-touring",
+      "name": "Bike Touring Adventures",
+      "url": "https://www.youtube.com/playlist?list=PLCn5sX3pb7U0S9hmcfugyCr94pv20Rj7u",
+      "count": 42
+    },
+    {
+      "id": "PLCn5sX3pb7U1W3uxBMWhaDO-KUeqs9rrh",
+      "slug": "360-vr",
+      "name": "360 Video (VR Headsets)",
+      "url": "https://www.youtube.com/playlist?list=PLCn5sX3pb7U1W3uxBMWhaDO-KUeqs9rrh",
+      "count": 15
+    },
+    {
+      "id": "PLCn5sX3pb7U3LpfzCO3RCqroM7_SXNZlh",
+      "slug": "random-rides",
+      "name": "Random Rides",
+      "url": "https://www.youtube.com/playlist?list=PLCn5sX3pb7U3LpfzCO3RCqroM7_SXNZlh",
+      "count": 13
+    },
+    {
+      "id": "PLCn5sX3pb7U3wwBfOdFZ9WUTpdy_PONrZ",
+      "slug": "shorts",
+      "name": "Shorts",
+      "url": "https://www.youtube.com/playlist?list=PLCn5sX3pb7U3wwBfOdFZ9WUTpdy_PONrZ",
+      "count": 15
+    },
+    {
+      "id": "PLCn5sX3pb7U3PuqzGUtS82gVRr7Bi2Ky-",
+      "slug": "relive",
+      "name": "Relive 3D Routes",
+      "url": "https://www.youtube.com/playlist?list=PLCn5sX3pb7U3PuqzGUtS82gVRr7Bi2Ky-",
+      "count": 4
+    },
+    {
+      "id": "PLCn5sX3pb7U1jJbiD_XAhAewLgRpBtelB",
+      "slug": "drone",
+      "name": "Drone Tests",
+      "url": "https://www.youtube.com/playlist?list=PLCn5sX3pb7U1jJbiD_XAhAewLgRpBtelB",
+      "count": 3
+    },
+    {
+      "id": "PLCn5sX3pb7U0HbW3VNjbJR3YNFszDB_rM",
+      "slug": "random-videos",
+      "name": "Random & Archive",
+      "url": "https://www.youtube.com/playlist?list=PLCn5sX3pb7U0HbW3VNjbJR3YNFszDB_rM",
+      "count": 32
+    }
+  ],
+  "videos": [
+    {
+      "id": "C_K__LmAGYM",
+      "title": "Jimbaran Beach, Bali Indonesia [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=C_K__LmAGYM",
+      "published": "2026-10-30T12:56:36+00:00",
+      "updated": "2026-10-30T12:57:00+00:00",
+      "description": "Just strolling at the shors of #jimbaranbeach  #baliindonesia",
+      "views": 46,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/C_K__LmAGYM/hqdefault.jpg",
+      "playlists": [
+        "latest",
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "94y-ygbJL7M",
+      "title": "Uluwatu Temple in 8K",
+      "url": "https://www.youtube.com/watch?v=94y-ygbJL7M",
+      "published": "2026-10-30T11:00:52+00:00",
+      "updated": "2026-11-29T15:56:00+00:00",
+      "description": "Waiting for the Kecak dance at Uluwatu Temple and enjoying the majestic view. Play in 8k settings\n\n#baliindonesia #uluwatutemple",
+      "views": 16,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/94y-ygbJL7M/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "pvhiunJrEkE",
+      "title": "Team Building - Silang Cavite 2026",
+      "url": "https://www.youtube.com/watch?v=pvhiunJrEkE",
+      "published": "2026-08-29T04:56:35+00:00",
+      "updated": "2026-10-15T10:33:10+00:00",
+      "description": "Sa wakas at kahit paano after 3 months eh medyo nakalayo din tayo nang ride :)\n\n00:00 - Starting the Rainy Ride to Silang\n01:02 - Navigating Traffic on Marcos Highway & Roxas Blvd\n02:22 - Quick Stopover at CCP\n03:37 - Riding Through Aguinaldo Highway & Imus\n04",
+      "views": 138,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/pvhiunJrEkE/hqdefault.jpg",
+      "playlists": [
+        "latest",
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "fu99MoS0AKQ",
+      "title": "Monsoon Nights #citycycling #nightride",
+      "url": "https://www.youtube.com/shorts/fu99MoS0AKQ",
+      "published": "2026-08-16T23:34:38+00:00",
+      "updated": "2026-12-01T12:27:47+00:00",
+      "description": "",
+      "views": 53,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/fu99MoS0AKQ/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "b5afLLow5MM",
+      "title": "Exploring the heart of historic #narajapan",
+      "url": "https://www.youtube.com/watch?v=b5afLLow5MM",
+      "published": "2026-07-28T10:59:33+00:00",
+      "updated": "2026-11-30T18:26:37+00:00",
+      "description": "",
+      "views": 14,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/b5afLLow5MM/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "0EscP3iDrFw",
+      "title": "#Kirin Nights",
+      "url": "https://www.youtube.com/shorts/0EscP3iDrFw",
+      "published": "2026-07-28T04:38:27+00:00",
+      "updated": "2026-10-04T08:20:45+00:00",
+      "description": "",
+      "views": 64,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/0EscP3iDrFw/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "YvalQqP6K4o",
+      "title": "Osaka Kaiyukan Aquarium photodumps #canonm50mark2 #sigma16mmf14",
+      "url": "https://www.youtube.com/shorts/YvalQqP6K4o",
+      "published": "2026-07-26T11:11:19+00:00",
+      "updated": "2026-11-24T22:11:24+00:00",
+      "description": "",
+      "views": 35,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/YvalQqP6K4o/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "gxnvCTRViQk",
+      "title": "Tsutenkaku photodumps from my old #canonm50mark2 #sigma16mmf14",
+      "url": "https://www.youtube.com/shorts/gxnvCTRViQk",
+      "published": "2026-07-26T11:08:58+00:00",
+      "updated": "2026-12-01T12:20:11+00:00",
+      "description": "",
+      "views": 312,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/gxnvCTRViQk/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "QDJapzCcwJ0",
+      "title": "A glimpse of #Osaka #Kaiyukan #aquarium",
+      "url": "https://www.youtube.com/shorts/QDJapzCcwJ0",
+      "published": "2026-07-25T16:21:13+00:00",
+      "updated": "2026-11-30T14:44:21+00:00",
+      "description": "",
+      "views": 157,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/QDJapzCcwJ0/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "79rLPzd-_4Q",
+      "title": "When in #Osaka #Dotonbori #Umeda #Narra",
+      "url": "https://www.youtube.com/shorts/79rLPzd-_4Q",
+      "published": "2026-07-24T13:14:52+00:00",
+      "updated": "2026-10-02T02:30:12+00:00",
+      "description": "",
+      "views": 1072,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/79rLPzd-_4Q/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "xWJunfzG2PY",
+      "title": "Calatagan Biketour May 2026",
+      "url": "https://www.youtube.com/watch?v=xWJunfzG2PY",
+      "published": "2026-05-16T16:07:24+00:00",
+      "updated": "2026-10-15T05:13:58+00:00",
+      "description": "Looking for a great cycling destination with a beach and camping experience? Calatagan in Batangas might just be the perfect ride for you!\n\nThis 150km route from Manila takes you through Cavite and down to the tip of Batangas passing through scenic roads, loca",
+      "views": 219,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/xWJunfzG2PY/hqdefault.jpg",
+      "playlists": [
+        "latest",
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "calatagan-biketour-may-2026",
+        "title": "Calatagan Biketour May 2026",
+        "pubDate": "2026-05-04T16:52:00.000+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "9Ov3T15EZuA",
+      "title": "Foodtrip after office hours @ #FusionAlley Sampaloc, Manila",
+      "url": "https://www.youtube.com/shorts/9Ov3T15EZuA",
+      "published": "2026-04-09T14:37:52+00:00",
+      "updated": "2026-11-29T02:26:56+00:00",
+      "description": "",
+      "views": 415,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/9Ov3T15EZuA/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "3qUMO8kL1C4",
+      "title": "StaMaria 3 Falls Ride",
+      "url": "https://www.youtube.com/watch?v=3qUMO8kL1C4",
+      "published": "2026-04-02T04:13:31+00:00",
+      "updated": "2026-09-30T22:05:20+00:00",
+      "description": "Just a casual for an almost 200km day tour bike ride from Quezon City to the beautiful Marilag Falls in Sta. Maria, Laguna. A mix of long highway stretches, winding provincial roads, and a hike through the greens.\n\n#stamarialaguna  #waterfalls #marilagfalls #b",
+      "views": 124,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/3qUMO8kL1C4/hqdefault.jpg",
+      "playlists": [
+        "latest",
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "sta-maria-laguna-3-falls-ride",
+        "title": "Sta Maria Laguna 3 Falls Ride",
+        "pubDate": "2026-03-22T11:10:00.015+08:00",
+        "labels": [
+          "BikeTour",
+          "Drone"
+        ]
+      }
+    },
+    {
+      "id": "wWjjATG1LnE",
+      "title": "Going to Sta Maria 3 Falls #stamarialaguna #stamaria3falls #biketouringchronicles",
+      "url": "https://www.youtube.com/shorts/wWjjATG1LnE",
+      "published": "2026-04-01T08:07:36+00:00",
+      "updated": "2026-11-30T04:41:37+00:00",
+      "description": "",
+      "views": 171,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/wWjjATG1LnE/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "ShnByuINzzQ",
+      "title": "Flat Tires #vulcanizing #biketouringproblems",
+      "url": "https://www.youtube.com/shorts/ShnByuINzzQ",
+      "published": "2026-03-17T08:42:49+00:00",
+      "updated": "2026-11-30T16:46:47+00:00",
+      "description": "What tools do i bring in my biketourin activity especially dealing with flat tires",
+      "views": 10,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/ShnByuINzzQ/hqdefault.jpg",
+      "playlists": [
+        "latest"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "sRM-Z8Gc85w",
+      "title": "Mauban Biketour February 2026",
+      "url": "https://www.youtube.com/watch?v=sRM-Z8Gc85w",
+      "published": "2026-03-01T06:29:04+00:00",
+      "updated": "2026-10-04T16:15:50+00:00",
+      "description": "Join me on a 3-day Valentine's Day bike tour from the city to the coast! This ride had it all: heavy rains in Laguna, 11% gradient climbs in Calauan, historic bridges in Tayabas, and a final destination at the beautiful Mauban Beach. \n\nDay 1: The Long Road to ",
+      "views": 202,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/sRM-Z8Gc85w/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "mauban-biketour",
+        "title": "Mauban Biketour",
+        "pubDate": "2026-02-21T18:45:00.003+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "BHiowhp6sAk",
+      "title": "Year Ender Ride 2025",
+      "url": "https://www.youtube.com/watch?v=BHiowhp6sAk",
+      "published": "2026-02-07T08:09:09+00:00",
+      "updated": "2026-10-04T07:08:22+00:00",
+      "description": "Sobrang busy mga kapadyak ngayon lang ako nakakapagkwento ulit at busy sa kabuhayan sa pang araw araw hahahaha..... daming ganap nung holidays hindi ko man nakuha ang Rapha at least man lang makapag year ender ride.",
+      "views": 81,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/BHiowhp6sAk/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "koit7jecnJU",
+      "title": "Marilaque to Sta Maria Laguna Town Proper Walkthrough (Unedited)",
+      "url": "https://www.youtube.com/watch?v=koit7jecnJU",
+      "published": "2026-01-11T06:54:36+00:00",
+      "updated": "2026-11-20T02:10:55+00:00",
+      "description": "Kung papunta ka nang Infanta, merong daan bago mag Welcome Archer nang #infanta pababa nang #Stamaria #Laguna. Panoorin para malaman nyo kung ano itsura nang daan kung hindi pa kayo nakaka baba dito.",
+      "views": 97,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/koit7jecnJU/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "vOsfplKo5So",
+      "title": "Fireworks from Above: DJI Neo 2 Low-Light Test at 4K/60fps Auto ISO",
+      "url": "https://www.youtube.com/watch?v=vOsfplKo5So",
+      "published": "2026-01-02T09:29:00.003+08:00",
+      "updated": "2026-01-02T09:29:00.003+08:00",
+      "description": "Featured in blog post: Fireworks from Above: DJI Neo 2 Low-Light Test at 4K/60fps Auto ISO",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/vOsfplKo5So/hqdefault.jpg",
+      "playlists": [
+        "drone"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "fireworks-from-above-dji-neo-2-low",
+        "title": "Fireworks from Above: DJI Neo 2 Low-Light Test at 4K/60fps Auto ISO",
+        "pubDate": "2026-01-02T09:29:00.003+08:00",
+        "labels": [
+          "Drone"
+        ]
+      }
+    },
+    {
+      "id": "vldQz2ZI_TA",
+      "title": "My First Drone: Finally Taking Flight",
+      "url": "https://www.youtube.com/watch?v=vldQz2ZI_TA",
+      "published": "2025-12-29T23:53:00.013+08:00",
+      "updated": "2025-12-29T23:53:00.013+08:00",
+      "description": "Featured in blog post: My First Drone: Finally Taking Flight",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/vldQz2ZI_TA/hqdefault.jpg",
+      "playlists": [
+        "drone"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "my-first-drone-finally-taking-flight",
+        "title": "My First Drone: Finally Taking Flight",
+        "pubDate": "2025-12-29T23:53:00.013+08:00",
+        "labels": [
+          "Drone"
+        ]
+      }
+    },
+    {
+      "id": "5NsBxsvS0xs",
+      "title": "My First Drone: Finally Taking Flight",
+      "url": "https://www.youtube.com/watch?v=5NsBxsvS0xs",
+      "published": "2025-12-29T23:53:00.013+08:00",
+      "updated": "2025-12-29T23:53:00.013+08:00",
+      "description": "Featured in blog post: My First Drone: Finally Taking Flight",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/5NsBxsvS0xs/hqdefault.jpg",
+      "playlists": [
+        "drone"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "my-first-drone-finally-taking-flight",
+        "title": "My First Drone: Finally Taking Flight",
+        "pubDate": "2025-12-29T23:53:00.013+08:00",
+        "labels": [
+          "Drone"
+        ]
+      }
+    },
+    {
+      "id": "CPwmy8eo7sA",
+      "title": "Banahaw-Makiling Loop",
+      "url": "https://www.youtube.com/watch?v=CPwmy8eo7sA",
+      "published": "2025-12-06T06:45:06+00:00",
+      "updated": "2026-10-03T22:33:34+00:00",
+      "description": "Samahan nyo ako habang binabaybay natin ang daaan sa paligid nang Banahaw at Makiling\n\n[00:00] - Title\n[00:10] - Prelude\n[02:25] - Marikina Marcos Highway\n[02:44] - 1st Meetup Point, Galas QC\n[03:35]- 2nd Meetup Point, Quirino Manila\n[04:30]- Chino Roces Makat",
+      "views": 182,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/CPwmy8eo7sA/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "banahaw-makiling-loop",
+        "title": "Banahaw-Makiling Loop",
+        "pubDate": "2025-11-02T22:01:00.016+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "yvMzANg6djo",
+      "title": "Tanay - Sta Maria Loop",
+      "url": "https://www.youtube.com/watch?v=yvMzANg6djo",
+      "published": "2025-09-14T16:37:13+00:00",
+      "updated": "2026-10-04T02:36:51+00:00",
+      "description": "Just a narration of my Tanay - Sta Maria Laguna Loop",
+      "views": 550,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/yvMzANg6djo/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "sta-maria-loop",
+        "title": "Sta Maria Loop",
+        "pubDate": "2025-06-14T15:52:00.190+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "LOsHRufhrzs",
+      "title": "Bagabag Nueva Vizcaya [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=LOsHRufhrzs",
+      "published": "2025-07-11T10:55:00+00:00",
+      "updated": "2026-10-04T07:04:37+00:00",
+      "description": "I think they call this as San Lorenzo Ruiz Bridge @ #Bagabag #nuevavizcaya",
+      "views": 55,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/LOsHRufhrzs/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "Vnl6JOWooH0",
+      "title": "Dingalan-Gabaldon Road [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=Vnl6JOWooH0",
+      "published": "2025-07-11T10:28:45+00:00",
+      "updated": "2026-10-05T17:43:54+00:00",
+      "description": "The road after the Gabaldon Archer going to Dingalan is one of the scenic routes",
+      "views": 41,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/Vnl6JOWooH0/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "tAbR-0-mDKU",
+      "title": "Dingalan Grotto [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=tAbR-0-mDKU",
+      "published": "2025-06-22T08:50:40+00:00",
+      "updated": "2026-10-04T15:23:05+00:00",
+      "description": "We stopped over for a view at #dingalanaurora  #grotto",
+      "views": 13,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/tAbR-0-mDKU/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "daRe210smPE",
+      "title": "Abungan Falls [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=daRe210smPE",
+      "published": "2025-06-22T08:44:00+00:00",
+      "updated": "2026-10-03T23:45:03+00:00",
+      "description": "A 360 View of #AbunganFalls #Dingalan Aurora",
+      "views": 16,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/daRe210smPE/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "vf_--U10i3s",
+      "title": "Gabaldon River [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=vf_--U10i3s",
+      "published": "2025-06-22T08:37:24+00:00",
+      "updated": "2026-10-03T16:58:20+00:00",
+      "description": "We just stopped over for a rest at a bridge crossing #Gabaldon River",
+      "views": 13,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/vf_--U10i3s/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "sXxugPOp10c",
+      "title": "Patapat Viaduct [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=sXxugPOp10c",
+      "published": "2025-06-21T03:48:54+00:00",
+      "updated": "2026-10-05T16:50:03+00:00",
+      "description": "Ran out of 360 camera battery at this point, just enjoy the view in 4K at #patapatviaduct #ilocosnorte",
+      "views": 20,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/sXxugPOp10c/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "RDfdvjt6uyY",
+      "title": "Calle Crisologo [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=RDfdvjt6uyY",
+      "published": "2025-06-21T03:40:52+00:00",
+      "updated": "2026-10-03T05:50:34+00:00",
+      "description": "Traversing Calle Crisologo while im at #viganilocossur",
+      "views": 9,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/RDfdvjt6uyY/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "DyxeBj7m6a4",
+      "title": "Bangui Windmills [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=DyxeBj7m6a4",
+      "published": "2025-06-17T07:15:46+00:00",
+      "updated": "2026-10-03T06:54:32+00:00",
+      "description": "Bangui Windmill is one of my stop overs going to pagudpud during my Manila to Pagudpud Bike Tour",
+      "views": 50,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/DyxeBj7m6a4/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "WfhlZTQhI1o",
+      "title": "Pagudpud Archer [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=WfhlZTQhI1o",
+      "published": "2025-06-17T07:04:02+00:00",
+      "updated": "2026-10-04T04:29:13+00:00",
+      "description": "Manila to Pagudpud Bike Tour 2023 Manila to Pagudpud Bike Tour",
+      "views": 21,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/WfhlZTQhI1o/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "NPv0hV4BHV8",
+      "title": "Cagayan River",
+      "url": "https://www.youtube.com/watch?v=NPv0hV4BHV8",
+      "published": "2025-06-17T06:54:38+00:00",
+      "updated": "2026-10-03T21:40:32+00:00",
+      "description": "One of my route going to Aparri is the #Namabbalan sur traversing the Cagayan River",
+      "views": 23,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/NPv0hV4BHV8/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "AjRl1ZvzSbM",
+      "title": "Shore Walkthrough of Real Quezon [360] [VR headset]",
+      "url": "https://www.youtube.com/watch?v=AjRl1ZvzSbM",
+      "published": "2025-06-17T06:48:59+00:00",
+      "updated": "2026-11-19T23:07:02+00:00",
+      "description": "A stop over on the shore of real quezon before going home.",
+      "views": 25,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/AjRl1ZvzSbM/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "keuYQZSnHco",
+      "title": "Approaching Aparri Archer [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=keuYQZSnHco",
+      "published": "2025-06-10T14:04:36+00:00",
+      "updated": "2026-10-05T00:36:44+00:00",
+      "description": "A glimpse of the #aparri archer on my Manila to Aparr biketour",
+      "views": 67,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/keuYQZSnHco/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "sF1jC0rKga8",
+      "title": "Cape Bojeador [360] [VR Headset]",
+      "url": "https://www.youtube.com/watch?v=sF1jC0rKga8",
+      "published": "2025-06-10T13:58:15+00:00",
+      "updated": "2026-10-03T18:16:42+00:00",
+      "description": "A visit to #CapeBojeador during my  Manila to Pagudpud Bike Tour",
+      "views": 13,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/sF1jC0rKga8/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "WBkeOmhV47g",
+      "title": "Iba Zambales Stopover [360] [ VR Headset]",
+      "url": "https://www.youtube.com/watch?v=WBkeOmhV47g",
+      "published": "2025-06-10T12:57:41+00:00",
+      "updated": "2026-10-04T09:58:46+00:00",
+      "description": "Another biketour stopover at Iba Zambales to our Anda Pangasinan bike ride",
+      "views": 21,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/WBkeOmhV47g/hqdefault.jpg",
+      "playlists": [
+        "360-vr"
+      ],
+      "is360": true,
+      "companionPost": null
+    },
+    {
+      "id": "h-QWe0jWFMg",
+      "title": "Indang Mendez Alfonso Loop",
+      "url": "https://www.youtube.com/watch?v=h-QWe0jWFMg",
+      "published": "2025-06-01T08:57:19+00:00",
+      "updated": "2026-10-01T07:30:47+00:00",
+      "description": "Umikot lang sa paliligid nang bayan nang #indangcavite  #Mendez at #alfonsocavite",
+      "views": 96,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/h-QWe0jWFMg/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "5pe3aUFQQRI",
+      "title": "Taal Lake Loop April 2025",
+      "url": "https://www.youtube.com/watch?v=5pe3aUFQQRI",
+      "published": "2025-04-14T16:56:22+00:00",
+      "updated": "2026-11-19T21:45:03+00:00",
+      "description": "Just a random biketour starting from Olivarez Plaza going down to tour around #taallake and going home. #taallakeview #ligayadrive #talisay \n[00:00] - Title Scene\n[00:14] - Prelude\n[02:09] - DLTB Pasay\n[02:20] - Olivarez Plaza\n[03:50] - Tagaytay Rotonda\n[04:09",
+      "views": 679,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/5pe3aUFQQRI/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "taal-lake-loop-april-2025",
+        "title": "Taal Lake Loop April 2025",
+        "pubDate": "2025-04-16T16:58:00.004+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "-SjilDFk07M",
+      "title": "Aurora Dingalan Adventure 2024",
+      "url": "https://www.youtube.com/watch?v=-SjilDFk07M",
+      "published": "2024-11-18T15:05:25+00:00",
+      "updated": "2026-12-12T06:45:15+00:00",
+      "description": "With only 2 hours of sleep and the winds of Super Typhoon Leon pushing against us, Boss Emil and I set out on an epic 2-day ride from Bulacan to the \"Batanes of the East\"—Dingalan, Aurora.\n\nThis wasn't just a road ride; it turned into a full-blown survival mis",
+      "views": 469,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/-SjilDFk07M/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-aurora-dingalan-2024",
+        "title": "Manila to Aurora Dingalan 2024",
+        "pubDate": "2024-11-04T16:09:00.004+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "gbHWUS7CC8s",
+      "title": "Infanta Loop 3 Waterfalls Edition",
+      "url": "https://www.youtube.com/watch?v=gbHWUS7CC8s",
+      "published": "2024-07-01T12:25:31+00:00",
+      "updated": "2026-10-01T04:05:46+00:00",
+      "description": "Yep we traversed again Infanta this time visiting different waterfalls in the area. #Pinlac #Balagbag #Waterfalls #realquezon  #infanta #agosriver",
+      "views": 300,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/gbHWUS7CC8s/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "336h2xtvOng",
+      "title": "Reverse Sierra Loop",
+      "url": "https://www.youtube.com/watch?v=336h2xtvOng",
+      "published": "2024-06-10T11:45:39+00:00",
+      "updated": "2026-11-20T11:06:57+00:00",
+      "description": "Sierra Loop is one of my favorite loop, however di ko pa sya nagagawa in reverse (counterclockwise), mas mahirap ang counter clockwise because of the continuous ascent na halos walang recovery :DDD, so dito sinubukan ko ulit, at matagal ko na rin hindi nakakas",
+      "views": 186,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/336h2xtvOng/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "mv2owkXzEN0",
+      "title": "Manila to Matnog BikeTour",
+      "url": "https://www.youtube.com/watch?v=mv2owkXzEN0",
+      "published": "2024-04-30T21:40:00.011+08:00",
+      "updated": "2024-04-30T21:40:00.011+08:00",
+      "description": "Featured in blog post: Manila to Matnog BikeTour",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/mv2owkXzEN0/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-matnog-biketour",
+        "title": "Manila to Matnog BikeTour",
+        "pubDate": "2024-04-30T21:40:00.011+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "Yp2vLtA5VZA",
+      "title": "Manila to Matnog BikeTour",
+      "url": "https://www.youtube.com/watch?v=Yp2vLtA5VZA",
+      "published": "2024-04-30T21:40:00.011+08:00",
+      "updated": "2024-04-30T21:40:00.011+08:00",
+      "description": "Featured in blog post: Manila to Matnog BikeTour",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/Yp2vLtA5VZA/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-matnog-biketour",
+        "title": "Manila to Matnog BikeTour",
+        "pubDate": "2024-04-30T21:40:00.011+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "L7EZAKGlyl0",
+      "title": "Manila to Matnog BikeTour",
+      "url": "https://www.youtube.com/watch?v=L7EZAKGlyl0",
+      "published": "2024-04-30T21:40:00.011+08:00",
+      "updated": "2024-04-30T21:40:00.011+08:00",
+      "description": "Featured in blog post: Manila to Matnog BikeTour",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/L7EZAKGlyl0/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-matnog-biketour",
+        "title": "Manila to Matnog BikeTour",
+        "pubDate": "2024-04-30T21:40:00.011+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "p8MZF9S0OMU",
+      "title": "Manila to Matnog BikeTour",
+      "url": "https://www.youtube.com/watch?v=p8MZF9S0OMU",
+      "published": "2024-04-30T21:40:00.011+08:00",
+      "updated": "2024-04-30T21:40:00.011+08:00",
+      "description": "Featured in blog post: Manila to Matnog BikeTour",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/p8MZF9S0OMU/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-matnog-biketour",
+        "title": "Manila to Matnog BikeTour",
+        "pubDate": "2024-04-30T21:40:00.011+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "sojLmjrS820",
+      "title": "Manila to Matnog BikeTour",
+      "url": "https://www.youtube.com/watch?v=sojLmjrS820",
+      "published": "2024-04-30T21:40:00.011+08:00",
+      "updated": "2024-04-30T21:40:00.011+08:00",
+      "description": "Featured in blog post: Manila to Matnog BikeTour",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/sojLmjrS820/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-matnog-biketour",
+        "title": "Manila to Matnog BikeTour",
+        "pubDate": "2024-04-30T21:40:00.011+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "hjoP9ioTmRc",
+      "title": "Manila to Matnog BikeTour",
+      "url": "https://www.youtube.com/watch?v=hjoP9ioTmRc",
+      "published": "2024-04-30T21:40:00.011+08:00",
+      "updated": "2024-04-30T21:40:00.011+08:00",
+      "description": "Featured in blog post: Manila to Matnog BikeTour",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/hjoP9ioTmRc/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-matnog-biketour",
+        "title": "Manila to Matnog BikeTour",
+        "pubDate": "2024-04-30T21:40:00.011+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "az5fzkiKG0k",
+      "title": "Manila To Matnog April 2024 BikeTour",
+      "url": "https://www.youtube.com/watch?v=az5fzkiKG0k",
+      "published": "2024-04-25T06:00:48+00:00",
+      "updated": "2026-12-05T12:40:22+00:00",
+      "description": "600 Kilometers. 6 Days. One Goal: Matnog. 🚴‍♂️\n\nIn April 2024, I set out on my biggest solo challenge yet—riding from Marikina all the way to the tip of Luzon. This wasn't just about the distance; it was a battle against the burning pavement of the Bicol regi",
+      "views": 11426,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/az5fzkiKG0k/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "tE0KTFKw-No",
+      "title": "Infanta Loop aka Batman Loop (March 2024)",
+      "url": "https://www.youtube.com/watch?v=tE0KTFKw-No",
+      "published": "2024-04-18T15:52:09+00:00",
+      "updated": "2026-10-04T17:46:51+00:00",
+      "description": "This is one of my favorite loop near Metro Manila, with an estimate of 265KM and with an elevation of 3,620m. Good Food, Good Coffee, Great landscape scenery and resorts along the way makes this one of my favorite loops to unwind. #Infanta #realquezon \n\n[00:00",
+      "views": 511,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/tE0KTFKw-No/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "_cT6Lu8Q8uc",
+      "title": "1st 100km Ride for 2024",
+      "url": "https://www.youtube.com/watch?v=_cT6Lu8Q8uc",
+      "published": "2024-01-11T08:27:39+00:00",
+      "updated": "2026-11-30T16:08:00+00:00",
+      "description": "If you are looking for a 100km ride and a practice elevation of 1300m the well known #SierraMadre loop is the one for you. Great for scenic views and you know if you just want some coffee on a cool breezy place. I highly recommend #picodepino .\n\nhttps://www.st",
+      "views": 197,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/_cT6Lu8Q8uc/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "hNnrLl1RXuk",
+      "title": "Night Ride #timeshift from E. Rodriguez to Marcos Highway",
+      "url": "https://www.youtube.com/watch?v=hNnrLl1RXuk",
+      "published": "2023-12-06T01:05:55+00:00",
+      "updated": "2026-11-29T18:46:33+00:00",
+      "description": "",
+      "views": 74,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/hNnrLl1RXuk/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "lrxSLf0-UU0",
+      "title": "Cruisin at #Marilaque reflecting on our day to day life #dailyreflection",
+      "url": "https://www.youtube.com/watch?v=lrxSLf0-UU0",
+      "published": "2023-11-11T06:02:22+00:00",
+      "updated": "2026-11-30T02:38:57+00:00",
+      "description": "Join me as I cruise down the #marilaquehighway reflecting on our day to day life #dailyreflection",
+      "views": 48,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/lrxSLf0-UU0/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "YADBvLxyE9k",
+      "title": "Bamban Bridge #tarlac  #biketour",
+      "url": "https://www.youtube.com/shorts/YADBvLxyE9k",
+      "published": "2023-11-11T02:58:09+00:00",
+      "updated": "2026-11-30T02:28:38+00:00",
+      "description": "",
+      "views": 28,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/YADBvLxyE9k/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "oe6gBgjSv60",
+      "title": "Little Vigan #nuevaecija   #biketour",
+      "url": "https://www.youtube.com/shorts/oe6gBgjSv60",
+      "published": "2023-11-11T02:57:21+00:00",
+      "updated": "2026-11-30T13:18:42+00:00",
+      "description": "",
+      "views": 54,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/oe6gBgjSv60/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "Fgd1WbJDozU",
+      "title": "Crossing the river at Brgy #paltic #dingalan #aurora #biketouring",
+      "url": "https://www.youtube.com/shorts/Fgd1WbJDozU",
+      "published": "2023-10-25T13:01:47+00:00",
+      "updated": "2026-11-30T12:04:52+00:00",
+      "description": "",
+      "views": 86,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/Fgd1WbJDozU/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "FTKSTETJjkc",
+      "title": "Our #Gabaldon #nuevaecija arrival #biketour",
+      "url": "https://www.youtube.com/shorts/FTKSTETJjkc",
+      "published": "2023-10-20T13:02:10+00:00",
+      "updated": "2026-11-30T06:24:45+00:00",
+      "description": "",
+      "views": 114,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/FTKSTETJjkc/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "jOKtZkIepks",
+      "title": "Relaxing day to bike at the beach #IslaChica #Quezon #pagbilaoquezon   #biketour",
+      "url": "https://www.youtube.com/shorts/jOKtZkIepks",
+      "published": "2023-10-13T12:41:31+00:00",
+      "updated": "2026-11-30T15:08:32+00:00",
+      "description": "",
+      "views": 178,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/jOKtZkIepks/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "6PGyc5FjpUY",
+      "title": "Playing with the  Drone #drone #bikelife #nuevaecija",
+      "url": "https://www.youtube.com/shorts/6PGyc5FjpUY",
+      "published": "2023-10-13T07:20:05+00:00",
+      "updated": "2026-11-30T19:11:40+00:00",
+      "description": "",
+      "views": 1694,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/6PGyc5FjpUY/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "X9g3HvFfeew",
+      "title": "Whirling at #Bangui #Windmills #biketour  #bikelife",
+      "url": "https://www.youtube.com/shorts/X9g3HvFfeew",
+      "published": "2023-10-06T10:00:43+00:00",
+      "updated": "2026-11-24T21:54:12+00:00",
+      "description": "",
+      "views": 197,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/X9g3HvFfeew/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "JYkSN6hMh1A",
+      "title": "Hyperspeeding at #MOA #mallofasia #bikelife #mtb",
+      "url": "https://www.youtube.com/shorts/JYkSN6hMh1A",
+      "published": "2023-10-06T09:58:19+00:00",
+      "updated": "2026-11-30T03:50:48+00:00",
+      "description": "",
+      "views": 137,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/JYkSN6hMh1A/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "uluEd1UaJi4",
+      "title": "#JalaJala Quick Ride #Rizal #bikelife",
+      "url": "https://www.youtube.com/shorts/uluEd1UaJi4",
+      "published": "2023-10-06T09:22:54+00:00",
+      "updated": "2026-11-24T20:40:33+00:00",
+      "description": "",
+      "views": 1147,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/uluEd1UaJi4/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "6wn4TgAOf2w",
+      "title": "Traversing #Candaba #pampanga #cycling #mtb",
+      "url": "https://www.youtube.com/shorts/6wn4TgAOf2w",
+      "published": "2023-09-30T08:42:03+00:00",
+      "updated": "2026-11-29T09:15:35+00:00",
+      "description": "Traversing #Candaba #pampanga #cycling #mtb",
+      "views": 170,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/6wn4TgAOf2w/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "rQO4-_XugPY",
+      "title": "Taking a rest at #Candaba #swamp #pampanga #cycling #mtb",
+      "url": "https://www.youtube.com/shorts/rQO4-_XugPY",
+      "published": "2023-09-30T08:37:04+00:00",
+      "updated": "2026-09-30T04:42:11+00:00",
+      "description": "Taking a rest at #Candaba #swamp #pampanga",
+      "views": 360,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/rQO4-_XugPY/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "69K5lNP_mK4",
+      "title": "#Camping at #KampLema",
+      "url": "https://www.youtube.com/shorts/69K5lNP_mK4",
+      "published": "2023-09-30T04:38:11+00:00",
+      "updated": "2026-10-01T08:34:39+00:00",
+      "description": "#Camping at #KampLema",
+      "views": 4406,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/69K5lNP_mK4/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "HqU-jXCVpg4",
+      "title": "Wheelin at #pagudpud highway #ilocos #biketour",
+      "url": "https://www.youtube.com/shorts/HqU-jXCVpg4",
+      "published": "2023-09-29T12:23:45+00:00",
+      "updated": "2026-10-01T17:38:17+00:00",
+      "description": "Wheelin at #pagudpud highway #ilocos",
+      "views": 111,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/HqU-jXCVpg4/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "OBoRxtGnVQI",
+      "title": "Rollin at #QuirinoBridge #Santa #IlocosSur",
+      "url": "https://www.youtube.com/shorts/OBoRxtGnVQI",
+      "published": "2023-09-29T12:16:39+00:00",
+      "updated": "2026-11-29T11:47:10+00:00",
+      "description": "Rollin at #Quirino #Bridge #Santa #ilocossur",
+      "views": 264,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/OBoRxtGnVQI/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "WFGMs4kfsAE",
+      "title": "Manila To Aparri Biketour August 2023",
+      "url": "https://www.youtube.com/watch?v=WFGMs4kfsAE",
+      "published": "2023-08-28T14:50:32+00:00",
+      "updated": "2026-12-09T18:38:22+00:00",
+      "description": "From the busy streets of Manila to the northernmost tip of Cagayan. 🚴‍♂️💨\n\nIn August 2023, I took on a mission to complete the \"Norte\" side of my Philippine bike tours. This 600km solo ride was a true test of grit, featuring 4:00 AM rollouts, mechanical stru",
+      "views": 10770,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/WFGMs4kfsAE/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "1qptzazd8ck",
+      "title": "Manila to Aparri 2023",
+      "url": "https://www.youtube.com/watch?v=1qptzazd8ck",
+      "published": "2023-08-18T14:46:00.020+08:00",
+      "updated": "2023-08-18T14:46:00.020+08:00",
+      "description": "Featured in blog post: Manila to Aparri 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/1qptzazd8ck/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-aparri-2023",
+        "title": "Manila to Aparri 2023",
+        "pubDate": "2023-08-18T14:46:00.020+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "jQz-qHDw8kg",
+      "title": "Manila to Aparri 2023",
+      "url": "https://www.youtube.com/watch?v=jQz-qHDw8kg",
+      "published": "2023-08-18T14:46:00.020+08:00",
+      "updated": "2023-08-18T14:46:00.020+08:00",
+      "description": "Featured in blog post: Manila to Aparri 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/jQz-qHDw8kg/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-aparri-2023",
+        "title": "Manila to Aparri 2023",
+        "pubDate": "2023-08-18T14:46:00.020+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "l-Mdbx2FFHw",
+      "title": "Manila to Aparri 2023",
+      "url": "https://www.youtube.com/watch?v=l-Mdbx2FFHw",
+      "published": "2023-08-18T14:46:00.020+08:00",
+      "updated": "2023-08-18T14:46:00.020+08:00",
+      "description": "Featured in blog post: Manila to Aparri 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/l-Mdbx2FFHw/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-aparri-2023",
+        "title": "Manila to Aparri 2023",
+        "pubDate": "2023-08-18T14:46:00.020+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "guwBZwvfLpA",
+      "title": "Manila to Aparri 2023",
+      "url": "https://www.youtube.com/watch?v=guwBZwvfLpA",
+      "published": "2023-08-18T14:46:00.020+08:00",
+      "updated": "2023-08-18T14:46:00.020+08:00",
+      "description": "Featured in blog post: Manila to Aparri 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/guwBZwvfLpA/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-aparri-2023",
+        "title": "Manila to Aparri 2023",
+        "pubDate": "2023-08-18T14:46:00.020+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "Z52qEUR4XhE",
+      "title": "Manila to Aparri 2023",
+      "url": "https://www.youtube.com/watch?v=Z52qEUR4XhE",
+      "published": "2023-08-18T14:46:00.020+08:00",
+      "updated": "2023-08-18T14:46:00.020+08:00",
+      "description": "Featured in blog post: Manila to Aparri 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/Z52qEUR4XhE/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-aparri-2023",
+        "title": "Manila to Aparri 2023",
+        "pubDate": "2023-08-18T14:46:00.020+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "ZTgjS6BeRdE",
+      "title": "Manila to Aparri Biketour, it was a surreal feeling passing by the archer #aparri #biketour #cagayan",
+      "url": "https://www.youtube.com/shorts/ZTgjS6BeRdE",
+      "published": "2023-08-16T23:57:21+00:00",
+      "updated": "2026-11-25T04:51:09+00:00",
+      "description": "",
+      "views": 411,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/ZTgjS6BeRdE/hqdefault.jpg",
+      "playlists": [
+        "shorts"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "ARw1jFZjUcY",
+      "title": "Bataan Loop 2022",
+      "url": "https://www.youtube.com/watch?v=ARw1jFZjUcY",
+      "published": "2023-06-03T14:02:35+00:00",
+      "updated": "2026-11-20T15:01:58+00:00",
+      "description": "In this biketour i just attempted to do a loop at #Bataan traversing around 430KM visiting too some college friends along the way. This was around 2022 but i havent uploaded yet till today. It was great to visit historical places. Bagac to Mariveles road was c",
+      "views": 453,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/ARw1jFZjUcY/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "bataan-loop-2022",
+        "title": "Bataan Loop 2022",
+        "pubDate": "2022-04-13T14:26:00.019+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "ktLait-WGuc",
+      "title": "Manila To Pagudpud Biketour April 2023",
+      "url": "https://www.youtube.com/watch?v=ktLait-WGuc",
+      "published": "2023-04-25T22:04:39+00:00",
+      "updated": "2026-10-04T19:06:18+00:00",
+      "description": "This is my longest #biketour to date over 600km that i traversed for 6 days from Manila to #Pagudpud, so i  just enjoyed taking photos and videos along the way and documenting them.  One unforgettable experience and preserving it here in YT. 😂\n\n#ilocostour #b",
+      "views": 6428,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/ktLait-WGuc/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "F9bFOmY0lCg",
+      "title": "Manila to Pagudpud Biketour 2023",
+      "url": "https://www.youtube.com/watch?v=F9bFOmY0lCg",
+      "published": "2023-04-08T11:40:00.058+08:00",
+      "updated": "2023-04-08T11:40:00.058+08:00",
+      "description": "Featured in blog post: Manila to Pagudpud Biketour 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/F9bFOmY0lCg/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-pagudpud-biketour-2023",
+        "title": "Manila to Pagudpud Biketour 2023",
+        "pubDate": "2023-04-08T11:40:00.058+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "1P6JLLTmmeE",
+      "title": "Manila to Pagudpud Biketour 2023",
+      "url": "https://www.youtube.com/watch?v=1P6JLLTmmeE",
+      "published": "2023-04-08T11:40:00.058+08:00",
+      "updated": "2023-04-08T11:40:00.058+08:00",
+      "description": "Featured in blog post: Manila to Pagudpud Biketour 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/1P6JLLTmmeE/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-pagudpud-biketour-2023",
+        "title": "Manila to Pagudpud Biketour 2023",
+        "pubDate": "2023-04-08T11:40:00.058+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "xARUH7O4y-U",
+      "title": "Manila to Pagudpud Biketour 2023",
+      "url": "https://www.youtube.com/watch?v=xARUH7O4y-U",
+      "published": "2023-04-08T11:40:00.058+08:00",
+      "updated": "2023-04-08T11:40:00.058+08:00",
+      "description": "Featured in blog post: Manila to Pagudpud Biketour 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/xARUH7O4y-U/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-pagudpud-biketour-2023",
+        "title": "Manila to Pagudpud Biketour 2023",
+        "pubDate": "2023-04-08T11:40:00.058+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "mdaJtOR5-MM",
+      "title": "Manila to Pagudpud Biketour 2023",
+      "url": "https://www.youtube.com/watch?v=mdaJtOR5-MM",
+      "published": "2023-04-08T11:40:00.058+08:00",
+      "updated": "2023-04-08T11:40:00.058+08:00",
+      "description": "Featured in blog post: Manila to Pagudpud Biketour 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/mdaJtOR5-MM/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-pagudpud-biketour-2023",
+        "title": "Manila to Pagudpud Biketour 2023",
+        "pubDate": "2023-04-08T11:40:00.058+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "Z7MeHNYhIu0",
+      "title": "Manila to Pagudpud Biketour 2023",
+      "url": "https://www.youtube.com/watch?v=Z7MeHNYhIu0",
+      "published": "2023-04-08T11:40:00.058+08:00",
+      "updated": "2023-04-08T11:40:00.058+08:00",
+      "description": "Featured in blog post: Manila to Pagudpud Biketour 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/Z7MeHNYhIu0/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-pagudpud-biketour-2023",
+        "title": "Manila to Pagudpud Biketour 2023",
+        "pubDate": "2023-04-08T11:40:00.058+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "lDt3YiufOQo",
+      "title": "Manila to Pagudpud Biketour 2023",
+      "url": "https://www.youtube.com/watch?v=lDt3YiufOQo",
+      "published": "2023-04-08T11:40:00.058+08:00",
+      "updated": "2023-04-08T11:40:00.058+08:00",
+      "description": "Featured in blog post: Manila to Pagudpud Biketour 2023",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/lDt3YiufOQo/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "manila-to-pagudpud-biketour-2023",
+        "title": "Manila to Pagudpud Biketour 2023",
+        "pubDate": "2023-04-08T11:40:00.058+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "BPSJ7_DUB9A",
+      "title": "My Touring Rack Upgrade by RackEnRoll",
+      "url": "https://www.youtube.com/watch?v=BPSJ7_DUB9A",
+      "published": "2023-03-26T13:25:46+00:00",
+      "updated": "2026-10-03T16:14:52+00:00",
+      "description": "I just upgraded my rack. #Biketouring #BikeRack #RackenRoll",
+      "views": 149,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/BPSJ7_DUB9A/hqdefault.jpg",
+      "playlists": [
+        "random-rides"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "tOdQGdE-hlc",
+      "title": "Laguna Reverse Loop February 2023",
+      "url": "https://www.youtube.com/watch?v=tOdQGdE-hlc",
+      "published": "2023-02-26T13:55:34+00:00",
+      "updated": "2026-11-29T21:48:55+00:00",
+      "description": "Laguna Loop Counter Clockwise / Reverse Edition. #Laguna #CalambaBayWalk #CabuyaoFishPort #PuruntalPark",
+      "views": 218,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/tOdQGdE-hlc/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "laguna-reverse-loop-2023",
+        "title": "Laguna Reverse Loop 2023",
+        "pubDate": "2023-02-25T18:44:00.026+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "yqahCKOj0gU",
+      "title": "Sampaloc to Baras Road",
+      "url": "https://www.youtube.com/watch?v=yqahCKOj0gU",
+      "published": "2023-01-17T06:42:57+00:00",
+      "updated": "2026-12-01T05:54:28+00:00",
+      "description": "#Centrifugal Force is real 😄 Thank you Lord for a safe ride medyo nawalan ako nang control nang very slight at 1:40 (muntik sumalpok sa poste 🤣🤣) kinabahan ako hindi lang halata hahaha. Anyway a reward for uphill is always a descent and one of my favorite t",
+      "views": 203,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/yqahCKOj0gU/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "sampaloc-to-baras-road",
+        "title": "Sampaloc to Baras Road",
+        "pubDate": "2023-01-15T20:06:00.002+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "hL4q4tx9McA",
+      "title": "Trying out my first GoPro Hero 11 Black",
+      "url": "https://www.youtube.com/watch?v=hL4q4tx9McA",
+      "published": "2023-01-03T09:41:40+00:00",
+      "updated": "2026-11-24T22:31:52+00:00",
+      "description": "I use Insta360 most of the time, here is my first test of GoPro Hero 11 Black, in manual or protune mode. My first time to use also their Quik App.",
+      "views": 77,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/hL4q4tx9McA/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "my-first-gopro-actioncam",
+        "title": "My First GoPro ActionCam",
+        "pubDate": "2023-01-09T14:11:00.002+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "9MNQXxmOJ9c",
+      "title": "Tarlac Nueva Ecija Joy Ride",
+      "url": "https://www.youtube.com/watch?v=9MNQXxmOJ9c",
+      "published": "2022-11-04T13:53:38+00:00",
+      "updated": "2026-11-30T00:56:56+00:00",
+      "description": "",
+      "views": 30,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/9MNQXxmOJ9c/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "B646S0bDVP0",
+      "title": "Bataan Loop 2022",
+      "url": "https://www.youtube.com/watch?v=B646S0bDVP0",
+      "published": "2022-04-27T12:18:09+00:00",
+      "updated": "2026-11-30T09:33:03+00:00",
+      "description": "",
+      "views": 51,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/B646S0bDVP0/hqdefault.jpg",
+      "playlists": [
+        "relive"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "B4T27dKmbV4",
+      "title": "Just a quick road trip",
+      "url": "https://www.youtube.com/watch?v=B4T27dKmbV4",
+      "published": "2022-02-04T03:24:08+00:00",
+      "updated": "2026-11-30T20:07:37+00:00",
+      "description": "Sta Maria Laguna (Upper) Marilaque Highway",
+      "views": 28,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/B4T27dKmbV4/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "NaiaVyQVZ4A",
+      "title": "Bakero NuevaEcija to Dingalan Biketouring Adventure Part 3/3",
+      "url": "https://www.youtube.com/watch?v=NaiaVyQVZ4A",
+      "published": "2022-01-03T03:39:59+00:00",
+      "updated": "2026-11-30T00:57:08+00:00",
+      "description": "#Bakero #NuevaEcija to #Dingalan #Biketouring Adventure Part 3/3",
+      "views": 57,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/NaiaVyQVZ4A/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "ZoXw-9Vat8g",
+      "title": "Bakero NuevaEcija to Dingalan Biketouring Adventure Part 2/3",
+      "url": "https://www.youtube.com/watch?v=ZoXw-9Vat8g",
+      "published": "2022-01-03T03:38:53+00:00",
+      "updated": "2026-12-10T08:54:04+00:00",
+      "description": "#Bakero #NuevaEcija to #Dingalan #Biketouring Adventure Part 2/3",
+      "views": 13,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/ZoXw-9Vat8g/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "0FYsrf5g1aM",
+      "title": "MOA GLOBE",
+      "url": "https://www.youtube.com/watch?v=0FYsrf5g1aM",
+      "published": "2021-12-10T10:57:12+00:00",
+      "updated": "2026-10-25T14:38:42+00:00",
+      "description": "",
+      "views": 62,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/0FYsrf5g1aM/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "conditioning-ride",
+        "title": "Conditioning Ride",
+        "pubDate": "2021-11-30T16:53:00.034+08:00",
+        "labels": []
+      }
+    },
+    {
+      "id": "IeCDLRBXc-U",
+      "title": "Conditioning Ride",
+      "url": "https://www.youtube.com/watch?v=IeCDLRBXc-U",
+      "published": "2021-11-30T16:53:00.034+08:00",
+      "updated": "2021-11-30T16:53:00.034+08:00",
+      "description": "Featured in blog post: Conditioning Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/IeCDLRBXc-U/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "conditioning-ride",
+        "title": "Conditioning Ride",
+        "pubDate": "2021-11-30T16:53:00.034+08:00",
+        "labels": []
+      }
+    },
+    {
+      "id": "3rLJ4ezb5ws",
+      "title": "Quick Bakas River Coffee Ride",
+      "url": "https://www.youtube.com/watch?v=3rLJ4ezb5ws",
+      "published": "2021-11-24T02:12:22+00:00",
+      "updated": "2026-11-29T21:48:17+00:00",
+      "description": "Quick Bakas River Coffee Ride",
+      "views": 15,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/3rLJ4ezb5ws/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "V6t00ezp1XE",
+      "title": "Telemetry Overlay Test",
+      "url": "https://www.youtube.com/watch?v=V6t00ezp1XE",
+      "published": "2021-11-13T13:33:25+00:00",
+      "updated": "2026-11-30T09:49:05+00:00",
+      "description": "Just trying out some telemetry Overlay editing",
+      "views": 58,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/V6t00ezp1XE/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "november-sierra-loop",
+        "title": "November Sierra Loop",
+        "pubDate": "2021-11-13T22:56:00.057+08:00",
+        "labels": []
+      }
+    },
+    {
+      "id": "L2U1JF-NLjY",
+      "title": "Marilaque Bike Ride (Daily Reflections)",
+      "url": "https://www.youtube.com/watch?v=L2U1JF-NLjY",
+      "published": "2021-11-13T13:32:07+00:00",
+      "updated": "2026-11-29T00:36:54+00:00",
+      "description": "Have you not yet tried the Marilaque Highway for a bike ride? Watch and enjoy what it feels like to ride there, who knows you might learn something 😅",
+      "views": 42,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/L2U1JF-NLjY/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "november-sierra-loop",
+        "title": "November Sierra Loop",
+        "pubDate": "2021-11-13T22:56:00.057+08:00",
+        "labels": []
+      }
+    },
+    {
+      "id": "ZOjYhBGyTAA",
+      "title": "MOA Cycling with former Colleagues",
+      "url": "https://www.youtube.com/watch?v=ZOjYhBGyTAA",
+      "published": "2021-11-10T16:16:00.035+08:00",
+      "updated": "2021-11-10T16:16:00.035+08:00",
+      "description": "Featured in blog post: MOA Cycling with former Colleagues",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/ZOjYhBGyTAA/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "moa-cycling-with-former-colleagues",
+        "title": "MOA Cycling with former Colleagues",
+        "pubDate": "2021-11-10T16:16:00.035+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "e6nRWNARxgE",
+      "title": "Tito Riders - Manila to Tagaytay Ride",
+      "url": "https://www.youtube.com/watch?v=e6nRWNARxgE",
+      "published": "2021-11-03T13:45:00.007+08:00",
+      "updated": "2021-11-03T13:45:00.007+08:00",
+      "description": "Featured in blog post: Tito Riders - Manila to Tagaytay Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/e6nRWNARxgE/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "tito-riders-manila-to-tagaytay-ride",
+        "title": "Tito Riders - Manila to Tagaytay Ride",
+        "pubDate": "2021-11-03T13:45:00.007+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "QEQb_6ufoOs",
+      "title": "Awards and Contribution",
+      "url": "https://www.youtube.com/watch?v=QEQb_6ufoOs",
+      "published": "2021-10-19T11:43:00.003+08:00",
+      "updated": "2021-10-19T11:43:00.003+08:00",
+      "description": "Featured in blog post: Awards and Contribution",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/QEQb_6ufoOs/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "awards-and-contribution",
+        "title": "Awards and Contribution",
+        "pubDate": "2021-10-19T11:43:00.003+08:00",
+        "labels": [
+          "Personal",
+          "Technical",
+          "Work"
+        ]
+      }
+    },
+    {
+      "id": "_I6MWzO-cGk",
+      "title": "Awards and Contribution",
+      "url": "https://www.youtube.com/watch?v=_I6MWzO-cGk",
+      "published": "2021-10-19T11:43:00.003+08:00",
+      "updated": "2021-10-19T11:43:00.003+08:00",
+      "description": "Featured in blog post: Awards and Contribution",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/_I6MWzO-cGk/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "awards-and-contribution",
+        "title": "Awards and Contribution",
+        "pubDate": "2021-10-19T11:43:00.003+08:00",
+        "labels": [
+          "Personal",
+          "Technical",
+          "Work"
+        ]
+      }
+    },
+    {
+      "id": "4yGSgrX0pG0",
+      "title": "Awards and Contribution",
+      "url": "https://www.youtube.com/watch?v=4yGSgrX0pG0",
+      "published": "2021-10-19T11:43:00.003+08:00",
+      "updated": "2021-10-19T11:43:00.003+08:00",
+      "description": "Featured in blog post: Awards and Contribution",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/4yGSgrX0pG0/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "awards-and-contribution",
+        "title": "Awards and Contribution",
+        "pubDate": "2021-10-19T11:43:00.003+08:00",
+        "labels": [
+          "Personal",
+          "Technical",
+          "Work"
+        ]
+      }
+    },
+    {
+      "id": "ExhtBiVSorw",
+      "title": "Awards and Contribution",
+      "url": "https://www.youtube.com/watch?v=ExhtBiVSorw",
+      "published": "2021-10-19T11:43:00.003+08:00",
+      "updated": "2021-10-19T11:43:00.003+08:00",
+      "description": "Featured in blog post: Awards and Contribution",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/ExhtBiVSorw/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "awards-and-contribution",
+        "title": "Awards and Contribution",
+        "pubDate": "2021-10-19T11:43:00.003+08:00",
+        "labels": [
+          "Personal",
+          "Technical",
+          "Work"
+        ]
+      }
+    },
+    {
+      "id": "41pUiQXVdcU",
+      "title": "Breakthrough - Infection and Cutting Weight",
+      "url": "https://www.youtube.com/watch?v=41pUiQXVdcU",
+      "published": "2021-10-09T21:21:00.039+08:00",
+      "updated": "2021-10-09T21:21:00.039+08:00",
+      "description": "Featured in blog post: Breakthrough - Infection and Cutting Weight",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/41pUiQXVdcU/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "breakthrough-infection-and-cutting",
+        "title": "Breakthrough - Infection and Cutting Weight",
+        "pubDate": "2021-10-09T21:21:00.039+08:00",
+        "labels": [
+          "Health",
+          "Personal"
+        ]
+      }
+    },
+    {
+      "id": "S3T2oqBfyno",
+      "title": "EAICT Batch XX :)) Bible Study",
+      "url": "https://www.youtube.com/watch?v=S3T2oqBfyno",
+      "published": "2021-10-03T19:57:00.049+08:00",
+      "updated": "2021-10-03T19:57:00.049+08:00",
+      "description": "Featured in blog post: EAICT Batch XX :)) Bible Study",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/S3T2oqBfyno/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "eaict-batch-xx-bible-study",
+        "title": "EAICT Batch XX :)) Bible Study",
+        "pubDate": "2021-10-03T19:57:00.049+08:00",
+        "labels": [
+          "College",
+          "Friends",
+          "Personal"
+        ]
+      }
+    },
+    {
+      "id": "-BX2vKFrVWM",
+      "title": "My Aquarium Restoration 2021",
+      "url": "https://www.youtube.com/watch?v=-BX2vKFrVWM",
+      "published": "2021-09-24T22:44:00.002+08:00",
+      "updated": "2021-09-24T22:44:00.002+08:00",
+      "description": "Featured in blog post: My Aquarium Restoration 2021",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/-BX2vKFrVWM/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "my-aquarium-restoration-2021",
+        "title": "My Aquarium Restoration 2021",
+        "pubDate": "2021-09-24T22:44:00.002+08:00",
+        "labels": [
+          "Aquarium",
+          "Personal",
+          "Pet"
+        ]
+      }
+    },
+    {
+      "id": "KZn8w5AoIxA",
+      "title": "My Aquarium Restoration 2021",
+      "url": "https://www.youtube.com/watch?v=KZn8w5AoIxA",
+      "published": "2021-09-24T22:44:00.002+08:00",
+      "updated": "2021-09-24T22:44:00.002+08:00",
+      "description": "Featured in blog post: My Aquarium Restoration 2021",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/KZn8w5AoIxA/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "my-aquarium-restoration-2021",
+        "title": "My Aquarium Restoration 2021",
+        "pubDate": "2021-09-24T22:44:00.002+08:00",
+        "labels": [
+          "Aquarium",
+          "Personal",
+          "Pet"
+        ]
+      }
+    },
+    {
+      "id": "7NzPzUlW0TA",
+      "title": "MOA Ride with my son",
+      "url": "https://www.youtube.com/watch?v=7NzPzUlW0TA",
+      "published": "2021-09-08T18:03:00.009+08:00",
+      "updated": "2021-09-08T18:03:00.009+08:00",
+      "description": "Featured in blog post: MOA Ride with my son",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/7NzPzUlW0TA/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "moa-ride-with-my-son",
+        "title": "MOA Ride with my son",
+        "pubDate": "2021-09-08T18:03:00.009+08:00",
+        "labels": [
+          "360Photo",
+          "Family",
+          "Health",
+          "Personal"
+        ]
+      }
+    },
+    {
+      "id": "6JOYdNGLUnk",
+      "title": "Tarlac Ride",
+      "url": "https://www.youtube.com/watch?v=6JOYdNGLUnk",
+      "published": "2021-07-04T20:47:00.099+08:00",
+      "updated": "2021-07-04T20:47:00.099+08:00",
+      "description": "Featured in blog post: Tarlac Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/6JOYdNGLUnk/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "going-home-from-my-friends-wedding",
+        "title": "Tarlac Ride",
+        "pubDate": "2021-07-04T20:47:00.099+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "MA-WyX0o-C0",
+      "title": "Tarlac Ride",
+      "url": "https://www.youtube.com/watch?v=MA-WyX0o-C0",
+      "published": "2021-07-04T20:47:00.099+08:00",
+      "updated": "2021-07-04T20:47:00.099+08:00",
+      "description": "Featured in blog post: Tarlac Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/MA-WyX0o-C0/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "going-home-from-my-friends-wedding",
+        "title": "Tarlac Ride",
+        "pubDate": "2021-07-04T20:47:00.099+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "DxpTixsWAfM",
+      "title": "Tarlac Ride",
+      "url": "https://www.youtube.com/watch?v=DxpTixsWAfM",
+      "published": "2021-07-04T20:47:00.099+08:00",
+      "updated": "2021-07-04T20:47:00.099+08:00",
+      "description": "Featured in blog post: Tarlac Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/DxpTixsWAfM/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "going-home-from-my-friends-wedding",
+        "title": "Tarlac Ride",
+        "pubDate": "2021-07-04T20:47:00.099+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "fTUfWfEpypE",
+      "title": "Tarlac Ride",
+      "url": "https://www.youtube.com/watch?v=fTUfWfEpypE",
+      "published": "2021-07-04T20:47:00.099+08:00",
+      "updated": "2021-07-04T20:47:00.099+08:00",
+      "description": "Featured in blog post: Tarlac Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/fTUfWfEpypE/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "going-home-from-my-friends-wedding",
+        "title": "Tarlac Ride",
+        "pubDate": "2021-07-04T20:47:00.099+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "FheIicnuwjM",
+      "title": "Tarlac Ride",
+      "url": "https://www.youtube.com/watch?v=FheIicnuwjM",
+      "published": "2021-07-04T20:47:00.099+08:00",
+      "updated": "2021-07-04T20:47:00.099+08:00",
+      "description": "Featured in blog post: Tarlac Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/FheIicnuwjM/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "going-home-from-my-friends-wedding",
+        "title": "Tarlac Ride",
+        "pubDate": "2021-07-04T20:47:00.099+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "xLyg0gCzjvs",
+      "title": "Tarlac Ride",
+      "url": "https://www.youtube.com/watch?v=xLyg0gCzjvs",
+      "published": "2021-07-04T20:47:00.099+08:00",
+      "updated": "2021-07-04T20:47:00.099+08:00",
+      "description": "Featured in blog post: Tarlac Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/xLyg0gCzjvs/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "going-home-from-my-friends-wedding",
+        "title": "Tarlac Ride",
+        "pubDate": "2021-07-04T20:47:00.099+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "XI6BkYiKsWg",
+      "title": "Tarlac Ride",
+      "url": "https://www.youtube.com/watch?v=XI6BkYiKsWg",
+      "published": "2021-07-04T20:47:00.099+08:00",
+      "updated": "2021-07-04T20:47:00.099+08:00",
+      "description": "Featured in blog post: Tarlac Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/XI6BkYiKsWg/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "going-home-from-my-friends-wedding",
+        "title": "Tarlac Ride",
+        "pubDate": "2021-07-04T20:47:00.099+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "wEmdmIMEVJo",
+      "title": "Arnold and Jane Wedding",
+      "url": "https://www.youtube.com/watch?v=wEmdmIMEVJo",
+      "published": "2021-07-03T16:53:00.067+08:00",
+      "updated": "2021-07-03T16:53:00.067+08:00",
+      "description": "Featured in blog post: Arnold and Jane Wedding",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/wEmdmIMEVJo/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "arnold-and-jane-wedding",
+        "title": "Arnold and Jane Wedding",
+        "pubDate": "2021-07-03T16:53:00.067+08:00",
+        "labels": [
+          "Friends",
+          "Personal",
+          "Travel"
+        ]
+      }
+    },
+    {
+      "id": "9_O6fj-SWM8",
+      "title": "Arnold and Jane Wedding",
+      "url": "https://www.youtube.com/watch?v=9_O6fj-SWM8",
+      "published": "2021-07-03T16:53:00.067+08:00",
+      "updated": "2021-07-03T16:53:00.067+08:00",
+      "description": "Featured in blog post: Arnold and Jane Wedding",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/9_O6fj-SWM8/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "arnold-and-jane-wedding",
+        "title": "Arnold and Jane Wedding",
+        "pubDate": "2021-07-03T16:53:00.067+08:00",
+        "labels": [
+          "Friends",
+          "Personal",
+          "Travel"
+        ]
+      }
+    },
+    {
+      "id": "jGQo-gLGozk",
+      "title": "Arnold and Jane Wedding",
+      "url": "https://www.youtube.com/watch?v=jGQo-gLGozk",
+      "published": "2021-07-03T16:53:00.067+08:00",
+      "updated": "2021-07-03T16:53:00.067+08:00",
+      "description": "Featured in blog post: Arnold and Jane Wedding",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/jGQo-gLGozk/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "arnold-and-jane-wedding",
+        "title": "Arnold and Jane Wedding",
+        "pubDate": "2021-07-03T16:53:00.067+08:00",
+        "labels": [
+          "Friends",
+          "Personal",
+          "Travel"
+        ]
+      }
+    },
+    {
+      "id": "frOMPO-3V9U",
+      "title": "The Alley Ride",
+      "url": "https://www.youtube.com/watch?v=frOMPO-3V9U",
+      "published": "2021-06-28T12:21:00.002+08:00",
+      "updated": "2021-06-28T12:21:00.002+08:00",
+      "description": "Featured in blog post: The Alley Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/frOMPO-3V9U/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "the-alley-ride",
+        "title": "The Alley Ride",
+        "pubDate": "2021-06-28T12:21:00.002+08:00",
+        "labels": [
+          "Friends",
+          "Personal"
+        ]
+      }
+    },
+    {
+      "id": "e2aVUurQDq8",
+      "title": "The Alley Ride",
+      "url": "https://www.youtube.com/watch?v=e2aVUurQDq8",
+      "published": "2021-06-28T12:21:00.002+08:00",
+      "updated": "2021-06-28T12:21:00.002+08:00",
+      "description": "Featured in blog post: The Alley Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/e2aVUurQDq8/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "the-alley-ride",
+        "title": "The Alley Ride",
+        "pubDate": "2021-06-28T12:21:00.002+08:00",
+        "labels": [
+          "Friends",
+          "Personal"
+        ]
+      }
+    },
+    {
+      "id": "w99zwEU2gIc",
+      "title": "The Alley Ride",
+      "url": "https://www.youtube.com/watch?v=w99zwEU2gIc",
+      "published": "2021-06-28T12:21:00.002+08:00",
+      "updated": "2021-06-28T12:21:00.002+08:00",
+      "description": "Featured in blog post: The Alley Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/w99zwEU2gIc/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "the-alley-ride",
+        "title": "The Alley Ride",
+        "pubDate": "2021-06-28T12:21:00.002+08:00",
+        "labels": [
+          "Friends",
+          "Personal"
+        ]
+      }
+    },
+    {
+      "id": "wrp9zqwl2iw",
+      "title": "The Alley Ride",
+      "url": "https://www.youtube.com/watch?v=wrp9zqwl2iw",
+      "published": "2021-06-28T12:21:00.002+08:00",
+      "updated": "2021-06-28T12:21:00.002+08:00",
+      "description": "Featured in blog post: The Alley Ride",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/wrp9zqwl2iw/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "the-alley-ride",
+        "title": "The Alley Ride",
+        "pubDate": "2021-06-28T12:21:00.002+08:00",
+        "labels": [
+          "Friends",
+          "Personal"
+        ]
+      }
+    },
+    {
+      "id": "RP2NILLJrPs",
+      "title": "A simple drone shot trick",
+      "url": "https://www.youtube.com/watch?v=RP2NILLJrPs",
+      "published": "2021-05-05T09:19:21+00:00",
+      "updated": "2026-11-29T11:42:01+00:00",
+      "description": "Our ride at #JalaJala #Rizal #MTB #Shorts #BikeVLog",
+      "views": 42,
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/RP2NILLJrPs/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "aT2EB1F33Ts",
+      "title": "Learn to be grateful on what you have",
+      "url": "https://www.youtube.com/watch?v=aT2EB1F33Ts",
+      "published": "2021-04-20T11:45:00.000+08:00",
+      "updated": "2021-04-20T11:45:00.000+08:00",
+      "description": "Featured in blog post: Learn to be grateful on what you have",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/aT2EB1F33Ts/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "learn-to-be-grateful-on-what-you-have",
+        "title": "Learn to be grateful on what you have",
+        "pubDate": "2021-04-20T11:45:00.000+08:00",
+        "labels": [
+          "Friends",
+          "Personal",
+          "Work"
+        ]
+      }
+    },
+    {
+      "id": "tWKUbdz5EP0",
+      "title": "Nueva Ecija to Casiguran Biketour Adventure",
+      "url": "https://www.youtube.com/watch?v=tWKUbdz5EP0",
+      "published": "2020-07-26T14:32:18+00:00",
+      "updated": "2026-10-05T08:00:45+00:00",
+      "description": "Our #NuevaEcija to  #Casiguran #Biketouring adventure, #Casapsapan beach was so serene",
+      "views": 137,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/tWKUbdz5EP0/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "4r3VXOY4Jy8",
+      "title": "Tiny Planet View",
+      "url": "https://www.youtube.com/watch?v=4r3VXOY4Jy8",
+      "published": "2020-06-17T04:48:08+00:00",
+      "updated": "2026-11-29T03:05:27+00:00",
+      "description": "Roxas Boulevard Kilometer Zero",
+      "views": 54,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/4r3VXOY4Jy8/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "tKkKwZYl8yM",
+      "title": "Kaybiang Tunnel - Nasugbu Loop",
+      "url": "https://www.youtube.com/watch?v=tKkKwZYl8yM",
+      "published": "2020-02-09T09:51:44+00:00",
+      "updated": "2026-10-04T01:09:27+00:00",
+      "description": "",
+      "views": 31,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/tKkKwZYl8yM/hqdefault.jpg",
+      "playlists": [
+        "relive"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "9TuOGPg1a8U",
+      "title": "Nueva Ecija Bike Tour",
+      "url": "https://www.youtube.com/watch?v=9TuOGPg1a8U",
+      "published": "2020-02-09T09:51:02+00:00",
+      "updated": "2026-10-04T13:38:02+00:00",
+      "description": "I guess this is my first #biketouring solo adventure and the rest is history ❤️ #nuevaecija #sanantonio",
+      "views": 30,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/9TuOGPg1a8U/hqdefault.jpg",
+      "playlists": [
+        "relive"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "Ztonr8dWG44",
+      "title": "Manila to Anda Pangasinan Bike Tour",
+      "url": "https://www.youtube.com/watch?v=Ztonr8dWG44",
+      "published": "2020-02-09T09:48:01+00:00",
+      "updated": "2026-12-11T01:05:52+00:00",
+      "description": "Our Manila to #Anda #Pangasinan Biketouring Adventure visiting the #Tondol beach",
+      "views": 119,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/Ztonr8dWG44/hqdefault.jpg",
+      "playlists": [
+        "relive"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "wzcevlWESfI",
+      "title": "Raiden's 7th Birthday",
+      "url": "https://www.youtube.com/watch?v=wzcevlWESfI",
+      "published": "2020-01-26T17:41:34+00:00",
+      "updated": "2026-10-04T19:45:16+00:00",
+      "description": "JANUARY 25, 2020",
+      "views": 42,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/wzcevlWESfI/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "Hkn0bTG34fU",
+      "title": "Olongapo to Bolinao Biketour Adventure",
+      "url": "https://www.youtube.com/watch?v=Hkn0bTG34fU",
+      "published": "2020-01-14T16:41:08+00:00",
+      "updated": "2026-10-03T10:55:40+00:00",
+      "description": "Our #Olongapo to #Bolinao #Biketouring Adventure before typhoon kamuri arrives \"Tisoy\" #Abagatanen beach was so cool",
+      "views": 98,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/Hkn0bTG34fU/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "4sPMDPkU-iI",
+      "title": "My first test of 360 Action Cam",
+      "url": "https://www.youtube.com/watch?v=4sPMDPkU-iI",
+      "published": "2019-10-27T02:49:14+00:00",
+      "updated": "2026-11-20T11:13:30+00:00",
+      "description": "My first test of the Insta360 Action Cam, 5.7K stitching, TimeLapse recording mode and edited using Adobe Premiere Pro",
+      "views": 59,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/4sPMDPkU-iI/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "bqbQqjYKpkg",
+      "title": "Nasugbu Loop via Kaybiang Tunnel",
+      "url": "https://www.youtube.com/watch?v=bqbQqjYKpkg",
+      "published": "2018-04-23T22:14:00.071+08:00",
+      "updated": "2018-04-23T22:14:00.071+08:00",
+      "description": "Featured in blog post: Nasugbu Loop via Kaybiang Tunnel",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/bqbQqjYKpkg/hqdefault.jpg",
+      "playlists": [
+        "bike-touring"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "nasugbu-loop-via-kaybiang-tunnel",
+        "title": "Nasugbu Loop via Kaybiang Tunnel",
+        "pubDate": "2018-04-23T22:14:00.071+08:00",
+        "labels": [
+          "BikeTour"
+        ]
+      }
+    },
+    {
+      "id": "blBhqtp2kKY",
+      "title": "My First Time Lapse Photography",
+      "url": "https://www.youtube.com/watch?v=blBhqtp2kKY",
+      "published": "2013-06-19T01:47:07+00:00",
+      "updated": "2026-11-24T19:32:57+00:00",
+      "description": "Taken inside my office for a total of 1,266 shots. Construction workers at the crane seems entertaining to watch :) Anyway since this is my first i'm looking forward to look for other concepts.",
+      "views": 243,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/blBhqtp2kKY/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": null
+    },
+    {
+      "id": "tb1q4eRvcM4",
+      "title": "My new ball python pet",
+      "url": "https://www.youtube.com/watch?v=tb1q4eRvcM4",
+      "published": "2012-07-30T21:44:00.001+08:00",
+      "updated": "2012-07-30T21:44:00.001+08:00",
+      "description": "Featured in blog post: My new ball python pet",
+      "views": 0,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/tb1q4eRvcM4/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": {
+        "slug": "my-new-ball-python-pet",
+        "title": "My new ball python pet",
+        "pubDate": "2012-07-30T21:44:00.001+08:00",
+        "labels": [
+          "Pet"
+        ]
+      }
+    },
+    {
+      "id": "hNd8lZdU3y4",
+      "title": "2011 Pantabangan Nueva Ecija",
+      "url": "https://www.youtube.com/watch?v=hNd8lZdU3y4",
+      "published": "2011-04-11T09:12:01+00:00",
+      "updated": "2026-11-30T22:35:06+00:00",
+      "description": "",
+      "views": 793,
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/hNd8lZdU3y4/hqdefault.jpg",
+      "playlists": [
+        "random-videos"
+      ],
+      "is360": false,
+      "companionPost": null
+    }
+  ]
+}

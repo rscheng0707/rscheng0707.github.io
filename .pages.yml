@@ -1,0 +1,134 @@
+# Pages CMS configuration (https://app.pagescms.org)
+# Sign in with GitHub and pick your <username>.github.io repo to edit Journal & Blog Posts from any browser or phone.
+
+media:
+  input: public/images/uploads
+  output: /images/uploads
+
+content:
+  - name: journal
+    label: Journal
+    description: Quick daily notes, coffee thoughts, training rides, and short reflections.
+    type: collection
+    path: src/content/journal
+    filename: '{year}-{month}-{day}-{fields.title}.md'
+    view:
+      fields: [date, title, mood, location, draft]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          time: true
+      - name: title
+        label: Short Title (optional)
+        type: string
+      - name: mood
+        label: Mood / Vibe
+        type: select
+        options:
+          creatable: true
+          values:
+            - "☕ Coffee & Notes"
+            - "🚴 Training Ride"
+            - "📝 Reflection"
+            - "🎓 Teaching & Tech"
+            - "📷 Out & About"
+            - "🔧 Gear & Tinkering"
+      - name: location
+        label: Location (optional)
+        type: string
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: photo
+        label: Snapshot Photo (optional)
+        type: image
+      - name: youtubeId
+        label: YouTube Video or Short ID (optional)
+        type: string
+        description: Just the 11-character video ID (e.g., xWJunfzG2PY)
+      - name: draft
+        label: Draft (hide from public site)
+        type: boolean
+        default: false
+      - name: body
+        label: Entry
+        type: rich-text
+
+  - name: posts
+    label: Blog Posts & Ride Reports
+    description: Full ride reports, drone tests, travel essays, and long-form stories.
+    type: collection
+    path: src/content/posts
+    filename: '{year}-{month}-{day}-{fields.title}.md'
+    view:
+      fields: [title, pubDate, labels, featured, unlisted]
+      primary: title
+      sort: [pubDate]
+      default:
+        sort: pubDate
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: pubDate
+        label: Publish Date
+        type: date
+        required: true
+        options:
+          time: true
+      - name: description
+        label: Short Excerpt
+        type: text
+      - name: labels
+        label: Topics / Labels
+        type: string
+        list: true
+        description: e.g. BikeTour, Drone, Personal, Travel, Technical
+      - name: heroImage
+        label: Cover Photo
+        type: image
+      - name: youtubeId
+        label: Companion YouTube Video ID (optional)
+        type: string
+        description: Just the 11-character YouTube ID — renders a click-to-play player at the top of the post.
+      - name: featured
+        label: Feature in Homepage Hero
+        type: boolean
+        default: false
+      - name: unlisted
+        label: Unlisted (hide from public feeds)
+        type: boolean
+        default: false
+      - name: rideMeta
+        label: Ride Summary Card (optional — for BikeTour posts)
+        type: object
+        fields:
+          - name: distance
+            label: Distance (e.g. 195 km)
+            type: string
+          - name: elevation
+            label: Elevation Gain (e.g. 1,850 m)
+            type: string
+          - name: duration
+            label: Duration (e.g. 2 days)
+            type: string
+          - name: gear
+            label: Bike / Camera Kit
+            type: string
+          - name: routeUrl
+            label: Komoot / Strava Route URL
+            type: string
+      - name: body
+        label: Story
+        type: rich-text
