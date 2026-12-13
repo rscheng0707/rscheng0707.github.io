@@ -118,30 +118,8 @@ const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
     )
   }
 
-  {/* Live Synced YouTube Rail */}
-  <section class="section" style="padding-top: 2.2rem;">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <div class="section-eyebrow">
-            <span class="dot-yt" /> Auto-Synced from {SITE.links.youtube.replace('https://www.', '')}
-          </div>
-          <h2 class="section-title">Latest Films, Rides &amp; Shorts</h2>
-          <p class="section-desc">
-            Zero-lag click-to-play embeds pulled from your YouTube channel &amp; playlists, cross-linked to companion ride reports.
-          </p>
-        </div>
-        <a href="/videos/" class="section-link">Explore all {videos.length} videos &rarr;</a>
-      </div>
-
-      <div class="card-grid">
-        {latestVideos.map((video) => <VideoCard video={video} />)}
-      </div>
-    </div>
-  </section>
-
-  {/* Filterable Blog Stories Grid */}
-  <section id="stories" class="section" style="padding-top: 1.5rem;">
+  {/* Filterable Blog Stories Grid (Adventure Journal First) */}
+  <section id="stories" class="section" style="padding-top: 2.2rem;">
     <div class="container">
       <div class="section-header">
         <div>
@@ -195,6 +173,28 @@ const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
         <button type="button" id="load-more-btn" class="btn btn-secondary">
           Show all {feedPosts.length} stories
         </button>
+      </div>
+    </div>
+  </section>
+
+  {/* Live Synced YouTube Rail */}
+  <section class="section" style="padding-top: 1.5rem;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">
+            <span class="dot-yt" /> Auto-Synced from {SITE.links.youtube.replace('https://www.', '')}
+          </div>
+          <h2 class="section-title">Latest Films, Rides &amp; Shorts</h2>
+          <p class="section-desc">
+            Zero-lag click-to-play embeds pulled from your YouTube channel &amp; playlists, cross-linked to companion ride reports.
+          </p>
+        </div>
+        <a href="/videos/" class="section-link">Explore all {videos.length} videos &rarr;</a>
+      </div>
+
+      <div class="card-grid">
+        {latestVideos.map((video) => <VideoCard video={video} />)}
       </div>
     </div>
   </section>
