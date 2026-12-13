@@ -330,11 +330,13 @@ async function main() {
   await fs.mkdir(POSTS_DIR, { recursive: true });
   await fs.mkdir(DATA_DIR, { recursive: true });
 
-  // Clean previously imported markdown files so slugs stay accurate
-  const existing = await fs.readdir(POSTS_DIR);
-  for (const file of existing) {
-    if (file.endsWith('.md')) {
-      await fs.unlink(path.join(POSTS_DIR, file));
+  // Only wipe existing markdown files when explicitly passed --clean (protects new Astro-native posts)
+  if (process.argv.includes('--clean')) {
+    const existing = await fs.readdir(POSTS_DIR);
+    for (const file of existing) {
+      if (file.endsWith('.md')) {
+        await fs.unlink(path.join(POSTS_DIR, file));
+      }
     }
   }
 
