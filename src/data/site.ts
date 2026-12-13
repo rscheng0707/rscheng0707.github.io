@@ -21,7 +21,7 @@ export const SITE = {
   },
   // Optional page visit analytics — fill in whichever free provider you prefer:
   analytics: {
-    goatcounterCode: '', // e.g. 'rscheng' -> https://rscheng.goatcounter.com/count
+    goatcounterCode: 'reginaldcheng', // https://reginaldcheng.goatcounter.com
     cloudflareToken: '', // Cloudflare Web Analytics beacon token
     ga4Id: '', // Google Analytics 4 Measurement ID, e.g. 'G-XXXXXXXXXX'
   },
