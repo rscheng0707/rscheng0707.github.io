@@ -39,87 +39,85 @@ const profileUrl = `https://twitter.com/${handleClean}?ref_src=twsrc%5Etfw`;
     data-x-url={profileUrl}
     data-x-handle={SITE.links.xHandle}
     data-x-height={height}
-    style={`min-height: ${height}px;`}
   >
     <a
-      class="twitter-timeline"
+      class="twitter-timeline x-fallback-link"
       data-theme="dark"
       data-height={String(height)}
       data-dnt="true"
       data-chrome="noheader nofooter transparent"
       href={profileUrl}
     >
-      Loading posts by {SITE.links.xHandle}...
+      View posts by {SITE.links.xHandle} on X &nearr;
     </a>
   </div>
 
   <div class="x-timeline-foot">
     <span>
-      Tip: X displays full scrollable timelines when signed into X in your browser.
+      X embeds scroll inline when signed into X; if X rate-limits embeds, use the direct link.
     </span>
     <a href={SITE.links.x} target="_blank" rel="noopener noreferrer">
       Open on X &nearr;
     </a>
   </div>
-</div>
 
-<script is:inline>
-  (function () {
-    const mount = document.getElementById('x-timeline-mount');
-    if (!mount) return;
+  <script is:inline>
+    (function () {
+      const mount = document.getElementById('x-timeline-mount');
+      if (!mount) return;
 
-    function loadScript(cb) {
-      if (window.twttr && window.twttr.widgets) {
-        cb();
-        return;
-      }
-      let existing = document.getElementById('twitter-wjs');
-      if (!existing) {
-        existing = document.createElement('script');
-        existing.id = 'twitter-wjs';
-        existing.async = true;
-        existing.src = 'https://platform.twitter.com/widgets.js';
-        existing.charset = 'utf-8';
-        document.body.appendChild(existing);
-      }
-      existing.addEventListener('load', cb, { once: true });
-    }
-
-    function renderTimeline(theme) {
-      const url = mount.dataset.xUrl;
-      const handle = mount.dataset.xHandle;
-      const height = mount.dataset.xHeight || '560';
-      mount.innerHTML = '';
-      const a = document.createElement('a');
-      a.className = 'twitter-timeline';
-      a.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
-      a.setAttribute('data-height', height);
-      a.setAttribute('data-dnt', 'true');
-      a.setAttribute('data-chrome', 'noheader nofooter transparent');
-      a.href = url;
-      a.textContent = `Posts by ${handle}`;
-      mount.appendChild(a);
-      loadScript(() => {
+      function loadScript(cb) {
         if (window.twttr && window.twttr.widgets) {
-          window.twttr.widgets.load(mount);
+          cb();
+          return;
         }
+        let existing = document.getElementById('twitter-wjs');
+        if (!existing) {
+          existing = document.createElement('script');
+          existing.id = 'twitter-wjs';
+          existing.async = true;
+          existing.src = 'https://platform.twitter.com/widgets.js';
+          existing.charset = 'utf-8';
+          document.body.appendChild(existing);
+        }
+        existing.addEventListener('load', cb, { once: true });
+      }
+
+      function renderTimeline(theme) {
+        const url = mount.dataset.xUrl;
+        const handle = mount.dataset.xHandle;
+        const height = mount.dataset.xHeight || '560';
+        mount.innerHTML = '';
+        const a = document.createElement('a');
+        a.className = 'twitter-timeline x-fallback-link';
+        a.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+        a.setAttribute('data-height', height);
+        a.setAttribute('data-dnt', 'true');
+        a.setAttribute('data-chrome', 'noheader nofooter transparent');
+        a.href = url;
+        a.textContent = `View posts by ${handle} on X ↗`;
+        mount.appendChild(a);
+        loadScript(() => {
+          if (window.twttr && window.twttr.widgets) {
+            window.twttr.widgets.load(mount);
+          }
+        });
+      }
+
+      const initialTheme = document.documentElement.dataset.theme || 'dark';
+      renderTimeline(initialTheme);
+
+      const observer = new MutationObserver(() => {
+        const nextTheme = document.documentElement.dataset.theme || 'dark';
+        renderTimeline(nextTheme);
       });
-    }
-
-    const initialTheme = document.documentElement.dataset.theme || 'dark';
-    renderTimeline(initialTheme);
-
-    // Re-render timeline cleanly when Light/Dark toggle is clicked
-    const observer = new MutationObserver(() => {
-      const nextTheme = document.documentElement.dataset.theme || 'dark';
-      renderTimeline(nextTheme);
-    });
-    observer.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ['data-theme'],
-    });
-  })();
-</script>
+      observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ['data-theme'],
+      });
+    })();
+  </script>
+</div>
 
 <style>
   .x-timeline-card {
@@ -155,8 +153,34 @@ const profileUrl = `https://twitter.com/${handleClean}?ref_src=twsrc%5Etfw`;
   }
 
   .x-timeline-body {
-    padding: 0.4rem 0.65rem;
+    padding: 0.75rem 0.9rem;
+    min-height: 220px;
+    max-height: 600px;
     overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .x-timeline-body :global(.x-fallback-link) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2.5rem auto;
+    padding: 0.75rem 1.35rem;
+    border-radius: var(--radius-pill);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-strong);
+    color: var(--teal);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-align: center;
+    transition: border-color var(--transition), color var(--transition);
+  }
+
+  .x-timeline-body :global(.x-fallback-link:hover) {
+    border-color: var(--accent);
+    color: var(--accent);
   }
 
   .x-timeline-foot {
