@@ -37,8 +37,10 @@ const { Content, headings } = await render(post);
 const {
   title,
   pubDate,
+  updatedDate,
   description,
   labels,
+  unlisted,
   heroImage,
   youtubeId,
   kuulaUrls,
@@ -50,9 +52,53 @@ const {
 
 const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 const showToc = tocHeadings.length >= 2;
+const postUrl = `https://rscheng0707.github.io/posts/${post.data.slug || post.id}/`;
+const postImage = heroImage || (youtubeId ? `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg` : SITE.heroBanner);
+
+const postJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  image: postImage.startsWith('http') ? postImage : `https://rscheng0707.github.io${postImage}`,
+  datePublished: pubDate.toISOString(),
+  dateModified: (updatedDate || pubDate).toISOString(),
+  keywords: labels.join(', '),
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': postUrl,
+  },
+  author: {
+    '@type': 'Person',
+    name: SITE.author,
+    url: 'https://rscheng0707.github.io/about/',
+  },
+  ...(youtubeId
+    ? {
+        video: {
+          '@type': 'VideoObject',
+          name: title,
+          description,
+          thumbnailUrl: `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`,
+          uploadDate: pubDate.toISOString(),
+          embedUrl: `https://www.youtube.com/embed/${youtubeId}`,
+          contentUrl: `https://www.youtube.com/watch?v=${youtubeId}`,
+        },
+      }
+    : {}),
+};
 ---
 
-<BaseLayout title={title} description={description} image={heroImage || SITE.heroBanner}>
+<BaseLayout
+  title={title}
+  description={description}
+  image={postImage}
+  type="article"
+  noindex={unlisted}
+  publishedTime={pubDate.toISOString()}
+  modifiedTime={(updatedDate || pubDate).toISOString()}
+  jsonLd={unlisted ? undefined : postJsonLd}
+>
   <article class="post-page">
     <div class="container">
       {/* Header & Breadcrumb */}

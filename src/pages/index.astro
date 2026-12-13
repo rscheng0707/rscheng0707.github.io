@@ -35,9 +35,36 @@ const totalPhotos = (photosData.flickr?.latest?.length || 0) + (photosData.blogP
 const total360 = (media360Data.videos360?.length || 0) + (media360Data.photos360?.length || 0);
 const repoCount = githubData.repos?.length || 0;
 const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
+
+const homeJsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.title,
+    url: 'https://rscheng0707.github.io/',
+    description: SITE.description,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: SITE.author,
+    url: 'https://rscheng0707.github.io/',
+    image: SITE.avatar,
+    jobTitle: 'Professor',
+    sameAs: [
+      SITE.links.youtube,
+      SITE.links.github,
+      SITE.links.x,
+      SITE.links.flickr,
+      SITE.links.strava,
+      SITE.links.komoot,
+      SITE.links.blogger,
+    ],
+  },
+];
 ---
 
-<BaseLayout>
+<BaseLayout jsonLd={homeJsonLd}>
   {/* Editorial Hero featuring latest flagship ride */}
   {
     featuredPost && (
