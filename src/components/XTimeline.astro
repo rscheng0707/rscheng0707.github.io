@@ -1,0 +1,184 @@
+---
+import { SITE } from '../data/site';
+
+interface Props {
+  height?: number;
+}
+
+const { height = 560 } = Astro.props;
+const handleClean = SITE.links.xHandle.replace(/^@/, '');
+const profileUrl = `https://twitter.com/${handleClean}?ref_src=twsrc%5Etfw`;
+---
+
+<div class="x-timeline-card">
+  <div class="x-timeline-header">
+    <div style="display: flex; align-items: center; gap: 0.6rem;">
+      <span class="x-badge">𝕏</span>
+      <div>
+        <h3 style="margin: 0; font-size: 0.98rem; font-weight: 800;">
+          Timeline &middot; {SITE.links.xHandle}
+        </h3>
+        <span style="font-size: 0.76rem; color: var(--text-muted);">Scrollable feed from X</span>
+      </div>
+    </div>
+
+    <a
+      href={SITE.links.x}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="pill pill-neutral"
+      style="font-size: 0.74rem;"
+    >
+      Follow on X &nearr;
+    </a>
+  </div>
+
+  <div
+    class="x-timeline-body"
+    id="x-timeline-mount"
+    data-x-url={profileUrl}
+    data-x-handle={SITE.links.xHandle}
+    data-x-height={height}
+    style={`min-height: ${height}px;`}
+  >
+    <a
+      class="twitter-timeline"
+      data-theme="dark"
+      data-height={String(height)}
+      data-dnt="true"
+      data-chrome="noheader nofooter transparent"
+      href={profileUrl}
+    >
+      Loading posts by {SITE.links.xHandle}...
+    </a>
+  </div>
+
+  <div class="x-timeline-foot">
+    <span>
+      Tip: X displays full scrollable timelines when signed into X in your browser.
+    </span>
+    <a href={SITE.links.x} target="_blank" rel="noopener noreferrer">
+      Open on X &nearr;
+    </a>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    const mount = document.getElementById('x-timeline-mount');
+    if (!mount) return;
+
+    function loadScript(cb) {
+      if (window.twttr && window.twttr.widgets) {
+        cb();
+        return;
+      }
+      let existing = document.getElementById('twitter-wjs');
+      if (!existing) {
+        existing = document.createElement('script');
+        existing.id = 'twitter-wjs';
+        existing.async = true;
+        existing.src = 'https://platform.twitter.com/widgets.js';
+        existing.charset = 'utf-8';
+        document.body.appendChild(existing);
+      }
+      existing.addEventListener('load', cb, { once: true });
+    }
+
+    function renderTimeline(theme) {
+      const url = mount.dataset.xUrl;
+      const handle = mount.dataset.xHandle;
+      const height = mount.dataset.xHeight || '560';
+      mount.innerHTML = '';
+      const a = document.createElement('a');
+      a.className = 'twitter-timeline';
+      a.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+      a.setAttribute('data-height', height);
+      a.setAttribute('data-dnt', 'true');
+      a.setAttribute('data-chrome', 'noheader nofooter transparent');
+      a.href = url;
+      a.textContent = `Posts by ${handle}`;
+      mount.appendChild(a);
+      loadScript(() => {
+        if (window.twttr && window.twttr.widgets) {
+          window.twttr.widgets.load(mount);
+        }
+      });
+    }
+
+    const initialTheme = document.documentElement.dataset.theme || 'dark';
+    renderTimeline(initialTheme);
+
+    // Re-render timeline cleanly when Light/Dark toggle is clicked
+    const observer = new MutationObserver(() => {
+      const nextTheme = document.documentElement.dataset.theme || 'dark';
+      renderTimeline(nextTheme);
+    });
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['data-theme'],
+    });
+  })();
+</script>
+
+<style>
+  .x-timeline-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+  }
+
+  .x-timeline-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.95rem 1.15rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-elevated);
+  }
+
+  .x-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    font-weight: 800;
+    font-size: 0.95rem;
+  }
+
+  .x-timeline-body {
+    padding: 0.4rem 0.65rem;
+    overflow-y: auto;
+  }
+
+  .x-timeline-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    padding: 0.7rem 1.1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    background: var(--bg-elevated);
+  }
+
+  .x-timeline-foot a {
+    color: var(--teal);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .x-timeline-foot a:hover {
+    color: var(--accent);
+  }
+</style>

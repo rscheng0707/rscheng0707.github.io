@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import VideoCard, { type YouTubeVideo } from '../components/VideoCard.astro';
+import XTimeline from '../components/XTimeline.astro';
 import { SITE, formatDate, labelToSlug } from '../data/site';
 import youtubeData from '../data/youtube.json';
 import media360Data from '../data/media360.json';
@@ -231,72 +232,68 @@ const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
     )
   }
 
-  {/* Unified Channels & Routes Strip (replaces cramped sidebar drawer) */}
+  {/* Unified Channels & Routes + Scrollable X Timeline */}
   <section class="section" style="padding-top: 1.5rem;">
     <div class="container">
       <div class="section-header">
         <div>
-          <div class="section-eyebrow">Connected Ecosystem</div>
-          <h2 class="section-title">Routes, VR Captures &amp; Channels</h2>
+          <div class="section-eyebrow">Connected Ecosystem &amp; Live Updates</div>
+          <h2 class="section-title">Routes, Open Source &amp; X Timeline</h2>
         </div>
       </div>
 
-      <div class="channels-grid">
-        <a href={SITE.links.youtube} target="_blank" rel="noopener noreferrer" class="channel-card">
-          <span class="channel-icon yt">▶</span>
-          <div>
-            <h3>YouTube @reginaldcheng</h3>
-            <p>Full-length Luzon bike tour documentaries, Relive 3D flyovers, drone tests &amp; Shorts.</p>
-          </div>
-        </a>
+      <div class="ecosystem-split">
+        <div class="channels-stack">
+          <a href={SITE.links.youtube} target="_blank" rel="noopener noreferrer" class="channel-card">
+            <span class="channel-icon yt">▶</span>
+            <div>
+              <h3>YouTube @reginaldcheng</h3>
+              <p>Full-length Luzon bike tour documentaries, Relive 3D flyovers, drone tests &amp; Shorts.</p>
+            </div>
+          </a>
 
-        <a href="/360/" class="channel-card">
-          <span class="channel-icon teal">360°</span>
-          <div>
-            <h3>360° VR &amp; Panorama Atlas</h3>
-            <p>Instant click-to-play gallery of {total360} 360° VR clips and interactive Kuula panoramas.</p>
-          </div>
-        </a>
+          <a href="/360/" class="channel-card">
+            <span class="channel-icon teal">360°</span>
+            <div>
+              <h3>360° VR &amp; Panorama Atlas</h3>
+              <p>Instant click-to-play gallery of {total360} 360° VR clips and interactive Kuula panoramas.</p>
+            </div>
+          </a>
 
-        <a href={SITE.links.strava} target="_blank" rel="noopener noreferrer" class="channel-card">
-          <span class="channel-icon amber">⚡</span>
-          <div>
-            <h3>Strava Activities</h3>
-            <p>Distance logs, climb profiles, and ride stats from weekend loops and multi-day tours.</p>
-          </div>
-        </a>
+          <a href={SITE.links.strava} target="_blank" rel="noopener noreferrer" class="channel-card">
+            <span class="channel-icon amber">⚡</span>
+            <div>
+              <h3>Strava Activities</h3>
+              <p>Distance logs, climb profiles, and ride stats from weekend loops and multi-day tours.</p>
+            </div>
+          </a>
 
-        <a href={SITE.links.komoot} target="_blank" rel="noopener noreferrer" class="channel-card">
-          <span class="channel-icon green">🧭</span>
-          <div>
-            <h3>Komoot Route Maps</h3>
-            <p>Planned cycling routes and GPX tracks across Laguna, Batangas, Quezon &amp; Northern Luzon.</p>
-          </div>
-        </a>
+          <a href={SITE.links.komoot} target="_blank" rel="noopener noreferrer" class="channel-card">
+            <span class="channel-icon green">🧭</span>
+            <div>
+              <h3>Komoot Route Maps</h3>
+              <p>Planned cycling routes and GPX tracks across Laguna, Batangas, Quezon &amp; Northern Luzon.</p>
+            </div>
+          </a>
 
-        <a href="/about/#projects" class="channel-card">
-          <span class="channel-icon gh">&lt;/&gt;</span>
-          <div>
-            <h3>GitHub Open Source (@rscheng0707)</h3>
-            <p>Auto-synced public repositories ({repoCount} active), benchmarking code, and academic/tech projects.</p>
-          </div>
-        </a>
+          <a href="/about/#projects" class="channel-card">
+            <span class="channel-icon gh">&lt;/&gt;</span>
+            <div>
+              <h3>GitHub Open Source (@rscheng0707)</h3>
+              <p>Auto-synced public repositories ({repoCount} active), benchmarking code, and academic/tech projects.</p>
+            </div>
+          </a>
 
-        <a href="/photos/" class="channel-card">
-          <span class="channel-icon amber">📷</span>
-          <div>
-            <h3>Flickr &amp; Road Photography</h3>
-            <p>Auto-synced Flickr uploads plus curated Bike Touring, Landscapes, and Macro albums.</p>
-          </div>
-        </a>
+          <a href="/photos/" class="channel-card">
+            <span class="channel-icon amber">📷</span>
+            <div>
+              <h3>Flickr &amp; Road Photography</h3>
+              <p>Auto-synced Flickr uploads plus curated Bike Touring, Landscapes, and Macro albums.</p>
+            </div>
+          </a>
+        </div>
 
-        <a href={SITE.links.x} target="_blank" rel="noopener noreferrer" class="channel-card">
-          <span class="channel-icon gh">𝕏</span>
-          <div>
-            <h3>X ({SITE.links.xHandle})</h3>
-            <p>Quick updates, ride check-ins, coffee stops, and tech thoughts on X.</p>
-          </div>
-        </a>
+        <XTimeline height={580} />
       </div>
     </div>
   </section>
@@ -451,10 +448,17 @@ const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
     color: var(--text-secondary);
   }
 
-  .channels-grid {
+  .ecosystem-split {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.1rem;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  .channels-stack {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
   }
 
   .home-photo-strip {
@@ -552,7 +556,7 @@ const heroBg = featuredPost?.data.heroImage || SITE.heroBanner;
     .home-photo-strip {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .channels-grid {
+    .ecosystem-split {
       grid-template-columns: 1fr;
     }
   }
