@@ -26,12 +26,11 @@ export const SITE = {
   },
   nav: [
     { label: 'Home', href: '/' },
-    { label: 'Journal', href: '/journal/' },
     { label: 'Bike Tours', href: '/topics/biketour/' },
     { label: 'Videos', href: '/videos/' },
     { label: 'Photos', href: '/photos/' },
     { label: '360° & VR', href: '/360/' },
-    { label: 'About', href: '/about/' },
+    { label: 'About & Gear', href: '/about/' },
   ],
 };
 

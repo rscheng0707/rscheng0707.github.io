@@ -102,21 +102,30 @@ async function collectBlogPhotos() {
       const labelsMatch = fm.match(/^labels:\s*(\[.*\])$/m);
       const heroMatch = fm.match(/^heroImage:\s*(.+)$/m);
 
-      const title = titleMatch ? JSON.parse(titleMatch[1]) : file.replace(/\.md$/, '');
-      const slug = slugMatch ? JSON.parse(slugMatch[1]) : file.replace(/\.md$/, '');
-      const pubDate = pubDateMatch ? JSON.parse(pubDateMatch[1]) : '';
-      const labels = labelsMatch ? JSON.parse(labelsMatch[1]) : [];
-      const heroImage = heroMatch ? JSON.parse(heroMatch[1]) : '';
+      const parseVal = (rawVal) => {
+        const trimmed = rawVal.trim();
+        try {
+          return JSON.parse(trimmed);
+        } catch {
+          return trimmed.replace(/^['"]|['"]$/g, '');
+        }
+      };
 
-      // Extract non-YouTube photo URLs from markdown images & photo-strip HTML
+      const title = titleMatch ? parseVal(titleMatch[1]) : file.replace(/\.md$/, '');
+      const slug = slugMatch ? parseVal(slugMatch[1]) : file.replace(/\.md$/, '');
+      const pubDate = pubDateMatch ? parseVal(pubDateMatch[1]) : '';
+      const labels = labelsMatch ? JSON.parse(labelsMatch[1]) : [];
+      const heroImage = heroMatch ? parseVal(heroMatch[1]) : '';
+
+      // Extract non-YouTube photo URLs (both external https:// and Pages CMS /images/uploads/...)
       const urls = [];
       if (heroImage && !heroImage.includes('ytimg.com')) {
         urls.push(heroImage);
       }
-      for (const m of body.matchAll(/!\[[^\]]*\]\((https?:\/\/[^)\s]+)\)/g)) {
+      for (const m of body.matchAll(/!\[[^\]]*\]\(((?:https?:\/\/|\/images\/)[^)\s]+)\)/g)) {
         if (!m[1].includes('ytimg.com')) urls.push(m[1]);
       }
-      for (const m of body.matchAll(/<img[^>]+src="(https?:\/\/[^"]+)"/g)) {
+      for (const m of body.matchAll(/<img[^>]+src="((?:https?:\/\/|\/images\/)[^"]+)"/g)) {
         if (!m[1].includes('ytimg.com')) urls.push(m[1]);
       }
 

@@ -31,18 +31,4 @@ const posts = defineCollection({
   }),
 });
 
-const journal = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/journal' }),
-  schema: z.object({
-    title: z.string().optional(),
-    date: z.coerce.date(),
-    mood: z.string().optional(),
-    location: z.string().optional(),
-    photo: z.string().optional(),
-    youtubeId: z.string().optional(),
-    tags: z.array(z.string()).default([]),
-    draft: z.boolean().default(false),
-  }),
-});
-
-export const collections = { posts, journal };
+export const collections = { posts };

@@ -10,7 +10,6 @@
     "sync:youtube": "node scripts/sync-youtube.mjs",
     "sync:photos": "node scripts/sync-photos.mjs",
     "import:blogger": "node scripts/import-blogger.mjs",
-    "new:journal": "node scripts/new-journal.mjs",
     "sync:all": "npm run import:blogger && npm run sync:youtube && npm run sync:photos"
   },
   "dependencies": {

@@ -103,15 +103,29 @@ async function indexBlogPostYouTubeLinks() {
       const pubDateMatch = fm.match(/^pubDate:\s*(.+)$/m);
       const labelsMatch = fm.match(/^labels:\s*(\[.*\])$/m);
       const unlistedMatch = fm.match(/^unlisted:\s*(true|false)$/m);
+      const ytSingleMatch = fm.match(/^youtubeId:\s*(.+)$/m);
       const ytIdsMatch = fm.match(/^youtubeIds:\s*(\[.*\])$/m);
 
       if (unlistedMatch?.[1] === 'true') continue;
 
-      const title = titleMatch ? JSON.parse(titleMatch[1]) : file.replace(/\.md$/, '');
-      const slug = slugMatch ? JSON.parse(slugMatch[1]) : file.replace(/\.md$/, '');
-      const pubDate = pubDateMatch ? JSON.parse(pubDateMatch[1]) : '';
+      const parseVal = (rawVal) => {
+        const trimmed = rawVal.trim();
+        try {
+          return JSON.parse(trimmed);
+        } catch {
+          return trimmed.replace(/^['"]|['"]$/g, '');
+        }
+      };
+
+      const title = titleMatch ? parseVal(titleMatch[1]) : file.replace(/\.md$/, '');
+      const slug = slugMatch ? parseVal(slugMatch[1]) : file.replace(/\.md$/, '');
+      const pubDate = pubDateMatch ? parseVal(pubDateMatch[1]) : '';
       const labels = labelsMatch ? JSON.parse(labelsMatch[1]) : [];
       const ytIds = ytIdsMatch ? JSON.parse(ytIdsMatch[1]) : [];
+      if (ytSingleMatch) {
+        const singleId = parseVal(ytSingleMatch[1]);
+        if (singleId && !ytIds.includes(singleId)) ytIds.unshift(singleId);
+      }
 
       for (const ytId of ytIds) {
         if (!map.has(ytId)) {

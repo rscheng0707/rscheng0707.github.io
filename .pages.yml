@@ -1,71 +1,14 @@
 # Pages CMS configuration (https://app.pagescms.org)
-# Sign in with GitHub and pick your <username>.github.io repo to edit Journal & Blog Posts from any browser or phone.
+# Sign in with GitHub and pick your <username>.github.io repo to publish new BikeTour posts & ride reports from any browser or phone.
 
 media:
   input: public/images/uploads
   output: /images/uploads
 
 content:
-  - name: journal
-    label: Journal
-    description: Quick daily notes, coffee thoughts, training rides, and short reflections.
-    type: collection
-    path: src/content/journal
-    filename: '{year}-{month}-{day}-{fields.title}.md'
-    view:
-      fields: [date, title, mood, location, draft]
-      primary: title
-      sort: [date]
-      default:
-        sort: date
-        order: desc
-    fields:
-      - name: date
-        label: Date
-        type: date
-        required: true
-        options:
-          time: true
-      - name: title
-        label: Short Title (optional)
-        type: string
-      - name: mood
-        label: Mood / Vibe
-        type: select
-        options:
-          creatable: true
-          values:
-            - "☕ Coffee & Notes"
-            - "🚴 Training Ride"
-            - "📝 Reflection"
-            - "🎓 Teaching & Tech"
-            - "📷 Out & About"
-            - "🔧 Gear & Tinkering"
-      - name: location
-        label: Location (optional)
-        type: string
-      - name: tags
-        label: Tags
-        type: string
-        list: true
-      - name: photo
-        label: Snapshot Photo (optional)
-        type: image
-      - name: youtubeId
-        label: YouTube Video or Short ID (optional)
-        type: string
-        description: Just the 11-character video ID (e.g., xWJunfzG2PY)
-      - name: draft
-        label: Draft (hide from public site)
-        type: boolean
-        default: false
-      - name: body
-        label: Entry
-        type: rich-text
-
   - name: posts
-    label: Blog Posts & Ride Reports
-    description: Full ride reports, drone tests, travel essays, and long-form stories.
+    label: Blog Posts & Bike Tours
+    description: Write new ride reports, drone tests, travel stories, and photo dispatches.
     type: collection
     path: src/content/posts
     filename: '{year}-{month}-{day}-{fields.title}.md'
@@ -78,7 +21,7 @@ content:
         order: desc
     fields:
       - name: title
-        label: Title
+        label: Post Title
         type: string
         required: true
       - name: pubDate
@@ -88,22 +31,34 @@ content:
         options:
           time: true
       - name: description
-        label: Short Excerpt
+        label: Short Summary (shown on homepage cards)
         type: text
       - name: labels
         label: Topics / Labels
-        type: string
+        type: select
         list: true
-        description: e.g. BikeTour, Drone, Personal, Travel, Technical
+        options:
+          creatable: true
+          values:
+            - BikeTour
+            - Drone
+            - Travel
+            - Personal
+            - Friends
+            - Family
+            - Health
+            - Work
+            - Technical
+            - 360Photo
       - name: heroImage
-        label: Cover Photo
+        label: Cover Photo (upload or paste URL)
         type: image
       - name: youtubeId
         label: Companion YouTube Video ID (optional)
         type: string
-        description: Just the 11-character YouTube ID — renders a click-to-play player at the top of the post.
+        description: Just the 11-character ID from youtube.com/watch?v=THIS_PART (places a click-to-play film at the top of the post & links it on /videos/)
       - name: featured
-        label: Feature in Homepage Hero
+        label: Pin as Homepage Hero Post
         type: boolean
         default: false
       - name: unlisted
@@ -127,8 +82,8 @@ content:
             label: Bike / Camera Kit
             type: string
           - name: routeUrl
-            label: Komoot / Strava Route URL
+            label: Komoot or Strava Route URL
             type: string
       - name: body
-        label: Story
+        label: Story (use Heading 2 for automatic Table of Contents)
         type: rich-text
