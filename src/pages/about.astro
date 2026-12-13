@@ -18,37 +18,10 @@ const langColors: Record<string, string> = {
   PHP: '#4f5d95',
   Shell: '#89e051',
 };
-
-const kitItems = [
-  {
-    category: 'Bike Touring',
-    title: 'Touring Setup & Racks',
-    detail:
-      'Long-distance touring bike equipped with front/rear pannier racks (RackEnRoll upgrade) built for multi-day Luzon loops from Manila to Matnog, Aparri, Pagudpud, and Calatagan.',
-  },
-  {
-    category: 'Aerial Video',
-    title: 'DJI Neo 2',
-    detail:
-      'Ultra-compact drone for sunset coastal sweeps, 4K/60fps low-light tests, and quick road-side aerial perspectives without heavy touring pack weight.',
-  },
-  {
-    category: 'Immersive 360°',
-    title: '360° VR & Action Cams',
-    detail:
-      '360° camera + Insta360 Ace Pro for immersive VR-headset rides, Kuula interactive panoramas, and handlebar POV telemetry overlays.',
-  },
-  {
-    category: 'Stills & Travel',
-    title: 'Canon M50 Mark II + Sigma 16mm f/1.4',
-    detail:
-      'Compact mirrorless kit for travel photography, coffee stops, portraits, and street scenes (from Philippine coastal towns to Osaka and Nara).',
-  },
-];
 ---
 
 <BaseLayout
-  title="About, Gear & Open Source"
+  title="About & Open Source"
   description="About Reginald Cheng — Professor, Open Source Enthusiast, Bike Tourer, and Visual Storyteller."
 >
   <section class="section">
@@ -163,27 +136,6 @@ const kitItems = [
             </div>
           )
         }
-      </div>
-
-      {/* Bike & Camera Gear Kit */}
-      <div class="about-block">
-        <div class="section-eyebrow">What's in the Panniers</div>
-        <h2 class="section-title" style="margin-bottom: 1.2rem;">Bike Touring &amp; Media Kit</h2>
-        <div class="card-grid card-grid-2">
-          {
-            kitItems.map((item) => (
-              <div class="kit-card">
-                <span class="pill">{item.category}</span>
-                <h3>{item.title}</h3>
-                <p>{item.detail}</p>
-              </div>
-            ))
-          }
-        </div>
-        <p style="margin-top: 0.9rem; font-size: 0.84rem; color: var(--text-muted);">
-          Tip: You can customize your exact bike specs, gear links, and academic bio anytime by editing
-          <code>src/pages/about.astro</code>.
-        </p>
       </div>
 
       {/* Academics & Teaching Section */}
@@ -332,25 +284,6 @@ const kitItems = [
     height: 9px;
     border-radius: 50%;
     display: inline-block;
-  }
-
-  .kit-card {
-    padding: 1.35rem;
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-  }
-
-  .kit-card h3 {
-    margin: 0.7rem 0 0.45rem;
-    font-size: 1.08rem;
-    font-weight: 700;
-  }
-
-  .kit-card p {
-    margin: 0;
-    font-size: 0.9rem;
-    color: var(--text-secondary);
   }
 
   .academics-card {
