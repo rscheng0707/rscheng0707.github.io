@@ -55,8 +55,4 @@ Nahhhhhhh the following photos are from my 18-200mm Canon Lens
 
   
 
-[
-
-![Boracay 2025](https://live.staticflickr.com/65535/55003743882_b5f6e8397c_h.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720331104406 "Boracay 2025")
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720331104406" title="Boracay 2025"><img src="https://live.staticflickr.com/65535/55003743882_b5f6e8397c_h.jpg" width="1024" height="576" alt="Boracay 2025" /></a></div>

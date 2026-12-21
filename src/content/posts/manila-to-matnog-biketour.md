@@ -32,11 +32,7 @@ Here are some photos from the journey—quiet reminders that not every successfu
 
 <div class="embed-frame"><iframe src="https://www.komoot.com/tour/1640727871/embed?share_token=a1pZOV6DmVnomj8lb6oULrGC0KRjt7meiumFJPMf2tSGmKNObW&amp;profile=1" loading="lazy" allowfullscreen=""></iframe></div>
 
-[
-
-![Manila to Matnog April 2024](https://live.staticflickr.com/65535/53720433355_0f811515fc_c.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720316956083 "Manila to Matnog April 2024")
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720316956083" title="Manila to Matnog April 2024"><img src="https://live.staticflickr.com/65535/53720433355_0f811515fc_c.jpg" width="1024" height="576" alt="Manila to Matnog April 2024" /></a></div>
 
 **DAY 1**
 

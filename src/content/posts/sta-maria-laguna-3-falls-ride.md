@@ -36,8 +36,4 @@ Every big goal requires a litmus test. This 200km journey was exactly that—a g
 
   
 
-[
-
-![Sta Maria Falls](https://live.staticflickr.com/65535/55212748520_fae9f40427_h.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720333149588 "Sta Maria Falls")
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720333149588" title="Sta Maria Falls"><img src="https://live.staticflickr.com/65535/55212748520_fae9f40427_h.jpg" width="1024" height="576" alt="Sta Maria Falls" /></a></div>

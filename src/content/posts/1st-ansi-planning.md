@@ -18,11 +18,7 @@ originalUrl: "https://rscheng.blogspot.com/2010/08/1st-ansi-planning.html"
 It has been a long time we have planned for this, since most of us are busy on our current work everytime we plan things like this one it always end up to be re-scheduled. Anyway this time it pushed through. Brainstorming was really very nice as we were able to draft the mission and vision that we want for the little entrepreneurial activity of hours :)  
   
 
-[
-
-![ansilaluz-19-18](https://live.staticflickr.com/4122/4874463396_07108b8050.jpg)
-
-](http://www.flickr.com/photos/siopaoshobe/4874463396/ "ansilaluz-19-18 by SIOPAOSHOBE, on Flickr")
+<a href="https://www.flickr.com/photos/siopaoshobe/4874463396/" target="_blank" rel="noopener noreferrer"><img src="https://live.staticflickr.com/4122/4874463396_07108b8050.jpg" alt="ansilaluz-19-18" loading="lazy" /></a>
 
   
   
@@ -30,33 +26,21 @@ It was really fun and relaxing, but we have to suppress this activities and go b
   
   
 
-[
-
-![ansilaluz-153-92](https://live.staticflickr.com/4099/4873907721_c274658a1e.jpg)
-
-](http://www.flickr.com/photos/siopaoshobe/4873907721/ "ansilaluz-153-92 by SIOPAOSHOBE, on Flickr")
+<a href="https://www.flickr.com/photos/siopaoshobe/4873907721/" target="_blank" rel="noopener noreferrer"><img src="https://live.staticflickr.com/4099/4873907721_c274658a1e.jpg" alt="ansilaluz-153-92" loading="lazy" /></a>
 
   
   
 Since that day was monday it's like we owned the place, no people were around and i happened to take this shot while paul and sherlock was discussing something (kwentong barbero) which i doubt is anything serious hahaha.  
   
 
-[
-
-![ansilaluz-150-90](https://live.staticflickr.com/4094/4873905139_8a37edaa0a.jpg)
-
-](http://www.flickr.com/photos/siopaoshobe/4873905139/ "ansilaluz-150-90 by SIOPAOSHOBE, on Flickr")
+<a href="https://www.flickr.com/photos/siopaoshobe/4873905139/" target="_blank" rel="noopener noreferrer"><img src="https://live.staticflickr.com/4094/4873905139_8a37edaa0a.jpg" alt="ansilaluz-150-90" loading="lazy" /></a>
 
   
   
 Dinner was great too, hey look at this picture can you see arnold with a blurred effect? hehe.. remember the movie "The Ring" yayks.... during this time i believe we where all exhausted already.  
   
 
-[
-
-![](https://live.staticflickr.com/4121/4873865151_c133fbdae8.jpg)
-
-](http://www.flickr.com/photos/siopaoshobe/4873865151/ "ansilaluz-64-34 by SIOPAOSHOBE, on Flickr")
+<a href="https://www.flickr.com/photos/siopaoshobe/4873865151/" target="_blank" rel="noopener noreferrer"><img src="https://live.staticflickr.com/4121/4873865151_c133fbdae8.jpg" alt="" loading="lazy" /></a>
 
   
   

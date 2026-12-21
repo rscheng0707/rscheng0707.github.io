@@ -32,8 +32,4 @@ Just ride for the sake of riding... Let me share some random pictures from along
 
   
 
-[
-
-![Banahaw-Makiling Loop](https://live.staticflickr.com/65535/54969093241_3c9740780e_h.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720330763222 "Banahaw-Makiling Loop")
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720330763222" title="Banahaw-Makiling Loop"><img src="https://live.staticflickr.com/65535/54969093241_3c9740780e_h.jpg" width="1024" height="576" alt="Banahaw-Makiling Loop" /></a></div>

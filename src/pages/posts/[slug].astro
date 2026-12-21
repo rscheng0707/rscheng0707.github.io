@@ -309,30 +309,14 @@ const postJsonLd = {
   </article>
 
   <script is:inline>
-    // Restore Flickr album slideshows lost in the Blogger import: links to a Flickr
-    // album that wrap a photo become Flickr's own embed (scrollable slideshow).
-    (function () {
-      const links = Array.from(
-        document.querySelectorAll('.post-body a[href*="flickr.com/photos/"][href*="/albums/"]')
-      ).filter((a) => a.querySelector('img'));
-      if (!links.length) return;
-      links.forEach((a) => {
-        const frame = document.createElement('div');
-        frame.className = 'embed-frame flickr-frame';
-        a.setAttribute('data-flickr-embed', 'true');
-        a.href = a.href.replace(/^http:/, 'https:');
-        const img = a.querySelector('img');
-        img.setAttribute('width', '1024');
-        img.setAttribute('height', '576');
-        a.replaceWith(frame);
-        frame.appendChild(a);
-      });
+    // Flickr album slideshows: posts mark them with data-flickr-embed; Flickr's script turns them into players.
+    if (document.querySelector('.post-body [data-flickr-embed]')) {
       const s = document.createElement('script');
       s.async = true;
       s.src = 'https://embedr.flickr.com/assets/client-code.js';
       s.charset = 'utf-8';
       document.body.appendChild(s);
-    })();
+    }
   </script>
 
   {

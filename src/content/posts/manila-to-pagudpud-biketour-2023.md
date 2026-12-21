@@ -36,11 +36,7 @@ Here are some of the photos that I have taken
 
   
 
-[
-
-![Manila to Pagudpud April 2023](https://live.staticflickr.com/65535/52918096782_6b55971d8f.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720308502123 "Manila to Pagudpud April 2023")
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720308502123" title="Manila to Pagudpud April 2023"><img src="https://live.staticflickr.com/65535/52918096782_6b55971d8f.jpg" width="1024" height="576" alt="Manila to Pagudpud April 2023" /></a></div>
 
   
 
@@ -88,4 +84,4 @@ Sometimes words get in the way. This time, I’ll let the ride do the talking.
 
 <div class="lite-yt" data-yt-id="lDt3YiufOQo" data-yt-title="Manila to Pagudpud Biketour 2023"><img src="https://i.ytimg.com/vi/lDt3YiufOQo/hqdefault.jpg" alt="Manila to Pagudpud Biketour 2023" loading="lazy"><div class="lite-yt-overlay"><button type="button" class="lite-yt-play" aria-label="Play video">▶</button></div></div>
 
-[](https://www.flickr.com/photos/102577705@N05/albums/72177720308502123 "Manila to Pagudpud April 2023")
+[See the Manila to Pagudpud photo album on Flickr &rarr;](https://www.flickr.com/photos/102577705@N05/albums/72177720308502123)

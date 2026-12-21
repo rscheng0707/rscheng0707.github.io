@@ -29,11 +29,7 @@ My Action camera lost its juice :( so the video below is from my good friend Eri
   
 
   
-[
-
-![Cabantuan to Dingalan Bike Tour](https://live.staticflickr.com/65535/52967972887_ef92676429.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720308992450 "Cabantuan to Dingalan Bike Tour")
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720308992450" title="Cabantuan to Dingalan Bike Tour"><img src="https://live.staticflickr.com/65535/52967972887_ef92676429.jpg" width="1024" height="576" alt="Cabantuan to Dingalan Bike Tour" /></a></div>
 
   
 

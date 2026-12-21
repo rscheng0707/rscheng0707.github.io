@@ -28,11 +28,7 @@ Here are some photos from the ride—scenes and cities around **Taal** I hadn’
 
   
 
-[
-
-![Taal Lake Loop April 2025](https://live.staticflickr.com/65535/54455920610_9087a9e04d_c.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720325135038 "Taal Lake Loop April 2025")  
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720325135038" title="Taal Lake Loop April 2025"><img src="https://live.staticflickr.com/65535/54455920610_9087a9e04d_c.jpg" width="1024" height="576" alt="Taal Lake Loop April 2025" /></a></div>  
 
 <div class="embed-frame"><iframe src="https://www.komoot.com/tour/2161811731/embed?share_token=at9xzaeylULthE2671K1rGVqrGT7NpQJHgxB1qXzsGp6HL4FQH&amp;profile=1" loading="lazy" allowfullscreen=""></iframe></div>
 

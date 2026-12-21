@@ -44,10 +44,5 @@ Sharing also some photos during the ride:
 
   
 
-[
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720332624278" title="Mauban Biketouring 2026"><img src="https://live.staticflickr.com/65535/55156298163_84b9c82c38_h.jpg" width="1024" height="576" alt="Mauban Biketouring 2026" /></a></div>
 
-![Mauban Biketouring 2026](https://live.staticflickr.com/65535/55156298163_84b9c82c38_h.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720332624278 "Mauban Biketouring 2026")
-
-[](https://www.flickr.com/photos/102577705@N05/albums/72177720332624278 "Mauban Biketouring 2026")

@@ -41,11 +41,7 @@ Sharing some of our photos too.
 
   
 
-[
-
-![Manila to Dinagalan 2024](https://live.staticflickr.com/65535/54303858366_83d1f1a0e4_c.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720323568930 "Manila to Dinagalan 2024")
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720323568930" title="Manila to Dinagalan 2024"><img src="https://live.staticflickr.com/65535/54303858366_83d1f1a0e4_c.jpg" width="1024" height="576" alt="Manila to Dinagalan 2024" /></a></div>
 
   
 

@@ -86,8 +86,4 @@ Here are some of my photos:
 
   
 
-[
-
-![Manila to Aparri 2023](https://live.staticflickr.com/65535/53720314119_16edf6ddb8_c.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720316959794 "Manila to Aparri 2023")
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720316959794" title="Manila to Aparri 2023"><img src="https://live.staticflickr.com/65535/53720314119_16edf6ddb8_c.jpg" width="1024" height="576" alt="Manila to Aparri 2023" /></a></div>

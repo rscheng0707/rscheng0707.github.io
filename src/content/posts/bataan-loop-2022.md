@@ -26,8 +26,4 @@ Sharing my Bataan Loop Bike tour for the year 2022. Well aside from the visit to
 
   
 
-[
-
-![Bataan Loop April 2022](https://live.staticflickr.com/65535/52968724418_20844393ac.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720308989330 "Bataan Loop April 2022")
+<div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720308989330" title="Bataan Loop April 2022"><img src="https://live.staticflickr.com/65535/52968724418_20844393ac.jpg" width="1024" height="576" alt="Bataan Loop April 2022" /></a></div>

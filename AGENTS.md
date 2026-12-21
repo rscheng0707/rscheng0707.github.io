@@ -99,6 +99,11 @@ Write the story in clean Markdown...
      </div>
      ```
    - Never use `publicalbum` script embeds or legacy `farm*.static.flickr.com` URLs (always use `live.staticflickr.com`).
+   - **Flickr album slideshow:** paste this (no `<script>` tag needed; the post page loads Flickr's player automatically):
+     ```html
+     <div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/ALBUM_ID" title="Album title"><img src="https://live.staticflickr.com/.../cover_c.jpg" width="1024" height="576" alt="Album title" /></a></div>
+     ```
+   - Never write a linked image as `[![alt](img)](link)` split across lines; it renders as broken text. Use HTML `<a href><img></a>` instead.
 7. **Reading Time & Photo Count:** Estimate `readingTime = Math.max(1, Math.round(wordCount / 210))` and set `photoCount` to the number of photos in the post.
 
 ---

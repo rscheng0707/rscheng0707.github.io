@@ -26,11 +26,7 @@ But what I did here was more, its in reverse and the challenge here is that you 
 
   
 
-  [
-
-![Laguna Loop 2023](https://live.staticflickr.com/65535/52736313400_80fcb6fb75_w.jpg)
-
-](https://www.flickr.com/photos/102577705@N05/albums/72177720306592623 "Laguna Loop 2023")
+  <div class="embed-frame flickr-frame"><a data-flickr-embed="true" href="https://www.flickr.com/photos/102577705@N05/albums/72177720306592623" title="Laguna Loop 2023"><img src="https://live.staticflickr.com/65535/52736313400_80fcb6fb75_w.jpg" width="1024" height="576" alt="Laguna Loop 2023" /></a></div>
 
   
 
