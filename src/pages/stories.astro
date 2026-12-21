@@ -1,0 +1,152 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+
+const allPosts = (await getCollection('posts'))
+  .filter((p) => !p.data.unlisted)
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+const feedPosts = allPosts;
+
+const labelCounts = new Map<string, number>();
+for (const post of allPosts) {
+  for (const label of post.data.labels) {
+    labelCounts.set(label, (labelCounts.get(label) || 0) + 1);
+  }
+}
+const topLabels = Array.from(labelCounts.entries())
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 8);
+---
+
+<BaseLayout title="All stories" description="Every ride report, drone flight and personal story by Reginald Cheng.">
+  {/* Filterable Blog Stories Grid (Adventure Journal First) */}
+  <section id="stories" class="section" style="padding-top: 2.2rem;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h1 class="section-title">All stories</h1>
+          <p class="section-desc">
+            {allPosts.length} posts: bike tours, drone flights, and life in between. Filter by topic or search.
+          </p>
+        </div>
+        
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" id="post-filters">
+          <button type="button" class="filter-btn active" data-filter="all">
+            All ({feedPosts.length})
+          </button>
+          {
+            topLabels.map(([label, count]) => (
+              <button type="button" class="filter-btn" data-filter={label.toLowerCase()}>
+                {label} ({count})
+              </button>
+            ))
+          }
+        </div>
+
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            id="post-search"
+            type="search"
+            class="search-input"
+            placeholder="Search rides, gear, places..."
+            aria-label="Search blog posts"
+          />
+        </div>
+      </div>
+
+      <div class="card-grid" id="posts-grid">
+        {feedPosts.map((post) => <PostCard post={post} />)}
+      </div>
+
+      <div id="posts-empty" class="empty-state" style="display: none;">
+        No posts matched your filter. Try clearing the search or choosing another topic.
+      </div>
+
+      <div style="text-align: center; margin-top: 2rem;" id="load-more-wrap">
+        <button type="button" id="load-more-btn" class="btn btn-secondary">
+          Show all {feedPosts.length} stories
+        </button>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .empty-state {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    background: var(--bg-card);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    const cards = Array.from(document.querySelectorAll('#posts-grid .post-card'));
+    const filterBtns = Array.from(document.querySelectorAll('#post-filters .filter-btn'));
+    const searchInput = document.getElementById('post-search');
+    const emptyEl = document.getElementById('posts-empty');
+    const loadMoreWrap = document.getElementById('load-more-wrap');
+    const loadMoreBtn = document.getElementById('load-more-btn');
+
+    let activeFilter = 'all';
+    let showAll = false;
+    const INITIAL_LIMIT = 12;
+
+    function applyFilters() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      let matched = 0;
+
+      cards.forEach((card) => {
+        const labels = (card.dataset.labels || '').split(',');
+        const hay = card.dataset.search || '';
+        const matchesFilter = activeFilter === 'all' || labels.includes(activeFilter);
+        const matchesSearch = !q || hay.includes(q);
+        const visible = matchesFilter && matchesSearch;
+
+        if (visible) {
+          matched++;
+          const shouldHideForPaging =
+            activeFilter === 'all' && !q && !showAll && matched > INITIAL_LIMIT;
+          card.style.display = shouldHideForPaging ? 'none' : '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      if (emptyEl) emptyEl.style.display = matched === 0 ? 'block' : 'none';
+      if (loadMoreWrap) {
+        loadMoreWrap.style.display =
+          activeFilter === 'all' && !q && !showAll && matched > INITIAL_LIMIT ? 'block' : 'none';
+      }
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.dataset.filter || 'all';
+        applyFilters();
+      });
+    });
+
+    searchInput?.addEventListener('input', applyFilters);
+    loadMoreBtn?.addEventListener('click', () => {
+      showAll = true;
+      applyFilters();
+    });
+
+    applyFilters();
+  })();
+</script>

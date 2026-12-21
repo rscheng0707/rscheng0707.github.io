@@ -71,7 +71,7 @@ Write the story in clean Markdown...
 1. **Labels:** Reuse existing labels so topic pages stay consolidated:
    `BikeTour`, `Drone`, `Travel`, `Personal`, `Friends`, `Family`, `Health`, `Work`, `Technical`, `360Photo`, `Pet`, `Aquarium`, `College`.
 2. **Homepage Hero (`featured: true`):** Only **one** post should have `featured: true` at a time. When pinning a new flagship BikeTour post as the Homepage Hero, set `featured: false` on the previous featured post (search `featured: true` across `src/content/posts/`).
-3. **Unlisted Posts (`unlisted: true`):** Keeps `/posts/<slug>/` reachable by direct URL while hiding it from the Homepage, `/topics/`, `/photos/`, and `/rss.xml`.
+3. **Unlisted Posts (`unlisted: true`):** Keeps `/posts/<slug>/` reachable by direct URL while hiding it from the Homepage, `/stories/`, `/topics/`, `/photos/`, and `/rss.xml`.
 4. **Companion YouTube Video (`youtubeId`):**
    - Put ONLY the 11-character YouTube ID (e.g., `xWJunfzG2PY`, not the full URL).
    - The post template automatically renders a zero-lag click-to-play `LiteYouTube` player at the top of the post—**do NOT paste a duplicate raw YouTube `<iframe>` inside the Markdown body**.
@@ -140,7 +140,7 @@ Write the story in clean Markdown...
 - `src/data/youtube.json`, `photos.json`, `media360.json`, `github.json` — Auto-synced external data caches.
 - `src/layouts/BaseLayout.astro` — Global `<head>`, Dark/Light toggle init, GoatCounter script, X/OG meta tags, global LiteYouTube & Lightbox click handlers.
 - `src/styles/global.css` — Full Dark/Light design tokens, layout grids, typography, and prose styles.
-- `src/pages/` — `index.astro`, `videos.astro`, `photos.astro`, `360.astro`, `about.astro`, `rss.xml.ts`, `posts/[slug].astro`, `topics/[topic].astro`.
+- `src/pages/` — `index.astro` (short landing page: latest ride, 3 stories per topic group, 4 videos, 6 photos), `stories.astro` (full filterable/searchable story list), `videos.astro`, `photos.astro`, `360.astro`, `about.astro`, `rss.xml.ts`, `posts/[slug].astro`, `topics/[topic].astro`.
 - `src/components/` — `Header.astro`, `Footer.astro`, `LiteYouTube.astro`, `PostCard.astro`, `VideoCard.astro`.
 - `.pages.yml` — Pages CMS browser/mobile editor schema.
 - `.github/workflows/deploy.yml` — GitHub Pages build, deploy, and daily auto-sync workflow.

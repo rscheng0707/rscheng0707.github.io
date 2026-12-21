@@ -28,12 +28,11 @@ export const SITE = {
     ga4Id: '', // Google Analytics 4 Measurement ID, e.g. 'G-XXXXXXXXXX'
   },
   nav: [
-    { label: 'Home', href: '/' },
-    { label: 'Bike Tours', href: '/topics/biketour/' },
+    { label: 'Stories', href: '/stories/' },
     { label: 'Videos', href: '/videos/' },
     { label: 'Photos', href: '/photos/' },
-    { label: '360° & VR', href: '/360/' },
-    { label: 'About & Code', href: '/about/' },
+    { label: '360°', href: '/360/' },
+    { label: 'About', href: '/about/' },
   ],
 };
 
