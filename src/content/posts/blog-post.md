@@ -3,7 +3,7 @@ title: "My Personal Blog Reloaded 2021"
 slug: "blog-post"
 pubDate: "2021-09-08T14:15:00.005+08:00"
 updatedDate: "2021-09-09T21:51:18.289+08:00"
-description: "Yes, for some reason i just decided to make a total revamp of my personal blog which is i guess running for a decade already i decided to unpublish all old post..."
+description: "Yes, for some reason I just decided to make a total revamp of my personal blog which is I guess running for a decade already I decided to unpublish all old post..."
 labels: ["Personal"]
 unlisted: false
 featured: false

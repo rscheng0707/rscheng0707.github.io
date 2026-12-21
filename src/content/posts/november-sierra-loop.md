@@ -3,7 +3,7 @@ title: "November Sierra Loop"
 slug: "november-sierra-loop"
 pubDate: "2021-11-13T22:56:00.057+08:00"
 updatedDate: "2021-12-23T23:19:03.163+08:00"
-description: "Every year, maybe twice a year i always do this what I call sierra loop, here is what it looks like.So nothing really special about it but honestly i wanted to..."
+description: "Every year, maybe twice a year I always do this what I call sierra loop, here is what it looks like.So nothing really special about it but honestly I wanted to..."
 labels: []
 unlisted: false
 featured: false

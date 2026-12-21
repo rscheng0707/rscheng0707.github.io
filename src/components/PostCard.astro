@@ -44,7 +44,7 @@ const fallbackThumb =
       )
     }
     <div class="card-media-badges">
-      <span class="media-tag media-tag-accent">{primaryLabel}</span>
+      {fallbackThumb ? <span class="media-tag media-tag-accent">{primaryLabel}</span> : <span />}
       <div style="display:flex; gap:0.35rem;">
         {hasVideo && <span class="media-tag">&#9654; Video</span>}
         {has360 && <span class="media-tag">360°</span>}

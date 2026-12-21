@@ -902,3 +902,7 @@ button {
     padding-block: 2.3rem;
   }
 }
+
+[hidden] {
+  display: none !important;
+}

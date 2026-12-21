@@ -85,6 +85,7 @@ const year = new Date().getFullYear();
               id="gc-total-pill"
               class="pill pill-neutral"
               title="Live site pageviews powered by GoatCounter"
+              hidden
             >
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"></path>
@@ -94,7 +95,7 @@ const year = new Date().getFullYear();
             </span>
           )
         }
-        <span>Auto-syncs YouTube, Flickr &amp; GitHub daily</span>
+        <span>Updated daily from YouTube, Flickr &amp; GitHub</span>
       </div>
     </div>
   </div>
@@ -111,6 +112,7 @@ const year = new Date().getFullYear();
             .then((data) => {
               if (data && data.count !== undefined) {
                 totalEl.textContent = data.count;
+                document.getElementById('gc-total-pill')?.removeAttribute('hidden');
               }
             })
             .catch(() => {});

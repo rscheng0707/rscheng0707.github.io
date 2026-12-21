@@ -3,7 +3,7 @@ title: "My First GoPro ActionCam"
 slug: "my-first-gopro-actioncam"
 pubDate: "2023-01-09T14:11:00.002+08:00"
 updatedDate: "2026-04-18T21:54:51.892+08:00"
-description: "Oh! my first post this 2023, actually im just trying the manual settings of a gopro (Hero 11 Black). Most of the time im using Insta360 for my adventures but as..."
+description: "Oh! my first post this 2023, actually I'm just trying the manual settings of a gopro (Hero 11 Black). Most of the time I'm using Insta360 for my adventures but as..."
 labels: ["BikeTour"]
 unlisted: false
 featured: false

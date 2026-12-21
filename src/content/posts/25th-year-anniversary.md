@@ -3,7 +3,7 @@ title: "25th Year Anniversary"
 slug: "25th-year-anniversary"
 pubDate: "2021-09-19T10:49:00.004+08:00"
 updatedDate: "2021-09-22T10:58:24.046+08:00"
-description: "Its been ages since we have met after graduation with the advent of new technology and internet infrastructure we were able to celebrate our 25th year as almnus..."
+description: "It's been ages since we have met after graduation with the advent of new technology and internet infrastructure we were able to celebrate our 25th year as alumni..."
 labels: ["College","Friends","Personal"]
 unlisted: false
 featured: false
@@ -15,7 +15,7 @@ readingTime: 1
 originalUrl: "https://rscheng.blogspot.com/2021/09/25th-year-anniversary.html"
 ---
 
-Its been ages since we have met after graduation with the advent of new technology and internet infrastructure we were able to celebrate our 25th year as almnus of East Asia Institute of Computer Technology now known as FEU Institute of Technology.
+Its been ages since we have met after graduation with the advent of new technology and internet infrastructure we were able to celebrate our 25th year as alumni of East Asia Institute of Computer Technology now known as FEU Institute of Technology.
 
   
 

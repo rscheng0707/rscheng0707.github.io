@@ -3,7 +3,7 @@ title: "Cycling Jersey"
 slug: "cycling-jersey"
 pubDate: "2021-11-17T22:07:00.012+08:00"
 updatedDate: "2026-04-18T21:54:57.819+08:00"
-description: "Actually, its been a long time that I really wanted to wear a true cycling jersey. I dont know maybe its just that im comfortable with an ordinary drifit shirts..."
+description: "Actually, it's been a long time that I really wanted to wear a true cycling jersey. I don't know maybe its just that I'm comfortable with an ordinary drifit shirts..."
 labels: ["BikeTour"]
 unlisted: false
 featured: false

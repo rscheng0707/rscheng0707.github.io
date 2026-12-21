@@ -3,7 +3,7 @@ title: "Laguna Reverse Loop 2023"
 slug: "laguna-reverse-loop-2023"
 pubDate: "2023-02-25T18:44:00.026+08:00"
 updatedDate: "2026-04-18T21:37:31.042+08:00"
-description: "I really have been thinking about this ride since the start of this year, as a matter of fact i really do not want to traverse this route anymore as I really do..."
+description: "I really have been thinking about this ride since the start of this year, as a matter of fact I really do not want to traverse this route anymore as I really do..."
 labels: ["BikeTour"]
 unlisted: false
 featured: false

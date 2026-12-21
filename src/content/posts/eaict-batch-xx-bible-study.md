@@ -3,7 +3,7 @@ title: "EAICT Batch XX :)) Bible Study"
 slug: "eaict-batch-xx-bible-study"
 pubDate: "2021-10-03T19:57:00.049+08:00"
 updatedDate: "2021-10-07T20:18:09.206+08:00"
-description: "When I was still in college I actually joined this YFC organization attending their recollection, prayer meetings and I dont know I guess I was able to attend..."
+description: "When I was still in college I actually joined this YFC organization attending their recollection, prayer meetings and I don't know I guess I was able to attend..."
 labels: ["College","Friends","Personal"]
 unlisted: false
 featured: false

@@ -3,7 +3,7 @@ title: "MOA Ride with my son"
 slug: "moa-ride-with-my-son"
 pubDate: "2021-09-08T18:03:00.009+08:00"
 updatedDate: "2021-09-13T21:53:04.695+08:00"
-description: "Well i guess i just need to get the ball rolling to fuel the fire, after setting up the new widgets for this blog. I will now get to test embedding 360 photos..."
+description: "Well I guess I just need to get the ball rolling to fuel the fire, after setting up the new widgets for this blog. I will now get to test embedding 360 photos..."
 labels: ["360Photo","Family","Health","Personal"]
 unlisted: false
 featured: false

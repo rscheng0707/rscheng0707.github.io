@@ -3,7 +3,7 @@ title: "My Aquarium Restoration 2021"
 slug: "my-aquarium-restoration-2021"
 pubDate: "2021-09-24T22:44:00.002+08:00"
 updatedDate: "2021-09-26T21:11:18.498+08:00"
-description: "I guess im almost complete on my aquarium restoration process and im almost satisfied with it. I think there are some little things to do now like repalcing the..."
+description: "I guess I'm almost complete on my aquarium restoration process and I'm almost satisfied with it. I think there are some little things to do now like replacing the..."
 labels: ["Aquarium","Personal","Pet"]
 unlisted: false
 featured: false
@@ -16,7 +16,7 @@ readingTime: 1
 originalUrl: "https://rscheng.blogspot.com/2021/09/my-aquarium-restoration-2021.html"
 ---
 
-I guess im almost complete on my aquarium restoration process and im almost satisfied with it. I think there are some little things to do now like repalcing the overhead tubings as it has holes in it that is why it is currently submerged.
+I guess im almost complete on my aquarium restoration process and im almost satisfied with it. I think there are some little things to do now like replacing the overhead tubings as it has holes in it that is why it is currently submerged.
 
 But overall i think almost 90 percent of the species i wanted for my community tank is here. I have Red Tail Flags, Bala Shark, Delhezi Bichir, Silver Dollar and a Clown Loach. They look small but they will start to grow in a few months I might remove some if needed.
 

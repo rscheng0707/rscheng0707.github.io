@@ -3,7 +3,7 @@ title: "Breakthrough - Infection and Cutting Weight"
 slug: "breakthrough-infection-and-cutting"
 pubDate: "2021-10-09T21:21:00.039+08:00"
 updatedDate: "2021-10-15T21:36:00.272+08:00"
-description: "Thank you for the healing Lord 🙏, yes I had a breakthrough infection of COVID-19, im fully vaccinated, and this has been my first ride, a month after it all..."
+description: "Thank you for the healing Lord 🙏, yes I had a breakthrough infection of COVID-19, I'm fully vaccinated, and this has been my first ride, a month after it all..."
 labels: ["Health","Personal"]
 unlisted: false
 featured: false

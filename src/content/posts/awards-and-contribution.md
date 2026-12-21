@@ -3,7 +3,7 @@ title: "Awards and Contribution"
 slug: "awards-and-contribution"
 pubDate: "2021-10-19T11:43:00.003+08:00"
 updatedDate: "2021-10-19T11:43:30.834+08:00"
-description: "While i can still remember these things :))))) , It just feels good to remember things that you do to contribute on the field of profession that you are into...."
+description: "While I can still remember these things :))))) , It just feels good to remember things that you do to contribute on the field of profession that you are into...."
 labels: ["Personal","Technical","Work"]
 unlisted: false
 featured: false

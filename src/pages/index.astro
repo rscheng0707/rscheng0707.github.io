@@ -15,7 +15,7 @@ const allPosts = (await getCollection('posts'))
 
 const featuredPost =
   allPosts.find((p) => p.data.featured) || allPosts[0];
-const feedPosts = allPosts.filter((p) => p.id !== featuredPost?.id);
+const feedPosts = allPosts; // featured post stays in the archive so all counts match
 
 // Build label counts for filter pills
 const labelCounts = new Map<string, number>();

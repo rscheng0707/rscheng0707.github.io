@@ -3,7 +3,7 @@ title: "Bakal Room"
 slug: "bakal-room"
 pubDate: "2021-09-13T21:50:00.006+08:00"
 updatedDate: "2021-09-13T21:50:52.641+08:00"
-description: "Ok im just done setting up my very first \"Bakal Room\" should i call it. of course its because most of the things inside are some of the metal toys that me and my..."
+description: "OK I'm just done setting up my very first \"Bakal Room\" should I call it. of course its because most of the things inside are some of the metal toys that me and my..."
 labels: ["Health","Personal"]
 unlisted: false
 featured: false

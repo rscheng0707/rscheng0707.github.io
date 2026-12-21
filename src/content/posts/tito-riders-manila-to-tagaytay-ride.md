@@ -3,7 +3,7 @@ title: "Tito Riders - Manila to Tagaytay Ride"
 slug: "tito-riders-manila-to-tagaytay-ride"
 pubDate: "2021-11-03T13:45:00.007+08:00"
 updatedDate: "2026-04-18T23:32:06.844+08:00"
-description: "Yeah, I think the video that i stitched says it all. My action cam is not really good at night, i guess the aperture is not really enough for low light, so im..."
+description: "Yeah, I think the video that I stitched says it all. My action cam is not really good at night, I guess the aperture is not really enough for low light, so I'm..."
 labels: ["BikeTour"]
 unlisted: false
 featured: false

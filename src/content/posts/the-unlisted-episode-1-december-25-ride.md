@@ -3,7 +3,7 @@ title: "The Unlisted Episode #1 : December 25 Ride"
 slug: "the-unlisted-episode-1-december-25-ride"
 pubDate: "2022-12-25T13:28:00.002+08:00"
 updatedDate: "2023-01-20T20:06:16.997+08:00"
-description: "I decided to create this series of unlisted episodes for this blog. Although this blog is public but its really for my random video collections that i have..."
+description: "I decided to create this series of unlisted episodes for this blog. Although this blog is public but its really for my random video collections that I have..."
 labels: []
 unlisted: true
 featured: false
