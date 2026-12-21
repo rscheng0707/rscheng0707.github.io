@@ -158,6 +158,26 @@ const homeJsonLd = [
       )
     }
 
+    <section class="heatmap-band" aria-labelledby="heatmap-title">
+      <img
+        src="/images/ride-heatmap.jpg"
+        alt="Heatmap of every ride I've logged, covering Luzon from Pagudpud and Aparri down to Sorsogon"
+        class="heatmap-img gallery-zoom"
+        data-full="/images/ride-heatmap.jpg"
+        width="440"
+        height="465"
+        loading="lazy"
+      />
+      <div class="heatmap-text">
+        <h2 id="heatmap-title" class="home-h2">Where I've ridden</h2>
+        <p class="heatmap-stat"><strong>37,376 km</strong> across <strong>1,953</strong> activities on Strava</p>
+        <p class="home-sub">
+          Every ride since I started logging, from the northern tip at Pagudpud and Aparri down to Sorsogon.
+        </p>
+        <a href={SITE.links.strava} target="_blank" rel="noopener noreferrer" class="chip-link">Follow me on Strava</a>
+      </div>
+    </section>
+
     <section class="about-band" aria-labelledby="about-title">
       <div class="about-text">
         <h2 id="about-title" class="home-h2 about-h2">Off the bike, I teach computer science</h2>
@@ -361,6 +381,42 @@ const homeJsonLd = [
     border-radius: var(--radius-md);
     border: 1px solid var(--border);
     cursor: zoom-in;
+  }
+
+  .heatmap-band {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .heatmap-img {
+    flex: 0 1 440px;
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    cursor: zoom-in;
+  }
+
+  .heatmap-text {
+    flex: 1 1 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .heatmap-stat {
+    margin: 0;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+  }
+
+  .heatmap-stat strong {
+    color: var(--accent);
+    font-size: 1.35rem;
   }
 
   .about-band {
