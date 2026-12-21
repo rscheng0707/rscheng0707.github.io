@@ -906,3 +906,13 @@ button {
 [hidden] {
   display: none !important;
 }
+
+/* Flickr album slideshow (link shown until Flickr's script swaps in the player) */
+.prose .flickr-frame > a,
+.prose .flickr-frame > a img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin: 0;
+}
