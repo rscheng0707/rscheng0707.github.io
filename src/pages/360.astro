@@ -21,7 +21,7 @@ const photos360 = media360.photos360 || [];
             360° VR Videos &amp; Interactive Panoramas
           </h1>
           <p class="section-desc">
-            All {videos360.length} of your 360° VR captures in one instant-loading gallery — zero iframe lag until you hit play. Best experienced by dragging to look around or opening in a VR headset.
+            A 360° photo album from my rides and {videos360.length} 360° videos. Drag to look around, or watch in a VR headset.
           </p>
         </div>
 
@@ -35,30 +35,33 @@ const photos360 = media360.photos360 || [];
         </a>
       </div>
 
-      {/* Interactive Kuula 360 Panoramas */}
+      {/* Interactive Kuula 360 photo album(s) from the old Blogger "360 Photos" page */}
       {
         photos360.length > 0 && (
-          <div style="margin-bottom: 3rem;">
-            <h2 class="sub-heading">Interactive 360° Photos ({photos360.length})</h2>
-            <div class="card-grid card-grid-2">
-              {photos360.map((p) => (
-                <div class="card" style="padding: 0.85rem;">
-                  <div class="kuula-box">
-                    <iframe
-                      src={p.url}
-                      loading="lazy"
-                      allowfullscreen
-                      allow="xr-spatial-tracking; gyroscope; accelerometer"
-                      title={p.title}
-                    />
-                  </div>
-                  <div style="padding: 0.8rem 0.3rem 0.2rem;">
-                    <strong style="font-size: 0.96rem;">{p.title}</strong>
-                  </div>
-                </div>
-              ))}
+          <section class="album360" aria-labelledby="album360-title">
+            <div class="album360-head">
+              <div>
+                <h2 id="album360-title" class="sub-heading">360° photo album from my rides</h2>
+                <p class="album360-desc">
+                  Drag to look around, use the arrows or thumbnails to move between panoramas, or open it full screen.
+                </p>
+              </div>
+              <a href={photos360[0].url.split('?')[0]} target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                Open on Kuula &nearr;
+              </a>
             </div>
-          </div>
+            {photos360.map((p, i) => (
+              <div class="kuula-box">
+                <iframe
+                  src={p.url}
+                  loading="lazy"
+                  allowfullscreen
+                  allow="xr-spatial-tracking; gyroscope; accelerometer"
+                  title={photos360.length > 1 ? `360° photo album ${i + 1}` : '360° photo album from my rides'}
+                />
+              </div>
+            ))}
+          </section>
         )
       }
 
@@ -123,6 +126,35 @@ const photos360 = media360.photos360 || [];
     font-weight: 800;
     margin: 0 0 1.1rem;
     letter-spacing: -0.02em;
+  }
+
+  .album360 {
+    margin-bottom: 3rem;
+  }
+
+  .album360-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+  }
+
+  .album360-head .sub-heading {
+    margin-bottom: 0.3rem;
+  }
+
+  .album360-desc {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+  }
+
+  .album360 .kuula-box {
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
   }
 
   .kuula-box {
