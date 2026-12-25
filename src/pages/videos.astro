@@ -144,5 +144,13 @@ const withBlogCount = videos.filter((v) => Boolean(v.companionPost)).length;
     });
 
     search?.addEventListener('input', filter);
+
+    // Open pre-filtered from a link such as /videos/#random-rides
+    function applyHash() {
+      const slug = window.location.hash.slice(1);
+      btns.find((b) => b.dataset.pl === slug)?.click();
+    }
+    window.addEventListener('hashchange', applyHash);
+    applyHash();
   })();
 </script>

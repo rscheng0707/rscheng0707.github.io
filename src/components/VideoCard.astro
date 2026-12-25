@@ -29,11 +29,13 @@ const badge = video.is360
     ? 'Short'
     : video.playlists.includes('bike-touring')
       ? 'Bike Tour'
-      : video.playlists.includes('relive')
-        ? 'Relive 3D'
-        : video.playlists.includes('drone')
-          ? 'Drone'
-          : undefined;
+      : video.playlists.includes('random-rides')
+        ? 'Random Ride'
+        : video.playlists.includes('relive')
+          ? 'Relive 3D'
+          : video.playlists.includes('drone')
+            ? 'Drone'
+            : undefined;
 ---
 
 <article

@@ -145,7 +145,7 @@ Write the story in clean Markdown...
 - `src/data/youtube.json`, `photos.json`, `media360.json`, `github.json` — Auto-synced external data caches.
 - `src/layouts/BaseLayout.astro` — Global `<head>`, Dark/Light toggle init, GoatCounter script, X/OG meta tags, global LiteYouTube & Lightbox click handlers.
 - `src/styles/global.css` — Full Dark/Light design tokens, layout grids, typography, and prose styles.
-- `src/pages/` — `index.astro` (short landing page: latest ride, 3 stories per topic group, 4 videos, 6 photos), `stories.astro` (full filterable/searchable story list), `videos.astro`, `photos.astro`, `360.astro`, `about.astro`, `rss.xml.ts`, `posts/[slug].astro`, `topics/[topic].astro`.
+- `src/pages/` — `index.astro` (short landing page: latest bike tour, 3 newest videos from the Random Rides playlist, 3 stories per topic group, 4 videos, 6 photos), `stories.astro` (full filterable/searchable story list), `videos.astro`, `photos.astro`, `360.astro`, `about.astro`, `rss.xml.ts`, `posts/[slug].astro`, `topics/[topic].astro`.
 - `src/components/` — `Header.astro`, `Footer.astro`, `LiteYouTube.astro`, `PostCard.astro`, `VideoCard.astro`.
 - `.pages.yml` — Pages CMS browser/mobile editor schema.
 - `.github/workflows/deploy.yml` — GitHub Pages build, deploy, and daily auto-sync workflow.

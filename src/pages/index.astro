@@ -25,7 +25,9 @@ const groups = [
 ].filter((g) => g.posts.length > 0);
 
 const videos = (youtubeData.videos || []) as YouTubeVideo[];
-const latestVideos = videos.filter((v) => !v.isShort).slice(0, 4);
+const randomRides = videos.filter((v) => !v.isShort && v.playlists.includes('random-rides')).slice(0, 3);
+const shownRideIds = new Set(randomRides.map((v) => v.id));
+const latestVideos = videos.filter((v) => !v.isShort && !shownRideIds.has(v.id)).slice(0, 4);
 const latestPhotos = (photosData.flickr?.latest || []).slice(0, 6);
 const heroImg = featuredPost?.data.heroImage || SITE.heroBanner;
 const featuredUrl = featuredPost ? `/posts/${featuredPost.data.slug || featuredPost.id}/` : '/stories/';
@@ -70,7 +72,7 @@ const homeJsonLd = [
           </a>
           <div class="hero-body">
             <div class="hero-badges">
-              <span class="badge badge-accent">Latest ride</span>
+              <span class="badge badge-accent">Latest bike tour</span>
               {featuredPost.data.youtubeId && <span class="badge badge-teal">Has film</span>}
             </div>
             <h1 id="hero-title" class="hero-title">
@@ -93,6 +95,23 @@ const homeJsonLd = [
                 </a>
               )}
             </div>
+          </div>
+        </section>
+      )
+    }
+
+    {
+      randomRides.length > 0 && (
+        <section class="home-section" aria-labelledby="random-rides-title">
+          <div class="home-head">
+            <div>
+              <h2 id="random-rides-title" class="home-h2">Latest random rides</h2>
+              <p class="home-sub">Day rides and city spins between the big tours.</p>
+            </div>
+            <a href="/videos/#random-rides" class="home-more">All random rides &rarr;</a>
+          </div>
+          <div class="ride-row">
+            {randomRides.map((video) => <VideoCard video={video} />)}
           </div>
         </section>
       )
@@ -368,6 +387,12 @@ const homeJsonLd = [
     gap: 1.2rem;
   }
 
+  .ride-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.2rem;
+  }
+
   .photo-row {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -465,6 +490,12 @@ const homeJsonLd = [
     }
     .photo-row {
       grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 760px) {
+    .ride-row {
+      grid-template-columns: 1fr;
     }
   }
 
